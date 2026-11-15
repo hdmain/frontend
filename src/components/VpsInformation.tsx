@@ -59,8 +59,8 @@ const copy = {
 export default function VpsInformation({ locale, slug }: { locale: Locale; slug?: string }) {
   const polish = slug === "vps-kvm-pl";
   const plan = getPlan(locale, "vps-kvm-pl");
-  const localSystems = systems.filter((system) => ["os-13", "os-14"].includes(system.id));
-  const plNote = { pl: "VPS PL: dostępne wyłącznie Debian 13 i Ubuntu 24.04 LTS.", en: "VPS PL: only Debian 13 and Ubuntu 24.04 LTS are available.", ru: "VPS PL: доступны только Debian 13 и Ubuntu 24.04 LTS." }[locale];
+  const localSystems = ["os-13", "os-12", "os-14", "os-7", "os-8", "os-9"].map((id) => systems.find((system) => system.id === id)!);
+  const plNote = { pl: "VPS PL: Debian 13, Debian 12, Ubuntu 24.04 LTS, Ubuntu 22.04 LTS, AlmaLinux 9 i Rocky Linux 9.", en: "VPS PL: Debian 13, Debian 12, Ubuntu 24.04 LTS, Ubuntu 22.04 LTS, AlmaLinux 9 and Rocky Linux 9.", ru: "VPS PL: Debian 13, Debian 12, Ubuntu 24.04 LTS, Ubuntu 22.04 LTS, AlmaLinux 9 и Rocky Linux 9." }[locale];
   const t = polish && plan ? { ...copy[locale], lead: plan.description, osLead: plNote, features: [copy[locale].features[0], { title: "Intel Xeon E3-1225 v6", text: `${plan.cpu} · ${plan.ram} RAM · ${plan.disk} SSD` }, { title: "IPv4 · Anti-DDoS", text: plan.summary }] } : copy[locale];
   return <section className={`container ${styles.section}`}>
     <h2 className="sectionTitle">{t.title}</h2><p className={styles.lead}>{t.lead}</p>
