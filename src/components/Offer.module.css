@@ -1,5 +1,17 @@
 .section { padding: 100px 0; }
 .head { max-width: 42rem; margin-bottom: 40px; }
+.catalogTools { display: grid; gap: 16px; margin: -10px 0 32px; padding: 16px 0; border-block: 1px solid var(--line); }
+.catalogControls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 18px; }
+.search { display: flex; align-items: center; gap: 10px; min-width: min(100%, 355px); padding: 0 13px; border: 1px solid var(--line-strong); border-radius: 7px; background: var(--surface); color: var(--muted); transition: border-color .2s, color .2s; }
+.search:focus-within { border-color: var(--accent); color: var(--accent); }
+.search input { width: 100%; min-width: 0; padding: 12px 0; border: 0; outline: 0; background: transparent; color: var(--ink); font-size: .78rem; }
+.search input::placeholder { color: var(--muted); }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.filter, .filterActive { appearance: none; border: 1px solid var(--line-strong); border-radius: 7px; background: var(--surface); color: var(--muted); font-size: .72rem; font-weight: 600; padding: 8px 12px; cursor: pointer; transition: border-color .2s, color .2s, background .2s; }
+.filter:hover, .filter:focus-visible { border-color: var(--accent); color: var(--ink); outline: none; }
+.filterActive { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--ink); }
+.results { color: var(--muted); font-size: .72rem; }
+.empty { padding: 36px 0 10px; color: var(--muted); font-size: .86rem; text-align: center; }
 .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .grid > li { display: flex; min-width: 0; }
 .card { display: flex; flex-direction: column; width: 100%; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); transition: border-color .25s, transform .25s var(--ease); }
@@ -28,4 +40,4 @@
 :global([data-theme="light"]) .on { background: #edf7f0; border-color: #c7e2d1; }
 :global([data-theme="light"]) .off { background: var(--void); }
 @media (max-width: 1000px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 600px) { .section { padding: 65px 0; } .grid { grid-template-columns: 1fr; } .media { min-height: 210px; } }
+@media (max-width: 600px) { .section { padding: 65px 0; } .catalogTools { margin-bottom: 24px; } .search { width: 100%; } .grid { grid-template-columns: 1fr; } .media { min-height: 210px; } }

@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "sync:offers": "node scripts/sync-offers.mjs",
+    "sync:game-images": "node scripts/download-game-images.mjs",
     "preview": "npx --yes serve out"
   },
   "dependencies": {

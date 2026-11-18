@@ -1,8 +1,17 @@
 "use client";
 
+import { useMemo, useState } from "react";
+import { Search } from "lucide-react";
 import { localePath, type Locale } from "@/i18n/config";
-import type { Dictionary } from "@/i18n/dictionaries";
+import { isGameServerPlan, type Dictionary } from "@/i18n/dictionaries";
 import { asset } from "@/lib/basePath";
+import {
+  compareGameCatalogPlans,
+  fullCatalogFilters,
+  gameCatalogFilters,
+  matchesGameCatalogFilter,
+  type CatalogFilter,
+} from "@/lib/gameCatalog";
 import { offerImage, offerPagePath } from "@/lib/siteNavigation";
 import { useOptionalCurrency } from "./CurrencyProvider";
 import SpotlightCard from "./effects/SpotlightCard";
@@ -14,10 +23,31 @@ type Props = {
   locale: Locale;
   headingLevel?: "h1" | "h2";
   t: Dictionary["offer"];
+  /** Full product catalogue (games + VPS + apps + dedicated). */
+  fullCatalog?: boolean;
 };
 
-export default function Offer({ locale, t, headingLevel: Heading = "h2" }: Props) {
+export default function Offer({ locale, t, headingLevel: Heading = "h2", fullCatalog = false }: Props) {
   const currency = useOptionalCurrency();
+  const [query, setQuery] = useState("");
+  const isGameCatalogue = !fullCatalog && t.plans.length > 12 && t.plans.every(isGameServerPlan);
+  const showCatalogTools = fullCatalog || isGameCatalogue;
+  const filters = fullCatalog ? fullCatalogFilters : gameCatalogFilters;
+  const [filter, setFilter] = useState<CatalogFilter>(fullCatalog ? "all" : "popular");
+  const plans = useMemo(() => {
+    const needle = query.trim().toLocaleLowerCase(locale);
+    const filtered = t.plans.filter((plan) => {
+      if (showCatalogTools && !matchesGameCatalogFilter(plan.slug, filter)) return false;
+      if (!needle) return true;
+      return plan.name.toLocaleLowerCase(locale).includes(needle);
+    });
+    if (!showCatalogTools) return filtered;
+    return [...filtered].sort((a, b) => compareGameCatalogPlans(a, b, locale));
+  }, [filter, locale, query, showCatalogTools, t.plans]);
+  const resultTemplate = fullCatalog ? t.catalog.productResults : t.catalog.results;
+  const resultText = resultTemplate
+    .replace("{shown}", String(plans.length))
+    .replace("{total}", String(t.plans.length));
 
   return (
     <section className={styles.section} id="offer">
@@ -27,8 +57,41 @@ export default function Offer({ locale, t, headingLevel: Heading = "h2" }: Props
           <p className="sectionLead">{t.lead}</p>
         </header>
 
+        {showCatalogTools && (
+          <div className={styles.catalogTools}>
+            <div className={styles.catalogControls}>
+              <label className={styles.search}>
+                <span className="sr-only">
+                  {fullCatalog ? t.catalog.productSearchLabel : t.catalog.searchLabel}
+                </span>
+                <Search size={17} aria-hidden="true" />
+                <input
+                  type="search"
+                  value={query}
+                  onChange={(event) => setQuery(event.target.value)}
+                  placeholder={fullCatalog ? t.catalog.productSearchPlaceholder : t.catalog.searchPlaceholder}
+                />
+              </label>
+              <div className={styles.filters} role="group" aria-label={t.catalog.filtersLabel}>
+                {filters.map((key) => (
+                  <button
+                    key={key}
+                    type="button"
+                    className={filter === key ? styles.filterActive : styles.filter}
+                    aria-pressed={filter === key}
+                    onClick={() => setFilter(key)}
+                  >
+                    {t.catalog.filters[key]}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <p className={styles.results} aria-live="polite">{resultText}</p>
+          </div>
+        )}
+
         <ul className={styles.grid}>
-          {t.plans.map((plan) => {
+          {plans.map((plan) => {
             const href = localePath(locale, offerPagePath(plan.slug));
             const live = currency?.prices[plan.slug];
             const available = live?.available ?? plan.available ?? true;
@@ -42,7 +105,7 @@ export default function Offer({ locale, t, headingLevel: Heading = "h2" }: Props
                   <span
                     className={styles.media}
                     style={{
-                      backgroundImage: `url(${asset(offerImage(plan.slug))})`,
+                      backgroundImage: `url(${asset(offerImage(plan.slug, plan.category))})`,
                     }}
                     aria-hidden
                   />
@@ -78,6 +141,7 @@ export default function Offer({ locale, t, headingLevel: Heading = "h2" }: Props
             );
           })}
         </ul>
+        {showCatalogTools && !plans.length && <p className={styles.empty}>{t.catalog.noResults}</p>}
       </div>
     </section>
   );

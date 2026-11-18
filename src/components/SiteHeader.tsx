@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { ChevronDown, Gamepad2, Server, Network, Building2, ShieldCheck, BookOpen, Mail, CircleHelp, FileText, LockKeyhole, Cookie, ArrowUpRight } from "lucide-react";
+import { ChevronDown, Gamepad2, LayoutGrid, Server, Network, Building2, ShieldCheck, BookOpen, Mail, CircleHelp, FileText, LockKeyhole, Cookie, ArrowUpRight } from "lucide-react";
 import { localeHref, localePath, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { legalEntity } from "@/lib/legal";
@@ -52,7 +52,7 @@ export default function SiteHeader({ locale, t, path }: Props) {
         { label: "VPS NL", description: locale === "pl" ? "Holandia · Intel i9 · SSD" : locale === "ru" ? "Нидерланды · Intel i9 · SSD" : "The Netherlands · Intel i9 · SSD", href: page("offer/vps-kvm-nl"), path: "offer/vps-kvm-nl", icon: Server },
         { label: locale === "pl" ? "Serwery dedykowane" : locale === "ru" ? "Выделенные серверы" : "Dedicated servers", description: "Ryzen / Xeon", href: page("offer/dedicated"), path: "offer/dedicated", icon: Server },
       ] },
-    ] },
+    ], footer: { label: n.all, href: page("hosting"), path: "hosting" } },
     { id: "about", label: n.about, sections: [
       { title: n.infrastructure, links: [
         { label: n.infrastructure, description: n.infrastructureDesc, href: page("infrastructure"), path: "infrastructure", icon: Building2 },
@@ -71,7 +71,7 @@ export default function SiteHeader({ locale, t, path }: Props) {
         { label: t.contact, description: "support@alfahost.eu · admin@alfahost.eu", href: page("contact"), path: "contact", icon: Mail },
       ] },
     ] },
-  ];
+  ] as const;
   const close = () => { setActiveMenu(null); setOpen(false); };
 
   return (
@@ -109,6 +109,20 @@ export default function SiteHeader({ locale, t, path }: Props) {
                       })}</ul>
                     </div>
                   ))}
+                  {"footer" in group && group.footer && (
+                    <div className={styles.menuExtra}>
+                      <Link
+                        href={group.footer.href}
+                        className={styles.extraLink}
+                        aria-current={path === group.footer.path ? "page" : undefined}
+                        onClick={close}
+                      >
+                        <LayoutGrid size={14} strokeWidth={1.6} aria-hidden="true" />
+                        <span>{group.footer.label}</span>
+                        <ArrowUpRight size={11} aria-hidden="true" />
+                      </Link>
+                    </div>
+                  )}
                 </div>}
               </div>
             );

@@ -26,6 +26,11 @@
 .menuLink:hover, .menuLink[aria-current="page"] { background: var(--panel-2); }
 .menuArrow { margin-left: auto; opacity: 0; transition: opacity .2s; }
 .menuLink:hover .menuArrow { opacity: 1; }
+.menuExtra { margin-top: 4px; padding: 8px 8px 6px; border-top: 1px solid var(--line); }
+.extraLink { display: inline-flex; align-items: center; gap: 7px; padding: 6px 8px; border-radius: 6px; color: var(--muted); font-size: .68rem; font-weight: 550; transition: color .2s, background .2s; }
+.extraLink svg:first-child { color: var(--dim); }
+.extraLink:hover, .extraLink[aria-current="page"] { color: var(--ink); background: var(--panel-2); }
+.extraLink:hover svg:first-child, .extraLink[aria-current="page"] svg:first-child { color: var(--accent); }
 .navigation .mobileMeta { padding-top: 20px; }
 @media (min-width: 1000px) {
   .navigation, .navigationOpen { display: flex; flex-direction: row; align-items: center; gap: 8px; position: static; padding: 0; overflow: visible; max-height: none; border: 0; background: none; }

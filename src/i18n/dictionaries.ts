@@ -15,6 +15,8 @@ export type OfferPlan = {
   idealFor: string;
   highlights: string[];
   includes: string[];
+  /** PAPI category, used to keep game catalogues in sync with new offers. */
+  category?: string;
 };
 
 export type Dictionary = {
@@ -50,6 +52,27 @@ export type Dictionary = {
       title: string;
       desc: string;
       points: string[];
+    }[];
+  };
+  advisor: {
+    eyebrow: string;
+    titleBefore: string;
+    titleAccent: string;
+    lead: string;
+    prompt: string;
+    recommendation: string;
+    explore: string;
+    includedTitle: string;
+    included: string[];
+    stepsTitle: string;
+    steps: { value: string; title: string; copy: string }[];
+    choices: {
+      title: string;
+      shortLabel: string;
+      copy: string;
+      location: string;
+      highlights: string[];
+      href: string;
     }[];
   };
   protection: {
@@ -100,6 +123,28 @@ export type Dictionary = {
     antiddos: string;
     buyPackage: string;
     loadingOffer: string;
+    catalog: {
+      searchLabel: string;
+      searchPlaceholder: string;
+      productSearchLabel: string;
+      productSearchPlaceholder: string;
+      results: string;
+      productResults: string;
+      noResults: string;
+      filtersLabel: string;
+      filters: {
+        all: string;
+        popular: string;
+        survival: string;
+        shooter: string;
+        sandbox: string;
+        simulation: string;
+        other: string;
+        vps: string;
+        apps: string;
+        dedicated: string;
+      };
+    };
     plans: OfferPlan[];
   };
   faq: {
@@ -229,7 +274,7 @@ const en: Dictionary = {
     items: [
       {
         title: "Game Servers",
-        desc: "Minecraft, Rust, Palworld and Discord bots with instant deploy and anti-DDoS included.",
+        desc: "100+ game server templates, including Minecraft, Rust, Palworld and Discord bots, with instant deploy and anti-DDoS included.",
         points: [
           "Instant setup",
           "Anti-DDoS included",
@@ -246,6 +291,49 @@ const en: Dictionary = {
           "Instant OS install",
           "DDoS filtering on every plan",
         ],
+      },
+    ],
+  },
+  advisor: {
+    eyebrow: "Plan finder",
+    titleBefore: "Find the right",
+    titleAccent: "starting point",
+    lead: "Tell us what you are building and we will point you to the AlfaHost service designed for it.",
+    prompt: "What are you running?",
+    recommendation: "Recommended for you",
+    explore: "Explore plans",
+    includedTitle: "Built into every plan",
+    included: ["Always-on Anti-DDoS filtering", "Human support when you need it", "EU-based infrastructure"],
+    stepsTitle: "From idea to online",
+    steps: [
+      { value: "01", title: "Choose your workload", copy: "Start with the service that matches how you use it." },
+      { value: "02", title: "Pick a configuration", copy: "Compare live packages, locations and available resources." },
+      { value: "03", title: "Deploy with confidence", copy: "Bring your world, app or project online with protection included." },
+    ],
+    choices: [
+      {
+        shortLabel: "Play with friends",
+        title: "Game server hosting",
+        copy: "For Minecraft worlds, Rust wipes, Palworld sessions and Discord bots that need low-latency game-ready nodes.",
+        location: "Warsaw, Poland",
+        highlights: ["Fast game-ready deployment", "Mods and images in a few clicks", "Anti-DDoS for player traffic"],
+        href: "game-servers",
+      },
+      {
+        shortLabel: "Build & experiment",
+        title: "NAT VPS",
+        copy: "For development boxes, small services, bots and homelab-style projects where a flexible Linux server is the priority.",
+        location: "Warsaw, Poland",
+        highlights: ["Full root access", "20 public ports", "Flexible CPU, RAM and storage"],
+        href: "nat-vps",
+      },
+      {
+        shortLabel: "Run an application",
+        title: "KVM VPS",
+        copy: "For websites, APIs, CI runners and private services that benefit from a dedicated virtual server and public IPv4.",
+        location: "Poland, Germany or the Netherlands",
+        highlights: ["KVM virtualisation", "Public IPv4 and SSD storage", "Root access for your stack"],
+        href: "vps",
       },
     ],
   },
@@ -324,6 +412,28 @@ const en: Dictionary = {
     antiddos: "Anti-DDoS",
     buyPackage: "Order package",
     loadingOffer: "Loading offer…",
+    catalog: {
+      searchLabel: "Search game servers",
+      searchPlaceholder: "Search by game name",
+      productSearchLabel: "Search products",
+      productSearchPlaceholder: "Search by product name",
+      results: "Showing {shown} of {total} games",
+      productResults: "Showing {shown} of {total} products",
+      noResults: "No products match that search.",
+      filtersLabel: "Filter by category",
+      filters: {
+        all: "All",
+        popular: "Popular",
+        survival: "Survival",
+        shooter: "Shooter",
+        sandbox: "Sandbox",
+        simulation: "Simulation",
+        other: "Other",
+        vps: "VPS",
+        apps: "Apps",
+        dedicated: "Dedicated",
+      },
+    },
     plans: [
       {
         name: "Minecraft",
@@ -660,7 +770,7 @@ const pl: Dictionary = {
     items: [
       {
         title: "Serwery gier",
-        desc: "Minecraft, Rust, Palworld i boty Discord z natychmiastowym startem i anty-DDoS w cenie.",
+        desc: "Ponad 100 szablonów serwerów gier, w tym Minecraft, Rust, Palworld i boty Discord, z natychmiastowym startem oraz anty-DDoS w cenie.",
         points: [
           "Natychmiastowa konfiguracja",
           "Anty-DDoS w cenie",
@@ -677,6 +787,49 @@ const pl: Dictionary = {
           "Natychmiastowa instalacja systemu",
           "Filtrowanie DDoS w każdym planie",
         ],
+      },
+    ],
+  },
+  advisor: {
+    eyebrow: "Wybór serwera",
+    titleBefore: "Znajdź dobry",
+    titleAccent: "punkt startowy",
+    lead: "Powiedz, co tworzysz, a podpowiemy usługę AlfaHost dopasowaną do tego zastosowania.",
+    prompt: "Co chcesz uruchomić?",
+    recommendation: "Polecane dla Ciebie",
+    explore: "Zobacz pakiety",
+    includedTitle: "W każdym planie otrzymujesz",
+    included: ["Stałe filtrowanie Anti-DDoS", "Pomoc człowieka, gdy jej potrzebujesz", "Infrastrukturę w Europie"],
+    stepsTitle: "Od pomysłu do online",
+    steps: [
+      { value: "01", title: "Wybierz zastosowanie", copy: "Zacznij od usługi dopasowanej do sposobu użycia." },
+      { value: "02", title: "Dobierz konfigurację", copy: "Porównaj aktualne pakiety, lokalizacje i dostępne zasoby." },
+      { value: "03", title: "Wdróż pewnie", copy: "Uruchom świat gry, aplikację lub projekt z ochroną w cenie." },
+    ],
+    choices: [
+      {
+        shortLabel: "Graj ze znajomymi",
+        title: "Hosting serwerów gier",
+        copy: "Dla światów Minecraft, wipe'ów Rust, sesji Palworld i botów Discord, które potrzebują niskich opóźnień oraz węzłów do gier.",
+        location: "Warszawa, Polska",
+        highlights: ["Szybkie wdrożenie serwera gry", "Mody i obrazy w kilka kliknięć", "Anti-DDoS dla ruchu graczy"],
+        href: "game-servers",
+      },
+      {
+        shortLabel: "Twórz i testuj",
+        title: "VPS NAT",
+        copy: "Dla środowisk deweloperskich, małych usług, botów i projektów homelab, gdzie liczy się elastyczny serwer Linux.",
+        location: "Warszawa, Polska",
+        highlights: ["Pełny dostęp root", "20 publicznych portów", "Elastyczne CPU, RAM i miejsce"],
+        href: "nat-vps",
+      },
+      {
+        shortLabel: "Uruchom aplikację",
+        title: "VPS KVM",
+        copy: "Dla stron WWW, API, runnerów CI i prywatnych usług, które zyskują na osobnym serwerze wirtualnym oraz publicznym IPv4.",
+        location: "Polska, Niemcy lub Holandia",
+        highlights: ["Wirtualizacja KVM", "Publiczne IPv4 i dyski SSD", "Root dla Twojego stacku"],
+        href: "vps",
       },
     ],
   },
@@ -755,6 +908,28 @@ const pl: Dictionary = {
     antiddos: "Anti-DDoS",
     buyPackage: "Zamów pakiet",
     loadingOffer: "Ładowanie oferty…",
+    catalog: {
+      searchLabel: "Szukaj serwerów gier",
+      searchPlaceholder: "Szukaj po nazwie gry",
+      productSearchLabel: "Szukaj produktów",
+      productSearchPlaceholder: "Szukaj po nazwie produktu",
+      results: "Wyświetlono {shown} z {total} gier",
+      productResults: "Wyświetlono {shown} z {total} produktów",
+      noResults: "Nie znaleziono pasujących produktów.",
+      filtersLabel: "Filtruj według kategorii",
+      filters: {
+        all: "Wszystkie",
+        popular: "Popularne",
+        survival: "Survival",
+        shooter: "Strzelanki",
+        sandbox: "Sandbox",
+        simulation: "Symulacje",
+        other: "Inne",
+        vps: "VPS",
+        apps: "Aplikacje",
+        dedicated: "Dedykowane",
+      },
+    },
     plans: [
       {
         name: "Minecraft",
@@ -1091,7 +1266,7 @@ const ru: Dictionary = {
     items: [
       {
         title: "Игровые серверы",
-        desc: "Minecraft, Rust, Palworld и Discord-боты с мгновенным запуском и anti-DDoS в цене.",
+        desc: "Более 100 шаблонов игровых серверов, включая Minecraft, Rust, Palworld и Discord-ботов, с мгновенным запуском и anti-DDoS в цене.",
         points: [
           "Мгновенная настройка",
           "Anti-DDoS включён",
@@ -1108,6 +1283,49 @@ const ru: Dictionary = {
           "Мгновенная установка ОС",
           "Фильтрация DDoS в каждом тарифе",
         ],
+      },
+    ],
+  },
+  advisor: {
+    eyebrow: "Подбор сервера",
+    titleBefore: "Найдите подходящую",
+    titleAccent: "точку старта",
+    lead: "Расскажите, что вы создаёте, и мы подскажем услугу AlfaHost, рассчитанную на эту задачу.",
+    prompt: "Что вы запускаете?",
+    recommendation: "Рекомендуем для вас",
+    explore: "Смотреть пакеты",
+    includedTitle: "В каждом тарифе есть",
+    included: ["Постоянная фильтрация Anti-DDoS", "Поддержка человека, когда она нужна", "Инфраструктура в ЕС"],
+    stepsTitle: "От идеи до онлайн",
+    steps: [
+      { value: "01", title: "Выберите задачу", copy: "Начните с услуги, соответствующей вашему сценарию." },
+      { value: "02", title: "Подберите конфигурацию", copy: "Сравните актуальные пакеты, локации и доступные ресурсы." },
+      { value: "03", title: "Запуститесь уверенно", copy: "Выведите игровой мир, приложение или проект онлайн с защитой в тарифе." },
+    ],
+    choices: [
+      {
+        shortLabel: "Играйте с друзьями",
+        title: "Хостинг игровых серверов",
+        copy: "Для миров Minecraft, вайпов Rust, сессий Palworld и Discord-ботов, которым нужны низкая задержка и готовые игровые ноды.",
+        location: "Варшава, Польша",
+        highlights: ["Быстрый запуск игрового сервера", "Моды и образы в несколько кликов", "Anti-DDoS для игрового трафика"],
+        href: "game-servers",
+      },
+      {
+        shortLabel: "Создавайте и тестируйте",
+        title: "NAT VPS",
+        copy: "Для dev-сред, небольших сервисов, ботов и homelab-проектов, где важнее всего гибкий Linux-сервер.",
+        location: "Варшава, Польша",
+        highlights: ["Полный root-доступ", "20 публичных портов", "Гибкие CPU, RAM и хранилище"],
+        href: "nat-vps",
+      },
+      {
+        shortLabel: "Запустите приложение",
+        title: "KVM VPS",
+        copy: "Для сайтов, API, CI-раннеров и приватных сервисов, которым полезны отдельный виртуальный сервер и публичный IPv4.",
+        location: "Польша, Германия или Нидерланды",
+        highlights: ["Виртуализация KVM", "Публичный IPv4 и SSD", "Root-доступ для вашего стека"],
+        href: "vps",
       },
     ],
   },
@@ -1186,6 +1404,28 @@ const ru: Dictionary = {
     antiddos: "Anti-DDoS",
     buyPackage: "Заказать пакет",
     loadingOffer: "Загрузка тарифа…",
+    catalog: {
+      searchLabel: "Поиск игровых серверов",
+      searchPlaceholder: "Поиск по названию игры",
+      productSearchLabel: "Поиск продуктов",
+      productSearchPlaceholder: "Поиск по названию продукта",
+      results: "Показано {shown} из {total} игр",
+      productResults: "Показано {shown} из {total} продуктов",
+      noResults: "Подходящие продукты не найдены.",
+      filtersLabel: "Фильтр по категории",
+      filters: {
+        all: "Все",
+        popular: "Популярные",
+        survival: "Выживание",
+        shooter: "Шутеры",
+        sandbox: "Песочница",
+        simulation: "Симуляторы",
+        other: "Другие",
+        vps: "VPS",
+        apps: "Приложения",
+        dedicated: "Выделенные",
+      },
+    },
     plans: [
       {
         name: "Minecraft",
@@ -1472,6 +1712,11 @@ const dictionaries: Record<Locale, Dictionary> = { en, pl, ru };
 
 export const planSlugs = papiOffers.en.map((offer) => offer.slug);
 
+/** Discord bot hosting remains part of the games catalogue despite PAPI's app category. */
+export function isGameServerPlan(plan: Pick<OfferPlan, "slug" | "category">): boolean {
+  return plan.category === "game" || plan.slug === "discord";
+}
+
 export function getDictionary(locale: Locale): Dictionary {
   const dictionary = dictionaries[locale];
   const range = (values: number[]) => values[0] === values[1] ? `${values[0]}` : `${values[0]}–${values[1]}`;
@@ -1491,6 +1736,7 @@ export function getDictionary(locale: Locale): Dictionary {
       includes: [ram, disk],
       ...editorial,
       name: offer.name, slug: offer.slug, available: offer.available,
+      category: offer.category,
       cpu: offer.cpu, ram, disk, price: offer.from.standard_formatted,
       summary: offer.summary, description,
       ...(offer.slug === "vps-nat" ? {

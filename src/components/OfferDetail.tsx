@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { MapPin } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import { localePath } from "@/i18n/config";
-import type { Dictionary, OfferPlan } from "@/i18n/dictionaries";
+import { isGameServerPlan, type Dictionary, type OfferPlan } from "@/i18n/dictionaries";
 import { asset } from "@/lib/basePath";
 import { papiBaseUrl } from "@/lib/currency";
 import { legalEntity } from "@/lib/legal";
@@ -55,7 +55,7 @@ type Props = {
 };
 
 export default function OfferDetail({ locale, t, plan, others, showHero = true }: Props) {
-  const bg = asset(offerImage(plan.slug));
+  const bg = asset(offerImage(plan.slug, plan.category));
   const currencyCtx = useOptionalCurrency();
   const currency = currencyCtx?.currency ?? "PLN";
   const [offer, setOffer] = useState<ApiOffer | null>(null);
@@ -169,7 +169,7 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
                     <li>
                       <span>{t.disk}</span>
                       <strong>
-                        {pkg.disk_gb} GB{plan.slug.startsWith("vps-kvm-") ? " SSD" : ["minecraft", "rust", "palworld", "discord"].includes(plan.slug) ? " NVMe" : ""}
+                        {pkg.disk_gb} GB{plan.slug.startsWith("vps-kvm-") ? " SSD" : isGameServerPlan(plan) ? " NVMe" : ""}
                       </strong>
                     </li>
                     {pkg.backups > 0 ? (
@@ -248,7 +248,7 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
                   <span
                     className={styles.otherMedia}
                     style={{
-                      backgroundImage: `url(${asset(offerImage(item.slug))})`,
+                      backgroundImage: `url(${asset(offerImage(item.slug, item.category))})`,
                     }}
                     aria-hidden
                   />

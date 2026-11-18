@@ -34,7 +34,7 @@ export default function ScrollReveal() {
       }, { threshold: 0.15 });
 
       document.querySelectorAll(
-        "#why h2, #services h2, #offer h2, #protection h2, #faq h2, #why ol > li, #offer ul > li, [data-motion-reveal]",
+        "#why h2, #services h2, #solution-finder h2, #offer h2, #protection h2, #faq h2, #why ol > li, #offer ul > li, [data-motion-reveal]",
       ).forEach((element) => {
         // Leave everything already visible on load still and immediately readable.
         if (element.getBoundingClientRect().top >= window.innerHeight) observer?.observe(element);

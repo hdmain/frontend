@@ -1,5 +1,5 @@
 import type { Dictionary } from "@/i18n/dictionaries";
-import { getDictionary } from "@/i18n/dictionaries";
+import { getDictionary, isGameServerPlan } from "@/i18n/dictionaries";
 import { Gamepad2, Network, Server, ArrowUpRight } from "lucide-react";
 import { asset } from "@/lib/basePath";
 import { localePath, type Locale } from "@/i18n/config";
@@ -14,7 +14,7 @@ type Props = { t: Dictionary["services"]; locale?: Locale };
 export default function Services({ t, locale = "en" }: Props) {
   const offer = getDictionary(locale).offer;
   const nat = offer.plans.find((plan) => plan.slug === "vps-nat")!;
-  const games = offer.plans.filter((plan) => ["minecraft", "rust", "palworld", "discord"].includes(plan.slug) && (plan.available ?? true));
+  const games = offer.plans.filter((plan) => isGameServerPlan(plan) && (plan.available ?? true));
   const kvm = offer.plans.filter((plan) => plan.slug.startsWith("vps-kvm-") && (plan.available ?? true));
   const kvmCopy = {
     pl: { title: "VPS KVM", desc: "Serwery wirtualne w Polsce, Niemczech i Holandii. Dobierz zasoby oraz system do swoich aplikacji.", points: ["Wirtualizacja KVM", "Pełny dostęp administracyjny", "Publiczne IPv4", "Dyski SSD"] },

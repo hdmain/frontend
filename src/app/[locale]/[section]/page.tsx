@@ -15,7 +15,7 @@ import InfrastructureGallery from "@/components/InfrastructureGallery";
 import ContactChannels from "@/components/ContactChannels";
 import { contactCopy } from "@/lib/contact";
 import { isLocale, localeHref, localePath, type Locale } from "@/i18n/config";
-import { getDictionary } from "@/i18n/dictionaries";
+import { getDictionary, isGameServerPlan } from "@/i18n/dictionaries";
 import { isSiteSection, navigationCopy, offerLocation, serviceNavigationCopy, serverLocationCopy, siteSections, type SiteSection } from "@/lib/siteNavigation";
 import { alternatesForLocale, canonicalForLocale, ogLocale, SITE_NAME } from "@/lib/seo";
 import styles from "../../page.module.css";
@@ -28,7 +28,7 @@ function pageContent(locale: Locale, section: SiteSection) {
   const n = navigationCopy[locale];
   if (section === "brand-assets") return { ...brandCopy[locale], image: "/media/hero-dc.jpg" };
   if (section === "contact") return { title: contactCopy[locale].title, lead: contactCopy[locale].lead, image: "/media/hero-dc.jpg" };
-  if (section === "hosting") return { title: serviceNavigationCopy[locale].catalog, lead: t.services.lead, image: "/media/hero-dc.jpg" };
+  if (section === "hosting") return { title: serviceNavigationCopy[locale].catalog, lead: serviceNavigationCopy[locale].catalogLead, image: "/media/hero-dc.jpg" };
   const plan = t.offer.plans.find((item) => item.slug === (section === "nat-vps" ? "vps-nat" : "vps-kvm-de"))!;
   if (section === "game-servers") return { title: n.games, lead: t.services.items[0].desc, image: "/media/game-servers-hero.webp", points: t.services.items[0].points };
   if (section === "vps") return { title: n.vps, lead: n.vpsDesc, image: "/media/hero-dc.jpg", points: plan.highlights };
@@ -53,15 +53,21 @@ export default async function SectionPage({ params }: { params: Promise<{ locale
   const content = pageContent(locale, section);
   const plan = t.offer.plans.find((item) => item.slug === (section === "nat-vps" ? "vps-nat" : "vps-kvm-de"))!;
   const product = section === "hosting" || section === "game-servers" || section === "nat-vps" || section === "vps";
-  const gameOffer = { ...t.offer, title: n.chooseGame, lead: n.gamesDesc, plans: t.offer.plans.filter((item) => ["minecraft", "rust", "palworld", "discord"].includes(item.slug)) };
+  const gameOffer = { ...t.offer, title: n.chooseGame, lead: n.gamesDesc, plans: t.offer.plans.filter(isGameServerPlan) };
   const kvmOffer = { ...t.offer, title: n.vps, lead: n.vpsDesc, plans: t.offer.plans.filter((item) => item.slug.startsWith("vps-kvm-")) };
+  const allOffer = {
+    ...t.offer,
+    title: serviceNavigationCopy[locale].catalog,
+    lead: serviceNavigationCopy[locale].catalogLead,
+    plans: t.offer.plans,
+  };
 
   return (
     <div className={styles.page}>
       <SiteHeader locale={locale} t={t.nav} path={section} />
       <main>
-        <PageIntro {...content} back={section === "game-servers" ? { href: localeHref(locale, "#services"), label: serviceNavigationCopy[locale].back } : undefined} location={section === "nat-vps" || section === "game-servers" || section === "infrastructure" ? offerLocation(locale, "vps-nat") : product ? serverLocationCopy[locale] : undefined} status={undefined} action={product ? { href: "#offer", label: section === "game-servers" ? n.chooseGame : section === "hosting" ? serviceNavigationCopy[locale].viewAll : n.configurations } : undefined} />
-        {section === "hosting" && <Offer locale={locale} t={t.offer} />}
+        <PageIntro {...content} back={section === "game-servers" ? { href: localeHref(locale, "#services"), label: serviceNavigationCopy[locale].back } : undefined} location={section === "nat-vps" || section === "game-servers" || section === "infrastructure" ? offerLocation(locale, "vps-nat") : product ? serverLocationCopy[locale] : undefined} status={undefined} action={product ? { href: "#offer", label: section === "game-servers" ? n.chooseGame : section === "hosting" ? n.all : n.configurations } : undefined} />
+        {section === "hosting" && <Offer locale={locale} t={allOffer} fullCatalog />}
         {section === "contact" && <ContactChannels locale={locale} />}
         {section === "brand-assets" && <BrandAssets locale={locale} />}
         {section === "game-servers" && <Offer locale={locale} t={gameOffer} />}

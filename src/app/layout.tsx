@@ -103,21 +103,16 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" data-theme="dark" suppressHydrationWarning>
-      <head>
-        <script
+      <body>
+        <Script id="theme-init" strategy="beforeInteractive">
+          {'try{document.documentElement.dataset.theme=localStorage.getItem("alfahost-theme")==="light"?"light":"dark"}catch{}'}
+        </Script>
+        <Providers>{children}</Providers>
+        <Script
           id="trustpilot-bootstrap"
           src="https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js"
-          async
+          strategy="afterInteractive"
         />
-        <script
-          id="theme-init"
-          dangerouslySetInnerHTML={{
-            __html: 'try{document.documentElement.dataset.theme=localStorage.getItem("alfahost-theme")==="light"?"light":"dark"}catch{}',
-          }}
-        />
-      </head>
-      <body>
-        <Providers>{children}</Providers>
         <Script
           id="website-jsonld"
           type="application/ld+json"

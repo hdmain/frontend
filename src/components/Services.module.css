@@ -21,5 +21,5 @@
 :global([data-theme="light"]) .card { background: var(--surface); }
 :global([data-theme="light"]) .visual::after { background: linear-gradient(0deg, rgba(12, 18, 28, .7), transparent 70%); }
 :global([data-theme="light"]) .visual svg { color: #fff; }
-@media (max-width: 1000px) { .stack { grid-template-columns: 1fr; } }
-@media (max-width: 700px) { .section { padding: 65px 0; } .card { padding-inline: 24px; } .visual { margin-inline: -24px; padding-inline: 24px; } }
+@media (max-width: 1000px) { .stack { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 700px) { .section { padding: 65px 0; } .stack { grid-template-columns: 1fr; } .card { padding-inline: 24px; } .visual { margin-inline: -24px; padding-inline: 24px; } }

@@ -7,14 +7,13 @@ import { useOptionalCurrency } from "./CurrencyProvider";
 import styles from "./SiteHeader.module.css";
 
 const slugsByPath: Record<string, string[]> = {
-  "game-servers": ["minecraft", "rust", "palworld", "discord"],
+  hosting: [],
   "nat-vps": ["vps-nat"],
   vps: ["vps-kvm-pl", "vps-kvm-de", "vps-kvm-nl"],
   "offer/vps-kvm-pl": ["vps-kvm-pl"],
   "offer/vps-kvm-de": ["vps-kvm-de"],
   "offer/vps-kvm-nl": ["vps-kvm-nl"],
   "offer/dedicated": ["dedicated"],
-  "offer/torrent-box": ["torrent-box"],
 };
 const labels = {
   pl: { from: "Od", period: "/mies." },
@@ -24,7 +23,11 @@ const labels = {
 
 export default function MenuStartingPrice({ path, locale }: { path: string; locale: Locale }) {
   const currency = useOptionalCurrency();
-  const slugs = slugsByPath[path];
+  const slugs = path === "game-servers"
+    ? offers[locale].filter((offer) => offer.category === "game" || offer.slug === "discord").map((offer) => offer.slug)
+    : path === "hosting"
+      ? offers[locale].map((offer) => offer.slug)
+      : slugsByPath[path];
   if (!slugs) return null;
   const hasLivePrices = !!currency && Object.keys(currency.prices).length > 0;
   // The snapshot contains PLN prices; don't show these under a different currency.
