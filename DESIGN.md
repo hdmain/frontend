@@ -1,5 +1,7 @@
 # AlfaHost visual direction
 
+Black Weekend campaign: November 27–30, 25% off all products and services with the required promo code `BlackWeekend25`. Use near-black surfaces, warm gold accents and bold Syne typography. The persistent shared-header banner, homepage hero coupon and footer callout use localized campaign copy from `src/lib/blackWeekend.ts`. Retain the crimson wolf mark, saved light-theme preference, language/currency controls and live catalogue pricing. Advertised savings require the code at checkout; catalogue prices remain authoritative.
+
 Cinematic dark hosting storefront. Preserve existing English, Polish and Russian content, currency selection, product availability and offer routes.
 
 Use near-black charcoal surfaces, warm off-white text and a focused crimson accent. Syne is the display voice; Manrope handles reading and controls. Large, balanced headings and generous section spacing establish hierarchy. The existing data-centre photograph is the hero's visual anchor, desaturated with crimson lighting and a dark directional scrim. Photography is illustrative; it does not certify a specific facility.

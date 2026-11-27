@@ -6,7 +6,7 @@
 .button:active { transform: translateY(1px); }
 .button:focus-visible { outline: 2px solid var(--accent-hot); outline-offset: 4px; }
 .button:disabled, .button[data-disabled] { opacity: .45; pointer-events: none; }
-.primary { background: var(--accent); color: #fff; }
+.primary { background: var(--accent); color: var(--void); }
 .primary:hover { background: var(--accent-hot); }
 .outline { border-color: var(--line-strong); color: var(--ink); background: transparent; }
 .outline:hover, .ghost:hover { background: var(--panel-2); border-color: var(--muted); }

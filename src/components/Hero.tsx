@@ -4,13 +4,14 @@ import { localePath, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { asset } from "@/lib/basePath";
 import { Button } from "./ui/button";
+import BlackWeekendPromo from "./BlackWeekendPromo";
+import { blackWeekendCopy } from "@/lib/blackWeekend";
 import styles from "./Hero.module.css";
 
 type Props = { t: Dictionary["hero"]; locale: Locale };
 
 export default function Hero({ t, locale }: Props) {
-  const words = t.phrases[0].split(" ");
-  const last = words.pop();
+  const promo = blackWeekendCopy[locale];
   const icons = [Activity, ShieldCheck, Zap];
   return (
     <section className={styles.hero} id="top">
@@ -20,13 +21,15 @@ export default function Hero({ t, locale }: Props) {
       </div>
       <div className={`container ${styles.stage}`}>
         <div className={styles.copy}>
-          <h1 className={styles.headline}>{words.join(" ")} <span>{last}</span></h1>
-          <p className={styles.lede}>{t.lede}</p>
+          <p className={styles.kicker}>{promo.kicker}</p>
+          <h1 className={styles.headline}>BLACK<br /><span>WEEKEND.</span></h1>
+          <p className={styles.lede}>{promo.description}</p>
           <div className={styles.actions}>
-            <Button render={<a href="#services" />} nativeButton={false} role="link" size="lg">{t.ctaOffer}<ArrowUpRight size={18} aria-hidden="true" /></Button>
+            <Button render={<a href="#services" />} nativeButton={false} role="link" size="lg">{promo.cta}</Button>
             <Button render={<a href={localePath(locale, "contact")} />} nativeButton={false} role="link" size="lg" variant="outline">{t.ctaContact}<ArrowUpRight size={18} aria-hidden="true" /></Button>
           </div>
         </div>
+        <BlackWeekendPromo locale={locale} />
         <a href="#why" className={styles.scroll} aria-label={t.positivesLabel}><ArrowDown size={18} /></a>
       </div>
       <div className={styles.benefitBar}>
