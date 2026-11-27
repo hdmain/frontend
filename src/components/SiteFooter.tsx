@@ -16,7 +16,7 @@ type Props = {
 export default function SiteFooter({ locale, t }: Props) {
   return (
     <footer className={styles.footer} id="contact">
-      <div className="container"><BlackWeekendPromo locale={locale} compact /></div>
+      <div className="container"><BlackWeekendPromo locale={locale} /></div>
       <div className={`container ${styles.inner}`}>
         <div className={styles.brandCol}>
           <a href={localeHref(locale)} className={styles.brand}>
