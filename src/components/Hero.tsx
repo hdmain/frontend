@@ -18,7 +18,7 @@ export default function Hero({ t, locale }: Props) {
   return (
     <section className={styles.hero} id="top">
       <div className={`${campaign.theme} ${styles.campaign}`}>
-        <div className="container">
+        <div className={`container ${styles.stage}`}>
           <div className={styles.copy}>
             <p className={`${campaign.meta} ${styles.meta}`}>
               <span className={campaign.name}>{BLACK_WEEKEND_NAME}</span>
@@ -29,7 +29,7 @@ export default function Hero({ t, locale }: Props) {
               <span className={styles.scope}>{promo.scope}</span>
             </h1>
             <div className={styles.actions}>
-              <Button render={<a href="#services" />} nativeButton={false} role="link" size="lg" className={campaign.primaryAction}>
+              <Button render={<a href="#services" />} nativeButton={false} role="link" size="lg" className={`${campaign.primaryAction} ${styles.cta}`}>
                 {promo.cta}
               </Button>
               <PromoCode locale={locale} />
@@ -39,16 +39,18 @@ export default function Hero({ t, locale }: Props) {
               <a href={localePath(locale, "contact")}>{t.ctaContact}</a>
             </div>
           </div>
-          <div className={styles.photograph}>
-            <Image
-              src={asset("/media/hero-dc.jpg")}
-              alt=""
-              fill
-              fetchPriority="high"
-              loading="eager"
-              sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 1240px) calc(100vw - 64px), 1176px"
-              className={styles.image}
-            />
+          <div className={styles.frame}>
+            <div className={styles.photograph}>
+              <Image
+                src={asset("/media/hero-dc.jpg")}
+                alt=""
+                fill
+                fetchPriority="high"
+                loading="eager"
+                sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 820px) calc(100vw - 64px), (max-width: 1240px) 51vw, 608px"
+                className={styles.image}
+              />
+            </div>
           </div>
         </div>
       </div>
