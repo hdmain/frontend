@@ -21,8 +21,8 @@ export default function PromoCode({ locale, compact = false }: { locale: Locale;
 
   return (
     <div className={compact ? `${styles.coupon} ${styles.couponCompact}` : styles.coupon}>
-      <span className={compact ? "sr-only" : styles.codeLabel}>{t.codeLabel}</span>
       <div className={styles.codeRow}>
+        <span className="sr-only">{t.codeLabel}</span>
         <code>{BLACK_WEEKEND_CODE}</code>
         <button type="button" onClick={copy} aria-label={t.copy} title={t.copy}>
           {status === "copied" ? <Check size={17} aria-hidden="true" /> : <Copy size={17} aria-hidden="true" />}

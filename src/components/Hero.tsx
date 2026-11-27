@@ -1,11 +1,12 @@
 import Image from "next/image";
-import { Activity, CalendarDays, ShieldCheck, Zap } from "lucide-react";
+import { Activity, ShieldCheck, Zap } from "lucide-react";
 import { localePath, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { asset } from "@/lib/basePath";
 import { BLACK_WEEKEND_NAME, blackWeekendCopy } from "@/lib/blackWeekend";
 import PromoCode from "./PromoCode";
 import { Button } from "./ui/button";
+import campaign from "./BlackWeekend.module.css";
 import styles from "./Hero.module.css";
 
 type Props = { t: Dictionary["hero"]; locale: Locale };
@@ -16,8 +17,28 @@ export default function Hero({ t, locale }: Props) {
 
   return (
     <section className={styles.hero} id="top">
-      <div className={styles.campaign}>
-        <div className={styles.scene} aria-hidden="true">
+      <div className={`${campaign.theme} ${styles.campaign}`}>
+        <div className="container">
+          <div className={styles.copy}>
+            <p className={`${campaign.meta} ${styles.meta}`}>
+              <span className={campaign.name}>{BLACK_WEEKEND_NAME}</span>
+              <span>{promo.dates}</span>
+            </p>
+            <h1 className={styles.headline}>
+              {promo.headline}
+              <span className={styles.scope}>{promo.scope}</span>
+            </h1>
+            <div className={styles.actions}>
+              <Button render={<a href="#services" />} nativeButton={false} role="link" size="lg" className={campaign.primaryAction}>
+                {promo.cta}
+              </Button>
+              <PromoCode locale={locale} />
+            </div>
+            <div className={styles.support}>
+              <p>{promo.instruction}</p>
+              <a href={localePath(locale, "contact")}>{t.ctaContact}</a>
+            </div>
+          </div>
           <div className={styles.photograph}>
             <Image
               src={asset("/media/hero-dc.jpg")}
@@ -25,41 +46,9 @@ export default function Hero({ t, locale }: Props) {
               fill
               fetchPriority="high"
               loading="eager"
-              sizes="(max-width: 850px) 100vw, 78vw"
+              sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 1240px) calc(100vw - 64px), 1176px"
               className={styles.image}
             />
-          </div>
-        </div>
-        <div className={`container ${styles.stage}`}>
-          <div className={styles.identity}>
-            <p className={styles.dates}><CalendarDays size={16} aria-hidden="true" />{promo.dates}</p>
-            <p className={styles.event} aria-hidden="true">{BLACK_WEEKEND_NAME}</p>
-          </div>
-
-          <h1 className={styles.discount}>
-            <span className="sr-only">{BLACK_WEEKEND_NAME}. {promo.offer}</span>
-            <span className={styles.halo} aria-hidden="true" />
-            <span className={styles.figure} aria-hidden="true">
-              <span className={styles.amount}>25</span>
-              <span className={styles.notation}>
-                <span className={styles.percent}>%</span>
-                <span className={styles.off}>{promo.off}</span>
-              </span>
-            </span>
-          </h1>
-
-          <div className={styles.details}>
-            <p className={styles.scope}>{promo.scope}</p>
-            <div className={styles.redeem}>
-              <PromoCode locale={locale} />
-              <p className={styles.instruction}>{promo.instruction}</p>
-            </div>
-            <div className={styles.actions}>
-              <Button render={<a href="#services" />} nativeButton={false} role="link" size="lg" className={styles.shop}>
-                {promo.cta}
-              </Button>
-              <a className={styles.contact} href={localePath(locale, "contact")}>{t.ctaContact}</a>
-            </div>
           </div>
         </div>
       </div>
