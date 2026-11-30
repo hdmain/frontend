@@ -30,16 +30,14 @@ export default function SaleBanner({ locale }: { locale: Locale }) {
           <span className={`${campaign.name} ${styles.name}`}>{BLACK_WEEKEND_NAME}</span>
           <strong>{t.offer}</strong>
         </a>
+        <div className={styles.countdown}>
+          <span aria-hidden="true">{t.endsIn}</span>
+          <span role="timer" aria-label={`${t.endsIn} ${accessibleTime}`} className={styles.clock}>
+            {days}{t.daySuffix} {time}
+          </span>
+        </div>
         <div className={styles.redeem}>
-          <div className={styles.timing}>
-            <span className={styles.dates}>{t.dates}</span>
-            <span className={styles.countdown}>
-              <span aria-hidden="true">{t.endsIn}</span>
-              <span role="timer" aria-label={`${t.endsIn} ${accessibleTime}`} className={styles.clock}>
-                {days}{t.daySuffix} {time}
-              </span>
-            </span>
-          </div>
+          <span className={styles.dates}>{t.dates}</span>
           <PromoCode locale={locale} compact />
         </div>
       </div>
