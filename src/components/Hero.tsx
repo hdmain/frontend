@@ -6,6 +6,7 @@ import { localePath, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { asset } from "@/lib/basePath";
 import { BLACK_WEEKEND_NAME, blackWeekendCopy } from "@/lib/blackWeekend";
+import BlackWeekendCountdown from "./BlackWeekendCountdown";
 import PromoCode from "./PromoCode";
 import { Button } from "./ui/button";
 import { useBlackWeekendActive } from "./useBlackWeekend";
@@ -35,11 +36,14 @@ export default function Hero({ t, locale }: Props) {
               {active && <span className={styles.scope}>{promo.scope}</span>}
             </h1>
             {!active && <p className={styles.scope}>{t.lede}</p>}
-            <div className={styles.actions}>
-              <Button render={<a href="#services" />} nativeButton={false} role="link" size="lg" className={`${campaign.primaryAction} ${styles.cta}`}>
-                {active ? promo.cta : t.ctaOffer}
-              </Button>
-              {active && <PromoCode locale={locale} />}
+            <div className={styles.offerControls}>
+              {active && <BlackWeekendCountdown locale={locale} className={styles.countdown} />}
+              <div className={styles.actions}>
+                <Button render={<a href="#services" />} nativeButton={false} role="link" size="lg" className={`${campaign.primaryAction} ${styles.cta}`}>
+                  {active ? promo.cta : t.ctaOffer}
+                </Button>
+                {active && <PromoCode locale={locale} />}
+              </div>
             </div>
             <div className={styles.support}>
               {active && <p>{promo.instruction}</p>}

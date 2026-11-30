@@ -24,6 +24,10 @@
 .meta span + span { padding-inline-start: 12px; border-inline-start: 1px solid var(--campaign-line-strong); }
 .name { color: var(--campaign-gold); font-weight: 700; white-space: nowrap; }
 
+.countdown { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.countdownLabel { font-size: .875rem; font-weight: 700; }
+.clock { font-family: var(--font-price); font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.25; white-space: nowrap; }
+
 .theme .primaryAction {
   min-height: 48px;
   max-width: 100%;

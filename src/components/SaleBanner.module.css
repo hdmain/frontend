@@ -25,24 +25,11 @@
 .dates { color: var(--campaign-muted); white-space: nowrap; }
 .countdown {
   grid-area: countdown;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
   padding: 6px 12px;
   border-radius: 6px;
   background: color-mix(in srgb, var(--campaign-gold) 78%, var(--campaign-ink));
   color: var(--campaign-background);
-  font-weight: 700;
-  white-space: nowrap;
-}
-
-.clock {
-  font-family: var(--font-price);
   font-size: 1.25rem;
-  font-weight: 600;
-  font-variant-numeric: tabular-nums;
-  line-height: 1.25;
 }
 
 @media (max-width: 1150px) {

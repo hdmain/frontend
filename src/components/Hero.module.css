@@ -41,12 +41,20 @@
   letter-spacing: -.025em;
 }
 
-.actions {
-  display: flex;
+.offerControls { width: fit-content; max-width: 100%; margin-top: 26px; }
+
+.countdown {
   flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 30px;
+  padding: 9px 15px;
+  border: 1px solid color-mix(in srgb, var(--campaign-gold) 40%, var(--campaign-line));
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--campaign-background) 91%, var(--campaign-gold));
+  color: var(--campaign-gold);
+  font-size: clamp(1.625rem, 6.5cqi, 2rem);
 }
+
+.countdown + .actions { margin-top: 16px; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; }
 
 .campaign .actions .cta { background: color-mix(in srgb, var(--campaign-ink) 72%, var(--campaign-gold)); }
 .campaign .actions .cta:hover { background: color-mix(in srgb, var(--campaign-ink) 52%, var(--campaign-gold)); }
