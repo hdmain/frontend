@@ -15,6 +15,8 @@ import PaymentMethods from "./PaymentMethods";
 import styles from "./OfferDetail.module.css";
 import LocationFlags from "./LocationFlags";
 import { numericPrice } from "@/lib/prices";
+import BlackWeekendPrice from "./BlackWeekendPrice";
+import { useBlackWeekendActive } from "./useBlackWeekend";
 
 type ApiPackage = {
   id: string;
@@ -58,13 +60,15 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
   const bg = asset(offerImage(plan.slug, plan.category));
   const currencyCtx = useOptionalCurrency();
   const currency = currencyCtx?.currency ?? "PLN";
-  const [offer, setOffer] = useState<ApiOffer | null>(null);
-  const [loading, setLoading] = useState(true);
+  const blackWeekend = useBlackWeekendActive();
+  const offerKey = `${plan.slug}:${locale}:${currency}`;
+  const [offerData, setOfferData] = useState<{ key: string; offer: ApiOffer | null }>();
+  const loading = offerData?.key !== offerKey;
+  const offer = loading ? null : offerData.offer;
 
   useEffect(() => {
     let cancelled = false;
     const load = async () => {
-      setLoading(true);
       try {
         const res = await fetch(
           `${papiBaseUrl()}/v1/offers/${plan.slug}?lang=${locale}&currency=${currency}`,
@@ -74,18 +78,16 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
         const data = JSON.parse(await res.text(), (_key, value: unknown) =>
           typeof value === "string" ? value.replace(/\u2014/g, "-") : value,
         ) as { offer: ApiOffer };
-        if (!cancelled) setOffer(data.offer);
+        if (!cancelled) setOfferData({ key: offerKey, offer: data.offer });
       } catch {
-        if (!cancelled) setOffer(null);
-      } finally {
-        if (!cancelled) setLoading(false);
+        if (!cancelled) setOfferData({ key: offerKey, offer: null });
       }
     };
     void load();
     return () => {
       cancelled = true;
     };
-  }, [plan.slug, locale, currency]);
+  }, [plan.slug, locale, currency, offerKey]);
 
   const title = plan.slug.startsWith("vps-kvm-") ? "VPS KVM" : offer?.name || plan.name;
   const summary = offer?.summary || plan.summary;
@@ -135,8 +137,9 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
           <div className={styles.packageGrid}>
             {packages.map((pkg) => {
               const regularPrice = pkg.price_list_formatted || pkg.price_formatted;
-              const onSale = pkg.discounted === true && !!pkg.price_sale_formatted && numericPrice(pkg.price_sale_formatted) < numericPrice(regularPrice);
-              const price = onSale ? pkg.price_sale_formatted : pkg.price_formatted;
+              const salePrice = pkg.price_sale_formatted;
+              const onSale = pkg.discounted === true && !!salePrice && numericPrice(salePrice) < numericPrice(regularPrice);
+              const price = onSale && salePrice ? salePrice : pkg.price_formatted;
               const soldOut = pkg.sold_out === true || pkg.in_stock === false;
               const packageAvailable = available && !soldOut;
               return (
@@ -147,11 +150,13 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
                     <p>{pkg.tagline}</p>
                   </div>
                   <div>
-                  {onSale && <p className={styles.discount}><del aria-label={stockText.regular}>{regularPrice}</del></p>}
-                  <p className={`${styles.packagePrice} ${onSale ? styles.salePrice : ""}`}>
-                    <strong>{price}</strong>
-                    <span>{t.perMonth}</span>
-                  </p>
+                    <BlackWeekendPrice amount={price} currency={blackWeekend && packageAvailable ? currency : undefined} locale={locale} period={t.perMonth}>
+                      {onSale && <p className={styles.discount}><del aria-label={stockText.regular}>{regularPrice}</del></p>}
+                      <p className={`${styles.packagePrice} ${onSale ? styles.salePrice : ""}`}>
+                        <strong>{price}</strong>
+                        <span>{t.perMonth}</span>
+                      </p>
+                    </BlackWeekendPrice>
                   </div>
                   <ul className={styles.packageSpecs}>
                     {plan.slug === "torrent-box" && <li>
@@ -239,6 +244,10 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
             {others.map((item) => {
               const otherLive = currencyCtx?.prices[item.slug];
               const otherPrice = otherLive?.standard || item.price;
+              const otherAvailable = otherLive?.available ?? item.available ?? true;
+              const saleCurrency = blackWeekend && otherAvailable && (otherLive?.standard || currency === "PLN")
+                ? currency
+                : undefined;
               return (
                 <a
                   key={item.slug}
@@ -253,10 +262,9 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
                     aria-hidden
                   />
                   <strong>{item.name}</strong>
-                  <span>
-                    {t.from} {otherPrice}
-                    {t.perMonth}
-                  </span>
+                  <BlackWeekendPrice amount={otherPrice} currency={saleCurrency} locale={locale} from={t.from} period={t.perMonth}>
+                    <span>{t.from} {otherPrice}{t.perMonth}</span>
+                  </BlackWeekendPrice>
                 </a>
               );
             })}

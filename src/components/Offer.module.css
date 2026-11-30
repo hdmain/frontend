@@ -30,6 +30,8 @@
 .summary { color: var(--muted); font-size: .78rem; line-height: 1.8; }
 .meta { display: flex; flex-wrap: wrap; gap: 12px; font-size: .67rem; color: var(--muted); }
 .foot { display: flex; align-items: flex-end; justify-content: space-between; gap: 8px; border-top: 1px solid var(--line); padding-top: 20px; margin-top: auto; }
+.foot:has(> [data-black-weekend-price]) { display: grid; gap: 12px; }
+.foot:has(> [data-black-weekend-price]) .cta { max-width: none; }
 .price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px; }
 .from { width: 100%; font-size: .62rem; color: var(--muted); margin-bottom: 2px; }
 .amount { font-family: var(--font-price); font-size: 1.45rem; font-weight: 600; letter-spacing: 0; font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }

@@ -30,6 +30,14 @@
 .clockPart { display: inline-flex; align-items: baseline; gap: .16em; }
 .clockUnit { font-family: var(--font-sans); font-size: max(.6875rem, .55em); }
 
+.priceComparison { display: grid; gap: 4px; font-family: var(--font-sans); font-weight: 400; }
+.reducedPrice { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 5px; font-size: .8125rem; color: var(--muted); }
+.reducedPrice strong { color: var(--accent); font-family: var(--font-price); font-size: 1.45rem; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.priceCode { color: var(--ink); font-size: .8125rem; }
+.priceCode code { font-family: var(--font-price); font-weight: 600; white-space: nowrap; }
+.priorPrice { color: var(--muted); font-size: .8125rem; line-height: 1.4; }
+.priorPrice del { font-family: var(--font-price); font-weight: 600; white-space: nowrap; }
+
 .theme .primaryAction {
   min-height: 48px;
   max-width: 100%;
