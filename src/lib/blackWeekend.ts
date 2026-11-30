@@ -6,7 +6,7 @@ export const BLACK_WEEKEND_END = Date.parse("2026-12-01T00:00:00+01:00");
 export const blackWeekendCopy = {
   en: {
     dates: "November 27–30", offer: "25% off all products and services",
-    endsIn: "Ends in", daySuffix: "d",
+    endsIn: "Ends in", countdownUnits: { day: "d", hour: "h", minute: "min", second: "s" },
     headline: "25% off",
     scope: "On all products and services",
     instruction: "Use the promo code at checkout.",
@@ -15,7 +15,7 @@ export const blackWeekendCopy = {
   },
   pl: {
     dates: "27–30 listopada", offer: "25% zniżki na wszystkie produkty i usługi",
-    endsIn: "Koniec za", daySuffix: "d",
+    endsIn: "Koniec za", countdownUnits: { day: "d", hour: "godz.", minute: "min", second: "s" },
     headline: "25% taniej",
     scope: "Na wszystkie produkty i usługi",
     instruction: "Wpisz kod podczas składania zamówienia.",
@@ -24,7 +24,7 @@ export const blackWeekendCopy = {
   },
   ru: {
     dates: "27–30 ноября", offer: "Скидка 25% на все продукты и услуги",
-    endsIn: "До конца", daySuffix: "д",
+    endsIn: "До конца", countdownUnits: { day: "д", hour: "ч", minute: "мин", second: "с" },
     headline: "Скидка 25%",
     scope: "На все продукты и услуги",
     instruction: "Введите код при оформлении заказа.",
