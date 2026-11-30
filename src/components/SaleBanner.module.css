@@ -15,17 +15,25 @@
   font-size: .875rem;
 }
 
-.offer, .redeem { display: flex; align-items: center; gap: 14px; }
+.offer, .redeem, .timing { display: flex; align-items: center; gap: 14px; }
 .offer { min-width: 0; }
+.redeem { flex-shrink: 0; }
 .name { padding-inline-end: 14px; border-inline-end: 1px solid var(--campaign-line-strong); }
 .offer strong { font-weight: 600; line-height: 1.35; }
 .offer:hover strong { text-decoration: underline; }
 .dates { color: var(--campaign-muted); white-space: nowrap; }
+.countdown { display: inline-flex; align-items: baseline; gap: 6px; color: var(--campaign-muted); white-space: nowrap; }
+.clock { color: var(--campaign-gold); font-family: var(--font-price); font-weight: 600; font-variant-numeric: tabular-nums; }
+
+@media (max-width: 1000px) {
+  .offer, .timing { flex-direction: column; align-items: flex-start; gap: 3px; }
+  .name { padding-inline-end: 0; border-inline-end: 0; }
+}
 
 @media (max-width: 760px) {
-  .offer, .redeem { flex-direction: column; align-items: flex-start; gap: 4px; }
-  .redeem { flex-shrink: 0; align-items: flex-end; }
-  .name { padding-inline-end: 0; border-inline-end: 0; }
+  .redeem { flex-direction: column; align-items: flex-end; gap: 4px; }
+  .timing { align-items: flex-end; gap: 1px; line-height: 1.3; }
+  .countdown { font-size: .8125rem; }
 }
 
 @media (max-width: 420px) {

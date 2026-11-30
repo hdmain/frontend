@@ -1,3 +1,5 @@
+"use client";
+
 import Image from "next/image";
 import { Activity, ShieldCheck, Zap } from "lucide-react";
 import { localePath, type Locale } from "@/i18n/config";
@@ -6,12 +8,14 @@ import { asset } from "@/lib/basePath";
 import { BLACK_WEEKEND_NAME, blackWeekendCopy } from "@/lib/blackWeekend";
 import PromoCode from "./PromoCode";
 import { Button } from "./ui/button";
+import { useBlackWeekendActive } from "./useBlackWeekend";
 import campaign from "./BlackWeekend.module.css";
 import styles from "./Hero.module.css";
 
 type Props = { t: Dictionary["hero"]; locale: Locale };
 
 export default function Hero({ t, locale }: Props) {
+  const active = useBlackWeekendActive();
   const promo = blackWeekendCopy[locale];
   const icons = [Activity, ShieldCheck, Zap];
 
@@ -20,22 +24,25 @@ export default function Hero({ t, locale }: Props) {
       <div className={`${campaign.theme} ${styles.campaign}`}>
         <div className={`container ${styles.stage}`}>
           <div className={styles.copy}>
-            <p className={`${campaign.meta} ${styles.meta}`}>
-              <span className={campaign.name}>{BLACK_WEEKEND_NAME}</span>
-              <span>{promo.dates}</span>
-            </p>
-            <h1 className={styles.headline}>
-              {promo.headline}
-              <span className={styles.scope}>{promo.scope}</span>
+            {active && (
+              <p className={`${campaign.meta} ${styles.meta}`}>
+                <span className={campaign.name}>{BLACK_WEEKEND_NAME}</span>
+                <span>{promo.dates}</span>
+              </p>
+            )}
+            <h1 className={active ? styles.headline : styles.serviceHeadline}>
+              {active ? promo.headline : t.phrases[0]}
+              {active && <span className={styles.scope}>{promo.scope}</span>}
             </h1>
+            {!active && <p className={styles.scope}>{t.lede}</p>}
             <div className={styles.actions}>
               <Button render={<a href="#services" />} nativeButton={false} role="link" size="lg" className={`${campaign.primaryAction} ${styles.cta}`}>
-                {promo.cta}
+                {active ? promo.cta : t.ctaOffer}
               </Button>
-              <PromoCode locale={locale} />
+              {active && <PromoCode locale={locale} />}
             </div>
             <div className={styles.support}>
-              <p>{promo.instruction}</p>
+              {active && <p>{promo.instruction}</p>}
               <a href={localePath(locale, "contact")}>{t.ctaContact}</a>
             </div>
           </div>
