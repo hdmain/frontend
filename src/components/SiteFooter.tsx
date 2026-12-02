@@ -85,6 +85,11 @@ export default function SiteFooter({ locale, t }: Props) {
                   {t.discord}
                 </a>
               </li>
+              <li>
+                <a href="https://t.me/ALFAHOSTEU" target="_blank" rel="noopener noreferrer">
+                  Telegram
+                </a>
+              </li>
             </ul>
           </div>
           <div>
