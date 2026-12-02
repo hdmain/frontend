@@ -13,9 +13,7 @@ import {
   type CatalogFilter,
 } from "@/lib/gameCatalog";
 import { offerImage, offerPagePath } from "@/lib/siteNavigation";
-import BlackWeekendPrice from "./BlackWeekendPrice";
 import { useOptionalCurrency } from "./CurrencyProvider";
-import { useBlackWeekendActive } from "./useBlackWeekend";
 import SpotlightCard from "./effects/SpotlightCard";
 import { Icons } from "./Icons";
 import styles from "./Offer.module.css";
@@ -31,7 +29,6 @@ type Props = {
 
 export default function Offer({ locale, t, headingLevel: Heading = "h2", fullCatalog = false }: Props) {
   const currency = useOptionalCurrency();
-  const blackWeekend = useBlackWeekendActive();
   const [query, setQuery] = useState("");
   const isGameCatalogue = !fullCatalog && t.plans.length > 12 && t.plans.every(isGameServerPlan);
   const showCatalogTools = fullCatalog || isGameCatalogue;
@@ -99,9 +96,6 @@ export default function Offer({ locale, t, headingLevel: Heading = "h2", fullCat
             const live = currency?.prices[plan.slug];
             const available = live?.available ?? plan.available ?? true;
             const amount = live?.standard || plan.price;
-            const saleCurrency = blackWeekend && available && (live?.standard || currency?.currency === "PLN")
-              ? currency?.currency
-              : undefined;
             return (
               <li key={plan.slug}>
                 <SpotlightCard
@@ -132,13 +126,11 @@ export default function Offer({ locale, t, headingLevel: Heading = "h2", fullCat
                       </span>
                     </span>
                     <span className={styles.foot}>
-                      <BlackWeekendPrice amount={amount} currency={saleCurrency} locale={locale} from={t.from} period={t.perMonth}>
-                        <span className={styles.price}>
-                          <span className={styles.from}>{t.from}</span>
-                          <span className={styles.amount}>{amount}</span>
-                          <span className={styles.period}>{t.perMonth}</span>
-                        </span>
-                      </BlackWeekendPrice>
+                      <span className={styles.price}>
+                        <span className={styles.from}>{t.from}</span>
+                        <span className={styles.amount}>{amount}</span>
+                        <span className={styles.period}>{t.perMonth}</span>
+                      </span>
                       <span className={styles.cta}>
                         {available ? t.goToOffer : t.unavailable} {Icons.arrow}
                       </span>

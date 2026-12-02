@@ -3,7 +3,6 @@ import type { Dictionary } from "@/i18n/dictionaries";
 import WolfMark from "./WolfMark";
 import PaymentMethods from "./PaymentMethods";
 import TrustpilotWidget from "./TrustpilotWidget";
-import BlackWeekendPromo from "./BlackWeekendPromo";
 import styles from "./SiteFooter.module.css";
 
 const DISCORD_URL = "https://dc.alfahost.eu";
@@ -16,7 +15,6 @@ type Props = {
 export default function SiteFooter({ locale, t }: Props) {
   return (
     <footer className={styles.footer} id="contact">
-      <div className="container"><BlackWeekendPromo locale={locale} /></div>
       <div className={`container ${styles.inner}`}>
         <div className={styles.brandCol}>
           <a href={localeHref(locale)} className={styles.brand}>

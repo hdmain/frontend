@@ -11,7 +11,6 @@ import { useSyncCurrencyLocale } from "./CurrencyProvider";
 import { Icons } from "./Icons";
 import LocaleControls from "./LocaleControls";
 import ThemeToggle from "./ThemeToggle";
-import SaleBanner from "./SaleBanner";
 import WolfMark from "./WolfMark";
 import MenuStartingPrice from "./MenuStartingPrice";
 import LocationFlags from "./LocationFlags";
@@ -77,7 +76,6 @@ export default function SiteHeader({ locale, t, path }: Props) {
 
   return (
     <header className={styles.header} ref={header}>
-      <SaleBanner locale={locale} />
       <div className={`container ${styles.inner}`}>
         <Link href={localeHref(locale)} className={styles.brand} onClick={close}>
           <WolfMark className={styles.mark} /><span className={styles.word}>AlfaHost<span>.eu</span></span>

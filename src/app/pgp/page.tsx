@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { getPgpPublicKey } from "@/lib/pgpPublicKey";
 import { SITE_NAME, SITE_URL } from "@/lib/seo";
 import styles from "./page.module.css";
-import SaleBanner from "@/components/SaleBanner";
 
 export const dynamic = "force-static";
 
@@ -22,8 +21,6 @@ export default function PgpPage() {
   const key = getPgpPublicKey();
 
   return (
-    <>
-    <SaleBanner locale="en" />
     <main className={styles.main}>
       <header className={styles.header}>
         <h1>PGP public key</h1>
@@ -35,6 +32,5 @@ export default function PgpPage() {
       </header>
       <pre className={styles.key}>{key}</pre>
     </main>
-    </>
   );
 }

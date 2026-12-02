@@ -37,7 +37,7 @@ export default function Services({ t, locale = "en" }: Props) {
         <div className={styles.stack}>
           {services.map((service) => (
             <SpotlightCard key={service.title} className={styles.card}>
-              <ServicePrice plans={service.plans} from={offer.from} period={offer.perMonth} locale={locale} />
+              <ServicePrice plans={service.plans} from={offer.from} period={offer.perMonth} />
               <div className={styles.visual} style={{ backgroundImage: `url(${asset(service.image)})` }} aria-hidden="true">
                 <service.icon size={32} strokeWidth={1.25} />
               </div>
