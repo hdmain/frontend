@@ -1,5 +1,6 @@
 "use client";
 
+import { isOfferAvailable } from "@/lib/offerAvailability";
 import { useEffect, useState } from "react";
 import { ArrowUpRight, Sparkles } from "lucide-react";
 import { localePath, type Locale } from "@/i18n/config";
@@ -27,7 +28,7 @@ export default function SaleBanner({ locale }: { locale: Locale }) {
     async function load() {
       try {
         const catalogue = await read(`/v1/offers?lang=${locale}&currency=PLN`) as { offers: (DiscountOffer & { available: boolean })[] };
-        const results = await Promise.allSettled(catalogue.offers.filter((offer) => offer.available).map(async (item) => {
+        const results = await Promise.allSettled(catalogue.offers.filter((offer) => isOfferAvailable(offer.slug, offer.available)).map(async (item) => {
           const data = await read(`/v1/offers/${encodeURIComponent(item.slug)}?lang=${locale}&currency=PLN`) as { offer: { available: boolean; packages: Package[] } };
           const discounted = data.offer.available && data.offer.packages.some((pkg) => pkg.sold_out !== true && pkg.in_stock !== false && pkg.discounted === true && typeof pkg.price_sale === "number" && pkg.price_sale > 0 && pkg.price_sale < (pkg.price_list ?? pkg.price ?? 0));
           return discounted ? { slug: item.slug, name: item.name.replace(/\u2014/g, "-") } : null;

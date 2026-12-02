@@ -1,3 +1,4 @@
+import { isOfferAvailable } from "@/lib/offerAvailability";
 import type { Locale } from "./config";
 import papiOffers from "./papi-offers.json";
 
@@ -1735,7 +1736,7 @@ export function getDictionary(locale: Locale): Dictionary {
       highlights: [offer.cpu, ram, disk].filter(Boolean),
       includes: [ram, disk],
       ...editorial,
-      name: offer.name, slug: offer.slug, available: offer.available,
+      name: offer.name, slug: offer.slug, available: isOfferAvailable(offer.slug, offer.available),
       category: offer.category,
       cpu: offer.cpu, ram, disk, price: offer.from.standard_formatted,
       summary: offer.summary, description,

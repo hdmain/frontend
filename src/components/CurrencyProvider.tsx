@@ -1,5 +1,6 @@
 "use client";
 
+import { isOfferAvailable } from "@/lib/offerAvailability";
 import {
   createContext,
   useCallback,
@@ -71,7 +72,7 @@ export function CurrencyProvider({ children }: { children: ReactNode }) {
         for (const plan of data.plans ?? []) {
           map[plan.slug] = {
             slug: plan.slug,
-            available: plan.available,
+            available: isOfferAvailable(plan.slug, plan.available),
             standard: plan.formatted.standard[currency] ?? "",
           };
         }

@@ -1,5 +1,6 @@
 "use client";
 
+import { isOfferAvailable } from "@/lib/offerAvailability";
 import type { Locale } from "@/i18n/config";
 import offers from "@/i18n/papi-offers.json";
 import { numericPrice } from "@/lib/prices";
@@ -37,7 +38,7 @@ export default function MenuStartingPrice({ path, locale }: { path: string; loca
       const price = currency.prices[slug];
       return price?.available && price.standard ? [price.standard] : [];
     })
-    : offers[locale].filter((offer) => slugs.includes(offer.slug) && offer.available).map((offer) => offer.from.standard_formatted);
+    : offers[locale].filter((offer) => slugs.includes(offer.slug) && isOfferAvailable(offer.slug, offer.available)).map((offer) => offer.from.standard_formatted);
   const amount = prices.reduce((lowest, price) => numericPrice(price) < numericPrice(lowest) ? price : lowest, "");
   if (!amount) return null;
   return <small className={styles.menuPrice}>{labels[locale].from} {amount}{labels[locale].period}</small>;

@@ -1,5 +1,6 @@
 "use client";
 
+import { isOfferAvailable } from "@/lib/offerAvailability";
 import { useEffect, useState } from "react";
 import { MapPin } from "lucide-react";
 import type { Locale } from "@/i18n/config";
@@ -90,7 +91,7 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
   const title = plan.slug.startsWith("vps-kvm-") ? "VPS KVM" : offer?.name || plan.name;
   const summary = offer?.summary || plan.summary;
   const description = plan.slug.startsWith("vps-kvm-") ? plan.description : offer?.description || plan.description;
-  const available = offer?.available ?? currencyCtx?.prices[plan.slug]?.available ?? plan.available ?? true;
+  const available = isOfferAvailable(plan.slug, offer?.available ?? currencyCtx?.prices[plan.slug]?.available ?? plan.available ?? true);
   const packages = offer?.packages ?? [];
   const formatRam = (ramGB: number) => {
     if (plan.slug === "vps-nat") {
