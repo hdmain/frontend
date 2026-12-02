@@ -1,6 +1,7 @@
-.row { display: inline-flex; align-items: center; gap: 6px; }
+.row { display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: var(--radius); }
 .field { display: inline-flex; margin: 0; }
-.select { background: var(--void); border: 1px solid var(--line); border-radius: 4px; color: var(--muted); font-family: var(--font-sans); font-size: .62rem; font-weight: 600; padding: 7px 3px 7px 7px; cursor: pointer; min-height: 34px; max-width: 65px; }
-.select:hover { color: var(--ink); border-color: var(--line-strong); }
+.field + .field { border-left: 1px solid var(--line); }
+.select { background: transparent; border: 0; border-radius: 4px; color: var(--muted); font: 600 .72rem var(--font-sans); padding: 6px; cursor: pointer; min-height: 36px; }
+.select:hover { color: var(--ink); background: var(--surface); }
 .select:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .select option { background: var(--panel); color: var(--ink); }

@@ -75,7 +75,9 @@ export default function SiteHeader({ locale, t, path }: Props) {
   const close = () => { setActiveMenu(null); setOpen(false); };
 
   return (
-    <header className={styles.header} ref={header}>
+    <header className={styles.header} ref={header} onBlur={(event) => {
+      if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) close();
+    }}>
       <div className={`container ${styles.inner}`}>
         <Link href={localeHref(locale)} className={styles.brand} onClick={close}>
           <WolfMark className={styles.mark} /><span className={styles.word}>AlfaHost<span>.eu</span></span>
@@ -132,7 +134,7 @@ export default function SiteHeader({ locale, t, path }: Props) {
         <div className={styles.actions}>
           <div className={styles.desktopLocale}><LocaleControls locale={locale} languageLabel={t.language} currencyLabel={t.currency} path={path} /></div>
           <ThemeToggle locale={locale} />
-          <a href={legalEntity.panel} className={styles.panel}>{t.panel}</a>
+          <a href={legalEntity.panel} className={styles.panel}>{t.panel}<ArrowUpRight size={14} aria-hidden="true" /></a>
           <button ref={burger} type="button" className={styles.burger} aria-label={open ? t.closeMenu : t.openMenu} aria-expanded={open} aria-controls="site-navigation" onClick={() => { setOpen(!open); setActiveMenu(null); }}>{open ? Icons.close : Icons.menu}</button>
         </div>
       </div>
