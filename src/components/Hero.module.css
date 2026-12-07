@@ -29,6 +29,44 @@
   background: var(--scrim), var(--shade), radial-gradient(ellipse at 86% 54%, #880b211f, transparent 62%);
 }
 
+.snow {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  color: #edf6ff;
+  background: radial-gradient(ellipse at 78% 0%, #b9dcff19, transparent 56%);
+  mask-image: linear-gradient(90deg, #0003, #000b 45%, black 70%);
+}
+
+.snow::before, .snow::after {
+  content: "";
+  position: absolute;
+  inset: calc(-1 * var(--tile)) -32px 0;
+  --tile: 212px;
+  background-image:
+    radial-gradient(circle at 8% 23%, currentColor 1px, transparent 2px),
+    radial-gradient(circle at 35% 81%, currentColor .7px, transparent 1.5px),
+    radial-gradient(circle at 69% 12%, currentColor 1.2px, transparent 2px),
+    radial-gradient(circle at 88% 55%, currentColor .8px, transparent 1.6px);
+  background-size: var(--tile) var(--tile);
+  opacity: .46;
+}
+
+.snow::after { --tile: 289px; background-position: 51px 73px; opacity: .8; }
+@media (prefers-reduced-motion: no-preference) {
+  .snow::before { animation: snowfall 12s linear infinite; }
+  .snow::after { animation: snowfall 7s linear -3s infinite; }
+}
+@keyframes snowfall {
+  from { transform: translate(0, 0); }
+  50% { transform: translate(12px, calc(var(--tile) / 2)); }
+  to { transform: translate(0, var(--tile)); }
+}
+@media (max-width: 700px) {
+  .snow { mask-image: linear-gradient(black, #0009 35%, transparent 76%); }
+}
+
 .stage {
   display: grid;
   align-content: center;

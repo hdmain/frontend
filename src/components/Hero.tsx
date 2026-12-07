@@ -25,6 +25,7 @@ export default function Hero({ t, locale }: Props) {
         <div className={styles.scene} aria-hidden="true">
           <Image src={asset("/media/hero-dc.jpg")} alt="" fill preload sizes="(max-width: 700px) 100vw, 72vw" className={styles.image} />
         </div>
+        <div className={styles.snow} aria-hidden="true" />
         <div className={styles.ornaments} aria-hidden="true"><i /><i /><i /></div>
         <div className={`container ${styles.stage}`}>
           <div className={styles.copy}>
