@@ -76,10 +76,25 @@
 
 .copy { max-width: min(57%, 42rem); }
 
+.garland {
+  position: absolute;
+  inset: 0 0 auto;
+  height: clamp(42px, 5vw, 72px);
+  background-repeat: repeat-x;
+  background-size: auto 100%;
+  background-position: center top;
+  pointer-events: none;
+}
+
 .greeting {
   display: flex;
   align-items: center;
   gap: .65rem;
+  width: fit-content;
+  padding: .48rem .9rem;
+  border: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+  border-radius: 2rem;
+  background: color-mix(in srgb, var(--void) 86%, #a87938);
   margin-bottom: 1.15rem;
   color: #e4c49c;
   font-size: .82rem;
@@ -178,8 +193,8 @@
 .scroll:hover, .infrastructure:hover { color: var(--accent-hot); }
 
 .benefitBar {
-  border-block: 1px solid var(--line);
-  background: linear-gradient(180deg, var(--surface), var(--void));
+  border-block: 1px solid color-mix(in srgb, var(--line) 75%, #aa8253);
+  background: radial-gradient(ellipse at 50% 0, #b0804510, transparent 70%), linear-gradient(180deg, var(--surface), var(--void));
 }
 
 .positives {

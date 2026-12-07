@@ -27,6 +27,7 @@ export default function Hero({ t, locale }: Props) {
         </div>
         <div className={styles.snow} aria-hidden="true" />
         <div className={styles.ornaments} aria-hidden="true"><i /><i /><i /></div>
+        <div className={styles.garland} aria-hidden="true" style={{ backgroundImage: `url("${asset("/media/holiday-garland.svg")}")` }} />
         <div className={`container ${styles.stage}`}>
           <div className={styles.copy}>
             <p className={styles.greeting}><Snowflake size={17} aria-hidden="true" />{holidayGreeting[locale]}</p>
