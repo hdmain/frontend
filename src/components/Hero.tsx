@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowDown, ArrowRight, ArrowUpRight, Cpu, ShieldCheck, Activity } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight, Cpu, ShieldCheck, Activity, Snowflake } from "lucide-react";
 import { localePath, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { asset } from "@/lib/basePath";
@@ -8,6 +8,12 @@ import { Button } from "./ui/button";
 import styles from "./Hero.module.css";
 
 type Props = { t: Dictionary["hero"]; locale: Locale };
+
+const holidayGreeting = {
+  pl: "Wesołych Świąt od AlfaHost",
+  en: "Happy holidays from AlfaHost",
+  ru: "С праздниками от AlfaHost",
+};
 
 export default function Hero({ t, locale }: Props) {
   const words = t.phrases[0].split(" ");
@@ -19,8 +25,10 @@ export default function Hero({ t, locale }: Props) {
         <div className={styles.scene} aria-hidden="true">
           <Image src={asset("/media/hero-dc.jpg")} alt="" fill preload sizes="(max-width: 700px) 100vw, 72vw" className={styles.image} />
         </div>
+        <div className={styles.ornaments} aria-hidden="true"><i /><i /><i /></div>
         <div className={`container ${styles.stage}`}>
           <div className={styles.copy}>
+            <p className={styles.greeting}><Snowflake size={17} aria-hidden="true" />{holidayGreeting[locale]}</p>
             <h1 className={styles.headline}>{words.join(" ")} <span>{last}</span></h1>
             <p className={styles.lede}>{t.lede}</p>
             <div className={styles.actions}>
