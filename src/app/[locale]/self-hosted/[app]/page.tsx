@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Script from "next/script";
-import { ArrowUpRight, Check, ChevronRight, Cpu, Globe, HardDrive, Lightbulb, MemoryStick, Network, ServerCog, ShieldCheck, TerminalSquare } from "lucide-react";
+import { ArrowUpRight, Check, Headset, ChevronRight, Cpu, Globe, HardDrive, Lightbulb, MemoryStick, Network, ServerCog, ShieldCheck, TerminalSquare } from "lucide-react";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import AppGrid, { AppMark } from "@/components/AppGrid";
@@ -118,6 +118,7 @@ export default async function SelfHostedAppPage({ params }: { params: Promise<{ 
                 <li><TerminalSquare size={14} aria-hidden="true" />{app.stack}</li>
                 {app.port > 0 && <li><Network size={14} aria-hidden="true" />{c.port}: {app.port}</li>}
                 <li><ShieldCheck size={14} aria-hidden="true" />Anti-DDoS</li>
+                <li className={styles.helpChip}><Headset size={14} aria-hidden="true" />{c.helpChip}</li>
               </ul>
               <div className={styles.actions}>
                 <a className="btn btnPrimary" href={planHref}>{c.order(app.name)}<ArrowUpRight size={17} aria-hidden="true" /></a>
@@ -177,6 +178,11 @@ export default async function SelfHostedAppPage({ params }: { params: Promise<{ 
               </li>
             ))}
           </ol>
+          <aside className={styles.help}>
+            <Headset size={26} aria-hidden="true" />
+            <div><h3>{c.helpTitle(app.name)}</h3><p>{c.helpText(app.name)}</p></div>
+            <a className="btn btnPrimary" href={localePath(locale, "contact")}>{c.helpCta}<ArrowUpRight size={16} aria-hidden="true" /></a>
+          </aside>
           <aside className={styles.tip}><Lightbulb size={20} aria-hidden="true" /><div><strong>{c.tipTitle}</strong><p>{copy.tip}</p></div></aside>
         </section>
 

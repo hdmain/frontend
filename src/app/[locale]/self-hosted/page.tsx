@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Script from "next/script";
-import { ChevronRight } from "lucide-react";
+import { ArrowUpRight, ChevronRight, Headset } from "lucide-react";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import AppGrid from "@/components/AppGrid";
-import { isLocale, localeHref, type Locale } from "@/i18n/config";
+import { isLocale, localeHref, localePath, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { appCategories, categoryLabels, selfHostedApps, selfHostedCopy } from "@/lib/selfHosted";
 import { alternatesForLocale, canonicalForLocale, ogLocale, SITE_NAME, SITE_URL } from "@/lib/seo";
@@ -49,6 +49,11 @@ export default async function SelfHostedIndex({ params }: { params: Promise<{ lo
             </nav>
             <h1>{c.indexTitle}</h1>
             <p className={styles.heroLead}>{c.indexLead}</p>
+            <aside className={`${styles.help} ${styles.helpIndex}`}>
+              <Headset size={26} aria-hidden="true" />
+              <div><h3>{c.helpChip}</h3><p>{c.indexHelp}</p></div>
+              <a className="btn btnPrimary" href={localePath(locale, "contact")}>{c.helpCta}<ArrowUpRight size={16} aria-hidden="true" /></a>
+            </aside>
             <ul className={styles.chips}>
               {appCategories.map((category) => <li key={category}><a href={`#${category}`}>{categoryLabels[category][locale]}</a></li>)}
             </ul>

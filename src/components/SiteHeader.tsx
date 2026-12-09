@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { ChevronDown, Gamepad2, LayoutGrid, Server, Network, Building2, ShieldCheck, BookOpen, Mail, CircleHelp, FileText, LockKeyhole, Cookie, ArrowUpRight } from "lucide-react";
+import { BriefcaseBusiness, ChevronDown, Gamepad2, Handshake, LayoutGrid, Server, Network, Building2, ShieldCheck, BookOpen, Mail, CircleHelp, FileText, LockKeyhole, Cookie, ArrowUpRight } from "lucide-react";
 import { localeHref, localePath, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { legalEntity } from "@/lib/legal";
@@ -58,6 +58,8 @@ export default function SiteHeader({ locale, t, path }: Props) {
       { title: n.infrastructure, links: [
         { label: n.infrastructure, description: n.infrastructureDesc, href: page("infrastructure"), path: "infrastructure", icon: Building2 },
         { label: t.antiddos, description: n.ddosDesc, href: page("ddos-protection"), path: "ddos-protection", icon: ShieldCheck },
+        { label: locale === "pl" ? "Program partnerski" : locale === "ru" ? "Партнёрская программа" : "Partner program", description: locale === "pl" ? "Dla serwerów, społeczności i twórców" : locale === "ru" ? "Для серверов, сообществ и авторов" : "For servers, communities and creators", href: page("partner"), path: "partner", icon: Handshake },
+        { label: locale === "pl" ? "Kariera" : locale === "ru" ? "Карьера" : "Careers", description: locale === "pl" ? "Dołącz do zespołu AlfaHost" : locale === "ru" ? "Присоединяйтесь к команде AlfaHost" : "Join the AlfaHost team", href: page("careers"), path: "careers", icon: BriefcaseBusiness },
       ] },
       { title: n.legal, links: [
         { label: locale === "pl" ? "Polityka prywatności" : locale === "ru" ? "Конфиденциальность" : "Privacy policy", description: "", href: page("privacy"), path: "privacy", icon: LockKeyhole },

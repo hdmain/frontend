@@ -50,6 +50,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       });
     }
 
+    for (const page of ["partner", "careers"]) {
+      entries.push({ url: `${SITE_URL}/${locale}/${page}/`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.6, alternates: { languages: langAlternates(`${page}/`) } });
+    }
     entries.push({ url: `${SITE_URL}/${locale}/self-hosted/`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.8, alternates: { languages: langAlternates("self-hosted/") } });
     for (const app of selfHostedSlugs) {
       entries.push({ url: `${SITE_URL}/${locale}/self-hosted/${app}/`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.7, alternates: { languages: langAlternates(`self-hosted/${app}/`) } });
