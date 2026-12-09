@@ -25,12 +25,14 @@ export function HomeProducts({ locale }: { locale: Locale }) {
   ];
 
   return (
-    <section className={styles.section} id="services">
+    <section className={`${styles.section} ${styles.productsSection}`} id="services">
       <div className="container">
-        <header className={styles.head}>
-          <p className={styles.kicker}>{c.productsKicker}</p>
-          <h2 className="sectionTitle">{c.productsTitle}</h2>
-          <p className="sectionLead">{c.productsLead}</p>
+        <header className={styles.productsHead}>
+          <div>
+            <p className={styles.kicker}>{c.productsKicker}</p>
+            <h2>{c.productsTitle}</h2>
+          </div>
+          <p>{c.productsLead}</p>
         </header>
         <div className={styles.bento}>
           {products.map((product) => (
