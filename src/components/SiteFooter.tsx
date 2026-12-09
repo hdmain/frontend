@@ -1,11 +1,70 @@
+import { Activity, ArrowRight, Headset, Mail, Send } from "lucide-react";
 import { localeHref, localePath, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
+import { legalEntity } from "@/lib/legal";
+import { Icons } from "./Icons";
 import WolfMark from "./WolfMark";
 import PaymentMethods from "./PaymentMethods";
 import TrustpilotWidget from "./TrustpilotWidget";
 import styles from "./SiteFooter.module.css";
 
 const DISCORD_URL = "https://dc.alfahost.eu";
+const TELEGRAM_URL = "https://t.me/ALFAHOSTEU";
+const STATUS_URL = "https://alfahosteu.instatus.com/";
+
+const copy = {
+  pl: {
+    helpTitle: "Masz pytanie? Odpisujemy.",
+    helpText: "Napisz na support@alfahost.eu, na Discordzie albo przez Telegram. Odpowiada człowiek, nie automat.",
+    helpContact: "Kontakt",
+    helpDiscord: "Napisz na Discordzie",
+    taglineA: "Serwery w UE,",
+    taglineB: "ochrona w cenie.",
+    support: "Pomoc",
+    status: "Status usług",
+    dedicated: "Serwery dedykowane",
+    apps: "Aplikacje na VPS",
+    partner: "Program partnerski",
+    careers: "Kariera",
+    brand: "Materiały marki",
+    panel: "Panel klienta",
+    status2: "Status sieci",
+  },
+  en: {
+    helpTitle: "Got a question? We reply.",
+    helpText: "Write to support@alfahost.eu, on Discord or via Telegram. A person answers, not a script.",
+    helpContact: "Contact",
+    helpDiscord: "Message us on Discord",
+    taglineA: "EU servers,",
+    taglineB: "protection included.",
+    support: "Support",
+    status: "Service status",
+    dedicated: "Dedicated servers",
+    apps: "Apps on VPS",
+    partner: "Partner program",
+    careers: "Careers",
+    brand: "Brand assets",
+    panel: "Client panel",
+    status2: "Network status",
+  },
+  ru: {
+    helpTitle: "Есть вопрос? Ответим.",
+    helpText: "Пишите на support@alfahost.eu, в Discord или Telegram. Отвечает человек, а не скрипт.",
+    helpContact: "Контакты",
+    helpDiscord: "Написать в Discord",
+    taglineA: "Серверы в ЕС,",
+    taglineB: "защита включена.",
+    support: "Поддержка",
+    status: "Статус сервисов",
+    dedicated: "Выделенные серверы",
+    apps: "Приложения на VPS",
+    partner: "Партнёрская программа",
+    careers: "Карьера",
+    brand: "Материалы бренда",
+    panel: "Панель клиента",
+    status2: "Статус сети",
+  },
+} satisfies Record<Locale, Record<string, string>>;
 
 type Props = {
   locale: Locale;
@@ -13,111 +72,113 @@ type Props = {
 };
 
 export default function SiteFooter({ locale, t }: Props) {
+  const c = copy[locale];
+  const groups = [
+    {
+      title: t.products,
+      links: [
+        { label: t.gameServers, href: localePath(locale, "game-servers") },
+        { label: t.vps, href: localePath(locale, "vps") },
+        { label: "VPS NAT", href: localePath(locale, "nat-vps") },
+        { label: c.dedicated, href: localePath(locale, "offer/dedicated") },
+        { label: "Torrent Box", href: localePath(locale, "offer/torrent-box") },
+        { label: t.antiddos, href: localePath(locale, "ddos-protection") },
+        { label: c.apps, href: localePath(locale, "self-hosted") },
+      ],
+    },
+    {
+      title: c.support,
+      links: [
+        { label: t.docs, href: "https://docs.alfahost.eu/" },
+        { label: t.faq, href: localePath(locale, "faq") },
+        { label: t.contact, href: localePath(locale, "contact") },
+        { label: c.panel, href: legalEntity.panel },
+        { label: c.status2, href: STATUS_URL, external: true },
+      ],
+    },
+    {
+      title: t.company,
+      links: [
+        { label: t.why, href: localePath(locale, "infrastructure") },
+        { label: c.partner, href: localePath(locale, "partner") },
+        { label: c.careers, href: localePath(locale, "careers") },
+        { label: c.brand, href: localePath(locale, "brand-assets") },
+      ],
+    },
+    {
+      title: t.legal,
+      links: [
+        { label: t.terms, href: localePath(locale, "terms") },
+        { label: t.privacy, href: localePath(locale, "privacy") },
+        { label: t.cookies, href: localePath(locale, "cookies") },
+      ],
+    },
+  ];
+
   return (
     <footer className={styles.footer} id="contact">
-      <div className={`container ${styles.inner}`}>
-        <div className={styles.brandCol}>
-          <a href={localeHref(locale)} className={styles.brand}>
-            <WolfMark className={styles.mark} />
-            <span className={styles.word}>
-              AlfaHost<span>.eu</span>
-            </span>
-          </a>
-          <a className={styles.mail} href="mailto:support@alfahost.eu">
-            support@alfahost.eu
-          </a>
-          <div className={styles.statusWrap}>
-            <iframe
-            className={styles.status}
-            src="https://alfahosteu.instatus.com/embed-status/969df8a0/dark-md"
-            title={locale === "pl" ? "Status usług AlfaHost" : locale === "ru" ? "Статус сервисов AlfaHost" : "AlfaHost service status"}
-            width="238"
-            height="61"
-            scrolling="no"
-            loading="lazy"
-            />
+      <div className="container">
+        <div className={styles.help}>
+          <div className={styles.helpIcons} aria-hidden="true">
+            <span><Mail size={16} /></span>
+            <span>{Icons.discord}</span>
+            <span><Headset size={16} /></span>
           </div>
-          <div className={styles.trustbox}>
-            <TrustpilotWidget />
+          <div className={styles.helpCopy}>
+            <strong>{c.helpTitle}</strong>
+            <p>{c.helpText}</p>
+          </div>
+          <div className={styles.helpActions}>
+            <a className="btn btnGhost" href={localePath(locale, "contact")}>{c.helpContact}</a>
+            <a className="btn btnPrimary" href={DISCORD_URL} target="_blank" rel="noopener noreferrer">{c.helpDiscord}<ArrowRight size={16} aria-hidden="true" /></a>
           </div>
         </div>
 
-        <div className={styles.cols}>
-          <div>
-            <h2>{t.products}</h2>
-            <ul>
-              <li>
-                <a href={localePath(locale, "game-servers")}>{t.gameServers}</a>
-              </li>
-              <li>
-                <a href={localePath(locale, "vps")}>{t.vps}</a>
-              </li>
-              <li>
-                <a href={localePath(locale, "nat-vps")}>VPS NAT</a>
-              </li>
-              <li><a href={localePath(locale, "offer/torrent-box")}>Torrent Box</a></li>
-              <li>
-                <a href={localePath(locale, "offer/dedicated")}>{locale === "pl" ? "Serwery dedykowane" : locale === "ru" ? "Выделенные серверы" : "Dedicated servers"}</a>
-              </li>
-              <li>
-                <a href={localePath(locale, "ddos-protection")}>{t.antiddos}</a>
-              </li>
-              <li><a href={localePath(locale, "self-hosted")}>{locale === "pl" ? "Aplikacje na VPS" : locale === "ru" ? "Приложения на VPS" : "Apps on VPS"}</a></li>
+        <div className={styles.inner}>
+          <div className={styles.brandCol}>
+            <a href={localeHref(locale)} className={styles.brand}>
+              <WolfMark className={styles.mark} />
+              <span className={styles.word}>AlfaHost<span>.eu</span></span>
+            </a>
+            <p className={styles.tagline}>{c.taglineA}<br /><span>{c.taglineB}</span></p>
+            <ul className={styles.social}>
+              <li><a href={DISCORD_URL} target="_blank" rel="noopener noreferrer" aria-label="Discord">{Icons.discord}</a></li>
+              <li><a href={TELEGRAM_URL} target="_blank" rel="noopener noreferrer" aria-label="Telegram"><Send size={15} aria-hidden="true" /></a></li>
+              <li><a href={`mailto:${legalEntity.email}`} aria-label={legalEntity.email}><Mail size={15} aria-hidden="true" /></a></li>
+              <li><a href={STATUS_URL} target="_blank" rel="noopener noreferrer" aria-label={c.status}><Activity size={15} aria-hidden="true" /></a></li>
             </ul>
+            <div className={styles.trustbox}>
+              <TrustpilotWidget />
+            </div>
           </div>
-          <div>
-            <h2>{t.company}</h2>
-            <ul>
-              <li><a href={localePath(locale, "partner")}>{locale === "pl" ? "Program partnerski" : locale === "ru" ? "Партнёрская программа" : "Partner program"}</a></li>
-              <li><a href={localePath(locale, "careers")}>{locale === "pl" ? "Kariera" : locale === "ru" ? "Карьера" : "Careers"}</a></li>
-              <li><a href={localePath(locale, "brand-assets")}>{locale === "pl" ? "Materiały marki" : locale === "ru" ? "Материалы бренда" : "Brand assets"}</a></li>
-              <li>
-                <a href={localePath(locale, "contact")}>{t.contact}</a>
-              </li>
-              <li>
-                <a href={localePath(locale, "infrastructure")}>{t.why}</a>
-              </li>
-              <li>
-                <a href={localePath(locale, "faq")}>{t.faq}</a>
-              </li>
-              <li>
-                <a href="https://docs.alfahost.eu/">{t.docs}</a>
-              </li>
-              <li>
-                <a href={DISCORD_URL} target="_blank" rel="noopener noreferrer">
-                  {t.discord}
-                </a>
-              </li>
-              <li>
-                <a href="https://t.me/ALFAHOSTEU" target="_blank" rel="noopener noreferrer">
-                  Telegram
-                </a>
-              </li>
-            </ul>
-          </div>
-          <div>
-            <h2>{t.legal}</h2>
-            <ul>
-              <li>
-                <a href={localePath(locale, "privacy")}>{t.privacy}</a>
-              </li>
-              <li>
-                <a href={localePath(locale, "terms")}>{t.terms}</a>
-              </li>
-              <li>
-                <a href={localePath(locale, "cookies")}>{t.cookies}</a>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
 
-      <div className={`container ${styles.wordmark}`} aria-hidden="true" data-motion-reveal>ALFAHOST<span>.</span></div>
-      <div className={`container ${styles.bottom}`}>
-        <PaymentMethods locale={locale} compact />
-        <p>
-          © {new Date().getFullYear()} AlfaHost · {t.rights}
-        </p>
+          <nav className={styles.cols} aria-label="Footer">
+            {groups.map((group) => (
+              <div key={group.title}>
+                <h2>{group.title}</h2>
+                <ul>
+                  {group.links.map((link) => (
+                    <li key={link.label}>
+                      <a href={link.href} {...("external" in link ? { target: "_blank", rel: "noopener noreferrer" } : {})}>{link.label}</a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </nav>
+        </div>
+
+        <div className={styles.payments}>
+          <PaymentMethods locale={locale} compact />
+        </div>
+
+        <div className={styles.bottom}>
+          <div>
+            <p>© {new Date().getFullYear()} AlfaHost · {t.rights}</p>
+            <p>{legalEntity.name}{legalEntity.nip ? ` · NIP ${legalEntity.nip}` : ""} · {legalEntity.email}</p>
+          </div>
+          <a href={localePath(locale, "cookies")}>{t.cookies}</a>
+        </div>
       </div>
     </footer>
   );

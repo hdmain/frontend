@@ -4,7 +4,7 @@ import Faq from "@/components/Faq";
 import Hero from "@/components/Hero";
 import SaleBanner from "@/components/SaleBanner";
 import Protection from "@/components/Protection";
-import Services from "@/components/Services";
+import { HomeCta, HomeProducts, HomeStart } from "@/components/home/HomeSections";
 import SolutionFinder from "@/components/SolutionFinder";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
@@ -33,10 +33,12 @@ export default async function HomePage({
         <div className={styles.stack}>
           <WhyUs t={t.why} />
           <TechnologyMarquee locale={locale} />
-          <Services t={t.services} locale={locale} />
+          <HomeProducts locale={locale} />
           <SolutionFinder t={t.advisor} locale={locale} />
           <Protection t={t.protection} />
+          <HomeStart locale={locale} />
           <Faq t={t.faq} />
+          <HomeCta locale={locale} />
         </div>
       </main>
       <SiteFooter locale={locale} t={t.footer} />
