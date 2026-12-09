@@ -8,7 +8,7 @@ import { localePath } from "@/i18n/config";
 import { isGameServerPlan, type Dictionary, type OfferPlan } from "@/i18n/dictionaries";
 import { asset } from "@/lib/basePath";
 import { papiBaseUrl } from "@/lib/currency";
-import { legalEntity } from "@/lib/legal";
+import { orderUrl } from "@/lib/orderLinks";
 import { offerImage, offerLocation, offerPagePath } from "@/lib/siteNavigation";
 import { useOptionalCurrency } from "./CurrencyProvider";
 import { Icons } from "./Icons";
@@ -106,7 +106,7 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
 
   const contactOnly = plan.slug === "dedicated";
   const contactLabel = locale === "pl" ? "Skontaktuj się" : locale === "ru" ? "Связаться с нами" : "Contact us";
-  const orderHref = contactOnly ? localePath(locale, "contact") : legalEntity.panel;
+  const orderHref = (packageId?: string) => (contactOnly ? localePath(locale, "contact") : orderUrl(plan.slug, packageId));
   const stockText = {
     pl: { sold: "Sold out", regular: "Cena regularna" },
     en: { sold: "Sold out", regular: "Regular price" },
@@ -207,7 +207,7 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
                     ) : null}
                   </ul>
                   {packageAvailable ? (
-                    <a className={`btn btnPrimary ${styles.buy}`} href={orderHref}>
+                    <a className={`btn btnPrimary ${styles.buy}`} href={orderHref(pkg.id)}>
                       {contactOnly ? contactLabel : t.buyPackage} {Icons.arrow}
                     </a>
                   ) : (
@@ -223,7 +223,7 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
           <div className={styles.fallback}>
             <p>{description}</p>
             {available ? (
-              <a className="btn btnPrimary" href={orderHref}>
+              <a className="btn btnPrimary" href={orderHref()}>
                 {contactOnly ? contactLabel : t.orderNow} {Icons.arrow}
               </a>
             ) : (

@@ -1,0 +1,4462 @@
+[
+  {
+    "key": "vps-pl-starter",
+    "url": "https://cp.alfahost.eu/?vps-pl-starter",
+    "offer": "vps-kvm-pl",
+    "offer_name": "VPS KVM · Polska",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "12 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "vps-pl-basic",
+    "url": "https://cp.alfahost.eu/?vps-pl-basic",
+    "offer": "vps-kvm-pl",
+    "offer_name": "VPS KVM · Polska",
+    "package": "basic",
+    "package_name": "Basic",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "vps-pl-plus",
+    "url": "https://cp.alfahost.eu/?vps-pl-plus",
+    "offer": "vps-kvm-pl",
+    "offer_name": "VPS KVM · Polska",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "vps-pl-pro",
+    "url": "https://cp.alfahost.eu/?vps-pl-pro",
+    "offer": "vps-kvm-pl",
+    "offer_name": "VPS KVM · Polska",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "48 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "vps-de-vps-1",
+    "url": "https://cp.alfahost.eu/?vps-de-vps-1",
+    "offer": "vps-kvm-de",
+    "offer_name": "VPS KVM · Niemcy",
+    "package": "vps-1",
+    "package_name": "VPS-1-DE",
+    "price_pln": "24.45 zł",
+    "orders_paused": true
+  },
+  {
+    "key": "vps-de-vps-2",
+    "url": "https://cp.alfahost.eu/?vps-de-vps-2",
+    "offer": "vps-kvm-de",
+    "offer_name": "VPS KVM · Niemcy",
+    "package": "vps-2",
+    "package_name": "VPS-2-DE",
+    "price_pln": "39.96 zł",
+    "orders_paused": true
+  },
+  {
+    "key": "vps-de-vps-3",
+    "url": "https://cp.alfahost.eu/?vps-de-vps-3",
+    "offer": "vps-kvm-de",
+    "offer_name": "VPS KVM · Niemcy",
+    "package": "vps-3",
+    "package_name": "VPS-3-DE",
+    "price_pln": "48.85 zł",
+    "orders_paused": true
+  },
+  {
+    "key": "vps-de-vps-4",
+    "url": "https://cp.alfahost.eu/?vps-de-vps-4",
+    "offer": "vps-kvm-de",
+    "offer_name": "VPS KVM · Niemcy",
+    "package": "vps-4",
+    "package_name": "VPS-4-DE",
+    "price_pln": "66.63 zł",
+    "orders_paused": true
+  },
+  {
+    "key": "vps-de-vps-5",
+    "url": "https://cp.alfahost.eu/?vps-de-vps-5",
+    "offer": "vps-kvm-de",
+    "offer_name": "VPS KVM · Niemcy",
+    "package": "vps-5",
+    "package_name": "VPS-5-DE",
+    "price_pln": "106.64 zł",
+    "orders_paused": true
+  },
+  {
+    "key": "vps-de-vps-6",
+    "url": "https://cp.alfahost.eu/?vps-de-vps-6",
+    "offer": "vps-kvm-de",
+    "offer_name": "VPS KVM · Niemcy",
+    "package": "vps-6",
+    "package_name": "VPS-6-DE",
+    "price_pln": "133.31 zł",
+    "orders_paused": true
+  },
+  {
+    "key": "vps-de-vps-7",
+    "url": "https://cp.alfahost.eu/?vps-de-vps-7",
+    "offer": "vps-kvm-de",
+    "offer_name": "VPS KVM · Niemcy",
+    "package": "vps-7",
+    "package_name": "VPS-7-DE",
+    "price_pln": "177.76 zł",
+    "orders_paused": true
+  },
+  {
+    "key": "vps-de-vps-8",
+    "url": "https://cp.alfahost.eu/?vps-de-vps-8",
+    "offer": "vps-kvm-de",
+    "offer_name": "VPS KVM · Niemcy",
+    "package": "vps-8",
+    "package_name": "VPS-8-DE",
+    "price_pln": "266.66 zł",
+    "orders_paused": true
+  },
+  {
+    "key": "vps-nl-vps-nl-1",
+    "url": "https://cp.alfahost.eu/?vps-nl-vps-nl-1",
+    "offer": "vps-kvm-nl",
+    "offer_name": "VPS KVM · Holandia",
+    "package": "vps-nl-1",
+    "package_name": "VPS-1-NL",
+    "price_pln": "17.74 zł",
+    "orders_paused": true
+  },
+  {
+    "key": "vps-nl-vps-nl-2",
+    "url": "https://cp.alfahost.eu/?vps-nl-vps-nl-2",
+    "offer": "vps-kvm-nl",
+    "offer_name": "VPS KVM · Holandia",
+    "package": "vps-nl-2",
+    "package_name": "VPS-2-NL",
+    "price_pln": "44.41 zł",
+    "orders_paused": true
+  },
+  {
+    "key": "vps-nl-vps-nl-3",
+    "url": "https://cp.alfahost.eu/?vps-nl-vps-nl-3",
+    "offer": "vps-kvm-nl",
+    "offer_name": "VPS KVM · Holandia",
+    "package": "vps-nl-3",
+    "package_name": "VPS-3-NL",
+    "price_pln": "62.19 zł",
+    "orders_paused": true
+  },
+  {
+    "key": "vps-nl-vps-nl-4",
+    "url": "https://cp.alfahost.eu/?vps-nl-vps-nl-4",
+    "offer": "vps-kvm-nl",
+    "offer_name": "VPS KVM · Holandia",
+    "package": "vps-nl-4",
+    "package_name": "VPS-4-NL",
+    "price_pln": "79.97 zł",
+    "orders_paused": true
+  },
+  {
+    "key": "vps-nl-vps-nl-5",
+    "url": "https://cp.alfahost.eu/?vps-nl-vps-nl-5",
+    "offer": "vps-kvm-nl",
+    "offer_name": "VPS KVM · Holandia",
+    "package": "vps-nl-5",
+    "package_name": "VPS-5-NL",
+    "price_pln": "115.53 zł",
+    "orders_paused": true
+  },
+  {
+    "key": "vps-nl-vps-nl-6",
+    "url": "https://cp.alfahost.eu/?vps-nl-vps-nl-6",
+    "offer": "vps-kvm-nl",
+    "offer_name": "VPS KVM · Holandia",
+    "package": "vps-nl-6",
+    "package_name": "VPS-6-NL",
+    "price_pln": "142.20 zł",
+    "orders_paused": true
+  },
+  {
+    "key": "vps-nl-vps-nl-7",
+    "url": "https://cp.alfahost.eu/?vps-nl-vps-nl-7",
+    "offer": "vps-kvm-nl",
+    "offer_name": "VPS KVM · Holandia",
+    "package": "vps-nl-7",
+    "package_name": "VPS-7-NL",
+    "price_pln": "204.43 zł",
+    "orders_paused": true
+  },
+  {
+    "key": "vps-nl-vps-nl-8",
+    "url": "https://cp.alfahost.eu/?vps-nl-vps-nl-8",
+    "offer": "vps-kvm-nl",
+    "offer_name": "VPS KVM · Holandia",
+    "package": "vps-nl-8",
+    "package_name": "VPS-8-NL",
+    "price_pln": "248.88 zł",
+    "orders_paused": true
+  },
+  {
+    "key": "vps-nat-nano",
+    "url": "https://cp.alfahost.eu/?vps-nat-nano",
+    "offer": "vps-nat",
+    "offer_name": "VPS NAT",
+    "package": "nano",
+    "package_name": "Nano",
+    "price_pln": "4.99 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "vps-nat-mini",
+    "url": "https://cp.alfahost.eu/?vps-nat-mini",
+    "offer": "vps-nat",
+    "offer_name": "VPS NAT",
+    "package": "mini",
+    "package_name": "Mini",
+    "price_pln": "6.99 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "vps-nat-micro",
+    "url": "https://cp.alfahost.eu/?vps-nat-micro",
+    "offer": "vps-nat",
+    "offer_name": "VPS NAT",
+    "package": "micro",
+    "package_name": "Micro",
+    "price_pln": "9.99 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "vps-nat-lite",
+    "url": "https://cp.alfahost.eu/?vps-nat-lite",
+    "offer": "vps-nat",
+    "offer_name": "VPS NAT",
+    "package": "lite",
+    "package_name": "Lite",
+    "price_pln": "13.99 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "vps-nat-small",
+    "url": "https://cp.alfahost.eu/?vps-nat-small",
+    "offer": "vps-nat",
+    "offer_name": "VPS NAT",
+    "package": "small",
+    "package_name": "Small",
+    "price_pln": "18.99 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "vps-nat-plus",
+    "url": "https://cp.alfahost.eu/?vps-nat-plus",
+    "offer": "vps-nat",
+    "offer_name": "VPS NAT",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "26.99 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "vps-nat-medium",
+    "url": "https://cp.alfahost.eu/?vps-nat-medium",
+    "offer": "vps-nat",
+    "offer_name": "VPS NAT",
+    "package": "medium",
+    "package_name": "Medium",
+    "price_pln": "34.99 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "vps-nat-large",
+    "url": "https://cp.alfahost.eu/?vps-nat-large",
+    "offer": "vps-nat",
+    "offer_name": "VPS NAT",
+    "package": "large",
+    "package_name": "Large",
+    "price_pln": "44.99 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "discord-micro",
+    "url": "https://cp.alfahost.eu/?discord-micro",
+    "offer": "discord",
+    "offer_name": "Discord Bot",
+    "package": "micro",
+    "package_name": "Micro",
+    "price_pln": "1.99 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "discord-small",
+    "url": "https://cp.alfahost.eu/?discord-small",
+    "offer": "discord",
+    "offer_name": "Discord Bot",
+    "package": "small",
+    "package_name": "Small",
+    "price_pln": "2.99 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "discord-medium",
+    "url": "https://cp.alfahost.eu/?discord-medium",
+    "offer": "discord",
+    "offer_name": "Discord Bot",
+    "package": "medium",
+    "package_name": "Medium",
+    "price_pln": "6.99 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "discord-large",
+    "url": "https://cp.alfahost.eu/?discord-large",
+    "offer": "discord",
+    "offer_name": "Discord Bot",
+    "package": "large",
+    "package_name": "Large",
+    "price_pln": "11.99 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "discord-pro",
+    "url": "https://cp.alfahost.eu/?discord-pro",
+    "offer": "discord",
+    "offer_name": "Discord Bot",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "17.99 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "discord-max",
+    "url": "https://cp.alfahost.eu/?discord-max",
+    "offer": "discord",
+    "offer_name": "Discord Bot",
+    "package": "max",
+    "package_name": "Max",
+    "price_pln": "29.99 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "torrent-box-starter",
+    "url": "https://cp.alfahost.eu/?torrent-box-starter",
+    "offer": "torrent-box",
+    "offer_name": "Torrent Box",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "9.99 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "torrent-box-plus",
+    "url": "https://cp.alfahost.eu/?torrent-box-plus",
+    "offer": "torrent-box",
+    "offer_name": "Torrent Box",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "17.99 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "torrent-box-pro",
+    "url": "https://cp.alfahost.eu/?torrent-box-pro",
+    "offer": "torrent-box",
+    "offer_name": "Torrent Box",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "34.99 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "torrent-box-ultra",
+    "url": "https://cp.alfahost.eu/?torrent-box-ultra",
+    "offer": "torrent-box",
+    "offer_name": "Torrent Box",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "59.99 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "minecraft-iron",
+    "url": "https://cp.alfahost.eu/?minecraft-iron",
+    "offer": "minecraft",
+    "offer_name": "Minecraft",
+    "package": "iron",
+    "package_name": "Iron",
+    "price_pln": "4 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "minecraft-silver",
+    "url": "https://cp.alfahost.eu/?minecraft-silver",
+    "offer": "minecraft",
+    "offer_name": "Minecraft",
+    "package": "silver",
+    "package_name": "Silver",
+    "price_pln": "15 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "minecraft-gold",
+    "url": "https://cp.alfahost.eu/?minecraft-gold",
+    "offer": "minecraft",
+    "offer_name": "Minecraft",
+    "package": "gold",
+    "package_name": "Gold",
+    "price_pln": "22 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "minecraft-diamond",
+    "url": "https://cp.alfahost.eu/?minecraft-diamond",
+    "offer": "minecraft",
+    "offer_name": "Minecraft",
+    "package": "diamond",
+    "package_name": "Diamond",
+    "price_pln": "40 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "rust-scout",
+    "url": "https://cp.alfahost.eu/?rust-scout",
+    "offer": "rust",
+    "offer_name": "Rust",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "18 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "rust-standard",
+    "url": "https://cp.alfahost.eu/?rust-standard",
+    "offer": "rust",
+    "offer_name": "Rust",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "35 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "rust-clan",
+    "url": "https://cp.alfahost.eu/?rust-clan",
+    "offer": "rust",
+    "offer_name": "Rust",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "rust-network",
+    "url": "https://cp.alfahost.eu/?rust-network",
+    "offer": "rust",
+    "offer_name": "Rust",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "palworld-scout",
+    "url": "https://cp.alfahost.eu/?palworld-scout",
+    "offer": "palworld",
+    "offer_name": "Palworld",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "palworld-standard",
+    "url": "https://cp.alfahost.eu/?palworld-standard",
+    "offer": "palworld",
+    "offer_name": "Palworld",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "32 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "palworld-clan",
+    "url": "https://cp.alfahost.eu/?palworld-clan",
+    "offer": "palworld",
+    "offer_name": "Palworld",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "48 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "palworld-network",
+    "url": "https://cp.alfahost.eu/?palworld-network",
+    "offer": "palworld",
+    "offer_name": "Palworld",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "72 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "americas-army-starter",
+    "url": "https://cp.alfahost.eu/?americas-army-starter",
+    "offer": "americas-army",
+    "offer_name": "Americas Army",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "americas-army-plus",
+    "url": "https://cp.alfahost.eu/?americas-army-plus",
+    "offer": "americas-army",
+    "offer_name": "Americas Army",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "americas-army-pro",
+    "url": "https://cp.alfahost.eu/?americas-army-pro",
+    "offer": "americas-army",
+    "offer_name": "Americas Army",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "americas-army-ultra",
+    "url": "https://cp.alfahost.eu/?americas-army-ultra",
+    "offer": "americas-army",
+    "offer_name": "Americas Army",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "among-us-starter",
+    "url": "https://cp.alfahost.eu/?among-us-starter",
+    "offer": "among-us",
+    "offer_name": "Among Us",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "among-us-plus",
+    "url": "https://cp.alfahost.eu/?among-us-plus",
+    "offer": "among-us",
+    "offer_name": "Among Us",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "among-us-pro",
+    "url": "https://cp.alfahost.eu/?among-us-pro",
+    "offer": "among-us",
+    "offer_name": "Among Us",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "among-us-ultra",
+    "url": "https://cp.alfahost.eu/?among-us-ultra",
+    "offer": "among-us",
+    "offer_name": "Among Us",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "archean-scout",
+    "url": "https://cp.alfahost.eu/?archean-scout",
+    "offer": "archean",
+    "offer_name": "Archean",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "archean-standard",
+    "url": "https://cp.alfahost.eu/?archean-standard",
+    "offer": "archean",
+    "offer_name": "Archean",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "archean-clan",
+    "url": "https://cp.alfahost.eu/?archean-clan",
+    "offer": "archean",
+    "offer_name": "Archean",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "archean-network",
+    "url": "https://cp.alfahost.eu/?archean-network",
+    "offer": "archean",
+    "offer_name": "Archean",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "ark-scout",
+    "url": "https://cp.alfahost.eu/?ark-scout",
+    "offer": "ark",
+    "offer_name": "ARK",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "ark-standard",
+    "url": "https://cp.alfahost.eu/?ark-standard",
+    "offer": "ark",
+    "offer_name": "ARK",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "ark-clan",
+    "url": "https://cp.alfahost.eu/?ark-clan",
+    "offer": "ark",
+    "offer_name": "ARK",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "ark-network",
+    "url": "https://cp.alfahost.eu/?ark-network",
+    "offer": "ark",
+    "offer_name": "ARK",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "arma-scout",
+    "url": "https://cp.alfahost.eu/?arma-scout",
+    "offer": "arma",
+    "offer_name": "Arma",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "18 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "arma-standard",
+    "url": "https://cp.alfahost.eu/?arma-standard",
+    "offer": "arma",
+    "offer_name": "Arma",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "32 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "arma-clan",
+    "url": "https://cp.alfahost.eu/?arma-clan",
+    "offer": "arma",
+    "offer_name": "Arma",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "48 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "arma-network",
+    "url": "https://cp.alfahost.eu/?arma-network",
+    "offer": "arma",
+    "offer_name": "Arma",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "68 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "aska-scout",
+    "url": "https://cp.alfahost.eu/?aska-scout",
+    "offer": "aska",
+    "offer_name": "Aska",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "aska-standard",
+    "url": "https://cp.alfahost.eu/?aska-standard",
+    "offer": "aska",
+    "offer_name": "Aska",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "aska-clan",
+    "url": "https://cp.alfahost.eu/?aska-clan",
+    "offer": "aska",
+    "offer_name": "Aska",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "aska-network",
+    "url": "https://cp.alfahost.eu/?aska-network",
+    "offer": "aska",
+    "offer_name": "Aska",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "astroneer-scout",
+    "url": "https://cp.alfahost.eu/?astroneer-scout",
+    "offer": "astroneer",
+    "offer_name": "Astroneer",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "astroneer-standard",
+    "url": "https://cp.alfahost.eu/?astroneer-standard",
+    "offer": "astroneer",
+    "offer_name": "Astroneer",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "astroneer-clan",
+    "url": "https://cp.alfahost.eu/?astroneer-clan",
+    "offer": "astroneer",
+    "offer_name": "Astroneer",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "astroneer-network",
+    "url": "https://cp.alfahost.eu/?astroneer-network",
+    "offer": "astroneer",
+    "offer_name": "Astroneer",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "avorion-scout",
+    "url": "https://cp.alfahost.eu/?avorion-scout",
+    "offer": "avorion",
+    "offer_name": "Avorion",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "avorion-standard",
+    "url": "https://cp.alfahost.eu/?avorion-standard",
+    "offer": "avorion",
+    "offer_name": "Avorion",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "avorion-clan",
+    "url": "https://cp.alfahost.eu/?avorion-clan",
+    "offer": "avorion",
+    "offer_name": "Avorion",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "avorion-network",
+    "url": "https://cp.alfahost.eu/?avorion-network",
+    "offer": "avorion",
+    "offer_name": "Avorion",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "barotrauma-iron",
+    "url": "https://cp.alfahost.eu/?barotrauma-iron",
+    "offer": "barotrauma",
+    "offer_name": "Barotrauma",
+    "package": "iron",
+    "package_name": "Iron",
+    "price_pln": "4 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "barotrauma-silver",
+    "url": "https://cp.alfahost.eu/?barotrauma-silver",
+    "offer": "barotrauma",
+    "offer_name": "Barotrauma",
+    "package": "silver",
+    "package_name": "Silver",
+    "price_pln": "15 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "barotrauma-gold",
+    "url": "https://cp.alfahost.eu/?barotrauma-gold",
+    "offer": "barotrauma",
+    "offer_name": "Barotrauma",
+    "package": "gold",
+    "package_name": "Gold",
+    "price_pln": "22 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "barotrauma-diamond",
+    "url": "https://cp.alfahost.eu/?barotrauma-diamond",
+    "offer": "barotrauma",
+    "offer_name": "Barotrauma",
+    "package": "diamond",
+    "package_name": "Diamond",
+    "price_pln": "40 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "beamng-scout",
+    "url": "https://cp.alfahost.eu/?beamng-scout",
+    "offer": "beamng",
+    "offer_name": "BeamNG",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "beamng-standard",
+    "url": "https://cp.alfahost.eu/?beamng-standard",
+    "offer": "beamng",
+    "offer_name": "BeamNG",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "beamng-clan",
+    "url": "https://cp.alfahost.eu/?beamng-clan",
+    "offer": "beamng",
+    "offer_name": "BeamNG",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "beamng-network",
+    "url": "https://cp.alfahost.eu/?beamng-network",
+    "offer": "beamng",
+    "offer_name": "BeamNG",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "call-of-duty-starter",
+    "url": "https://cp.alfahost.eu/?call-of-duty-starter",
+    "offer": "call-of-duty",
+    "offer_name": "Call of Duty",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "call-of-duty-plus",
+    "url": "https://cp.alfahost.eu/?call-of-duty-plus",
+    "offer": "call-of-duty",
+    "offer_name": "Call of Duty",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "call-of-duty-pro",
+    "url": "https://cp.alfahost.eu/?call-of-duty-pro",
+    "offer": "call-of-duty",
+    "offer_name": "Call of Duty",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "call-of-duty-ultra",
+    "url": "https://cp.alfahost.eu/?call-of-duty-ultra",
+    "offer": "call-of-duty",
+    "offer_name": "Call of Duty",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "carrier-command-2-scout",
+    "url": "https://cp.alfahost.eu/?carrier-command-2-scout",
+    "offer": "carrier-command-2",
+    "offer_name": "Carrier Command 2",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "carrier-command-2-standard",
+    "url": "https://cp.alfahost.eu/?carrier-command-2-standard",
+    "offer": "carrier-command-2",
+    "offer_name": "Carrier Command 2",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "carrier-command-2-clan",
+    "url": "https://cp.alfahost.eu/?carrier-command-2-clan",
+    "offer": "carrier-command-2",
+    "offer_name": "Carrier Command 2",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "carrier-command-2-network",
+    "url": "https://cp.alfahost.eu/?carrier-command-2-network",
+    "offer": "carrier-command-2",
+    "offer_name": "Carrier Command 2",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "counter-strike-scout",
+    "url": "https://cp.alfahost.eu/?counter-strike-scout",
+    "offer": "counter-strike",
+    "offer_name": "Counter-Strike",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "counter-strike-standard",
+    "url": "https://cp.alfahost.eu/?counter-strike-standard",
+    "offer": "counter-strike",
+    "offer_name": "Counter-Strike",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "counter-strike-clan",
+    "url": "https://cp.alfahost.eu/?counter-strike-clan",
+    "offer": "counter-strike",
+    "offer_name": "Counter-Strike",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "counter-strike-network",
+    "url": "https://cp.alfahost.eu/?counter-strike-network",
+    "offer": "counter-strike",
+    "offer_name": "Counter-Strike",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "cs2d-starter",
+    "url": "https://cp.alfahost.eu/?cs2d-starter",
+    "offer": "cs2d",
+    "offer_name": "Cs2d",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "cs2d-plus",
+    "url": "https://cp.alfahost.eu/?cs2d-plus",
+    "offer": "cs2d",
+    "offer_name": "Cs2d",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "cs2d-pro",
+    "url": "https://cp.alfahost.eu/?cs2d-pro",
+    "offer": "cs2d",
+    "offer_name": "Cs2d",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "cs2d-ultra",
+    "url": "https://cp.alfahost.eu/?cs2d-ultra",
+    "offer": "cs2d",
+    "offer_name": "Cs2d",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "cubeengine-starter",
+    "url": "https://cp.alfahost.eu/?cubeengine-starter",
+    "offer": "cubeengine",
+    "offer_name": "Cubeengine",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "cubeengine-plus",
+    "url": "https://cp.alfahost.eu/?cubeengine-plus",
+    "offer": "cubeengine",
+    "offer_name": "Cubeengine",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "cubeengine-pro",
+    "url": "https://cp.alfahost.eu/?cubeengine-pro",
+    "offer": "cubeengine",
+    "offer_name": "Cubeengine",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "cubeengine-ultra",
+    "url": "https://cp.alfahost.eu/?cubeengine-ultra",
+    "offer": "cubeengine",
+    "offer_name": "Cubeengine",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "cubic-odyssey-scout",
+    "url": "https://cp.alfahost.eu/?cubic-odyssey-scout",
+    "offer": "cubic-odyssey",
+    "offer_name": "Cubic Odyssey",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "cubic-odyssey-standard",
+    "url": "https://cp.alfahost.eu/?cubic-odyssey-standard",
+    "offer": "cubic-odyssey",
+    "offer_name": "Cubic Odyssey",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "cubic-odyssey-clan",
+    "url": "https://cp.alfahost.eu/?cubic-odyssey-clan",
+    "offer": "cubic-odyssey",
+    "offer_name": "Cubic Odyssey",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "cubic-odyssey-network",
+    "url": "https://cp.alfahost.eu/?cubic-odyssey-network",
+    "offer": "cubic-odyssey",
+    "offer_name": "Cubic Odyssey",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "ddnet-starter",
+    "url": "https://cp.alfahost.eu/?ddnet-starter",
+    "offer": "ddnet",
+    "offer_name": "Ddnet",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "ddnet-plus",
+    "url": "https://cp.alfahost.eu/?ddnet-plus",
+    "offer": "ddnet",
+    "offer_name": "Ddnet",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "ddnet-pro",
+    "url": "https://cp.alfahost.eu/?ddnet-pro",
+    "offer": "ddnet",
+    "offer_name": "Ddnet",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "ddnet-ultra",
+    "url": "https://cp.alfahost.eu/?ddnet-ultra",
+    "offer": "ddnet",
+    "offer_name": "Ddnet",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "ddracenetwork-starter",
+    "url": "https://cp.alfahost.eu/?ddracenetwork-starter",
+    "offer": "ddracenetwork",
+    "offer_name": "Ddracenetwork",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "ddracenetwork-plus",
+    "url": "https://cp.alfahost.eu/?ddracenetwork-plus",
+    "offer": "ddracenetwork",
+    "offer_name": "Ddracenetwork",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "ddracenetwork-pro",
+    "url": "https://cp.alfahost.eu/?ddracenetwork-pro",
+    "offer": "ddracenetwork",
+    "offer_name": "Ddracenetwork",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "ddracenetwork-ultra",
+    "url": "https://cp.alfahost.eu/?ddracenetwork-ultra",
+    "offer": "ddracenetwork",
+    "offer_name": "Ddracenetwork",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "dont-starve-iron",
+    "url": "https://cp.alfahost.eu/?dont-starve-iron",
+    "offer": "dont-starve",
+    "offer_name": "Don't Starve",
+    "package": "iron",
+    "package_name": "Iron",
+    "price_pln": "4 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "dont-starve-silver",
+    "url": "https://cp.alfahost.eu/?dont-starve-silver",
+    "offer": "dont-starve",
+    "offer_name": "Don't Starve",
+    "package": "silver",
+    "package_name": "Silver",
+    "price_pln": "15 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "dont-starve-gold",
+    "url": "https://cp.alfahost.eu/?dont-starve-gold",
+    "offer": "dont-starve",
+    "offer_name": "Don't Starve",
+    "package": "gold",
+    "package_name": "Gold",
+    "price_pln": "22 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "dont-starve-diamond",
+    "url": "https://cp.alfahost.eu/?dont-starve-diamond",
+    "offer": "dont-starve",
+    "offer_name": "Don't Starve",
+    "package": "diamond",
+    "package_name": "Diamond",
+    "price_pln": "40 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "doom-starter",
+    "url": "https://cp.alfahost.eu/?doom-starter",
+    "offer": "doom",
+    "offer_name": "Doom",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "doom-plus",
+    "url": "https://cp.alfahost.eu/?doom-plus",
+    "offer": "doom",
+    "offer_name": "Doom",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "doom-pro",
+    "url": "https://cp.alfahost.eu/?doom-pro",
+    "offer": "doom",
+    "offer_name": "Doom",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "doom-ultra",
+    "url": "https://cp.alfahost.eu/?doom-ultra",
+    "offer": "doom",
+    "offer_name": "Doom",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "eft-scout",
+    "url": "https://cp.alfahost.eu/?eft-scout",
+    "offer": "eft",
+    "offer_name": "Eft",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "eft-standard",
+    "url": "https://cp.alfahost.eu/?eft-standard",
+    "offer": "eft",
+    "offer_name": "Eft",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "eft-clan",
+    "url": "https://cp.alfahost.eu/?eft-clan",
+    "offer": "eft",
+    "offer_name": "Eft",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "eft-network",
+    "url": "https://cp.alfahost.eu/?eft-network",
+    "offer": "eft",
+    "offer_name": "Eft",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "factorio-scout",
+    "url": "https://cp.alfahost.eu/?factorio-scout",
+    "offer": "factorio",
+    "offer_name": "Factorio",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "18 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "factorio-standard",
+    "url": "https://cp.alfahost.eu/?factorio-standard",
+    "offer": "factorio",
+    "offer_name": "Factorio",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "32 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "factorio-clan",
+    "url": "https://cp.alfahost.eu/?factorio-clan",
+    "offer": "factorio",
+    "offer_name": "Factorio",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "48 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "factorio-network",
+    "url": "https://cp.alfahost.eu/?factorio-network",
+    "offer": "factorio",
+    "offer_name": "Factorio",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "68 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "factory-scout",
+    "url": "https://cp.alfahost.eu/?factory-scout",
+    "offer": "factory",
+    "offer_name": "Factory",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "factory-standard",
+    "url": "https://cp.alfahost.eu/?factory-standard",
+    "offer": "factory",
+    "offer_name": "Factory",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "factory-clan",
+    "url": "https://cp.alfahost.eu/?factory-clan",
+    "offer": "factory",
+    "offer_name": "Factory",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "factory-network",
+    "url": "https://cp.alfahost.eu/?factory-network",
+    "offer": "factory",
+    "offer_name": "Factory",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "fps-scout",
+    "url": "https://cp.alfahost.eu/?fps-scout",
+    "offer": "fps",
+    "offer_name": "FPS",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "fps-standard",
+    "url": "https://cp.alfahost.eu/?fps-standard",
+    "offer": "fps",
+    "offer_name": "FPS",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "fps-clan",
+    "url": "https://cp.alfahost.eu/?fps-clan",
+    "offer": "fps",
+    "offer_name": "FPS",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "fps-network",
+    "url": "https://cp.alfahost.eu/?fps-network",
+    "offer": "fps",
+    "offer_name": "FPS",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "ftl-tachyon-starter",
+    "url": "https://cp.alfahost.eu/?ftl-tachyon-starter",
+    "offer": "ftl-tachyon",
+    "offer_name": "Ftl Tachyon",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "ftl-tachyon-plus",
+    "url": "https://cp.alfahost.eu/?ftl-tachyon-plus",
+    "offer": "ftl-tachyon",
+    "offer_name": "Ftl Tachyon",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "ftl-tachyon-pro",
+    "url": "https://cp.alfahost.eu/?ftl-tachyon-pro",
+    "offer": "ftl-tachyon",
+    "offer_name": "Ftl Tachyon",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "ftl-tachyon-ultra",
+    "url": "https://cp.alfahost.eu/?ftl-tachyon-ultra",
+    "offer": "ftl-tachyon",
+    "offer_name": "Ftl Tachyon",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "gta-scout",
+    "url": "https://cp.alfahost.eu/?gta-scout",
+    "offer": "gta",
+    "offer_name": "GTA",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "gta-standard",
+    "url": "https://cp.alfahost.eu/?gta-standard",
+    "offer": "gta",
+    "offer_name": "GTA",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "gta-clan",
+    "url": "https://cp.alfahost.eu/?gta-clan",
+    "offer": "gta",
+    "offer_name": "GTA",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "gta-network",
+    "url": "https://cp.alfahost.eu/?gta-network",
+    "offer": "gta",
+    "offer_name": "GTA",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "half-life-2-deathmatch-starter",
+    "url": "https://cp.alfahost.eu/?half-life-2-deathmatch-starter",
+    "offer": "half-life-2-deathmatch",
+    "offer_name": "Half Life 2 Deathmatch",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "half-life-2-deathmatch-plus",
+    "url": "https://cp.alfahost.eu/?half-life-2-deathmatch-plus",
+    "offer": "half-life-2-deathmatch",
+    "offer_name": "Half Life 2 Deathmatch",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "half-life-2-deathmatch-pro",
+    "url": "https://cp.alfahost.eu/?half-life-2-deathmatch-pro",
+    "offer": "half-life-2-deathmatch",
+    "offer_name": "Half Life 2 Deathmatch",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "half-life-2-deathmatch-ultra",
+    "url": "https://cp.alfahost.eu/?half-life-2-deathmatch-ultra",
+    "offer": "half-life-2-deathmatch",
+    "offer_name": "Half Life 2 Deathmatch",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "half-life-starter",
+    "url": "https://cp.alfahost.eu/?half-life-starter",
+    "offer": "half-life",
+    "offer_name": "Half-Life",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "half-life-plus",
+    "url": "https://cp.alfahost.eu/?half-life-plus",
+    "offer": "half-life",
+    "offer_name": "Half-Life",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "half-life-pro",
+    "url": "https://cp.alfahost.eu/?half-life-pro",
+    "offer": "half-life",
+    "offer_name": "Half-Life",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "half-life-ultra",
+    "url": "https://cp.alfahost.eu/?half-life-ultra",
+    "offer": "half-life",
+    "offer_name": "Half-Life",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "hogwarp-scout",
+    "url": "https://cp.alfahost.eu/?hogwarp-scout",
+    "offer": "hogwarp",
+    "offer_name": "Hogwarp",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "hogwarp-standard",
+    "url": "https://cp.alfahost.eu/?hogwarp-standard",
+    "offer": "hogwarp",
+    "offer_name": "Hogwarp",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "hogwarp-clan",
+    "url": "https://cp.alfahost.eu/?hogwarp-clan",
+    "offer": "hogwarp",
+    "offer_name": "Hogwarp",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "hogwarp-network",
+    "url": "https://cp.alfahost.eu/?hogwarp-network",
+    "offer": "hogwarp",
+    "offer_name": "Hogwarp",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "hytale-iron",
+    "url": "https://cp.alfahost.eu/?hytale-iron",
+    "offer": "hytale",
+    "offer_name": "Hytale",
+    "package": "iron",
+    "package_name": "Iron",
+    "price_pln": "4 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "hytale-silver",
+    "url": "https://cp.alfahost.eu/?hytale-silver",
+    "offer": "hytale",
+    "offer_name": "Hytale",
+    "package": "silver",
+    "package_name": "Silver",
+    "price_pln": "15 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "hytale-gold",
+    "url": "https://cp.alfahost.eu/?hytale-gold",
+    "offer": "hytale",
+    "offer_name": "Hytale",
+    "package": "gold",
+    "package_name": "Gold",
+    "price_pln": "22 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "hytale-diamond",
+    "url": "https://cp.alfahost.eu/?hytale-diamond",
+    "offer": "hytale",
+    "offer_name": "Hytale",
+    "package": "diamond",
+    "package_name": "Diamond",
+    "price_pln": "40 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "just-cause-scout",
+    "url": "https://cp.alfahost.eu/?just-cause-scout",
+    "offer": "just-cause",
+    "offer_name": "Just Cause",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "just-cause-standard",
+    "url": "https://cp.alfahost.eu/?just-cause-standard",
+    "offer": "just-cause",
+    "offer_name": "Just Cause",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "just-cause-clan",
+    "url": "https://cp.alfahost.eu/?just-cause-clan",
+    "offer": "just-cause",
+    "offer_name": "Just Cause",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "just-cause-network",
+    "url": "https://cp.alfahost.eu/?just-cause-network",
+    "offer": "just-cause",
+    "offer_name": "Just Cause",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "kerbal-space-program-scout",
+    "url": "https://cp.alfahost.eu/?kerbal-space-program-scout",
+    "offer": "kerbal-space-program",
+    "offer_name": "Kerbal Space Program",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "kerbal-space-program-standard",
+    "url": "https://cp.alfahost.eu/?kerbal-space-program-standard",
+    "offer": "kerbal-space-program",
+    "offer_name": "Kerbal Space Program",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "kerbal-space-program-clan",
+    "url": "https://cp.alfahost.eu/?kerbal-space-program-clan",
+    "offer": "kerbal-space-program",
+    "offer_name": "Kerbal Space Program",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "kerbal-space-program-network",
+    "url": "https://cp.alfahost.eu/?kerbal-space-program-network",
+    "offer": "kerbal-space-program",
+    "offer_name": "Kerbal Space Program",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "league-sandbox-starter",
+    "url": "https://cp.alfahost.eu/?league-sandbox-starter",
+    "offer": "league-sandbox",
+    "offer_name": "League Sandbox",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "league-sandbox-plus",
+    "url": "https://cp.alfahost.eu/?league-sandbox-plus",
+    "offer": "league-sandbox",
+    "offer_name": "League Sandbox",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "league-sandbox-pro",
+    "url": "https://cp.alfahost.eu/?league-sandbox-pro",
+    "offer": "league-sandbox",
+    "offer_name": "League Sandbox",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "league-sandbox-ultra",
+    "url": "https://cp.alfahost.eu/?league-sandbox-ultra",
+    "offer": "league-sandbox",
+    "offer_name": "League Sandbox",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "losangelescrimes-scout",
+    "url": "https://cp.alfahost.eu/?losangelescrimes-scout",
+    "offer": "losangelescrimes",
+    "offer_name": "Losangelescrimes",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "losangelescrimes-standard",
+    "url": "https://cp.alfahost.eu/?losangelescrimes-standard",
+    "offer": "losangelescrimes",
+    "offer_name": "Losangelescrimes",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "losangelescrimes-clan",
+    "url": "https://cp.alfahost.eu/?losangelescrimes-clan",
+    "offer": "losangelescrimes",
+    "offer_name": "Losangelescrimes",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "losangelescrimes-network",
+    "url": "https://cp.alfahost.eu/?losangelescrimes-network",
+    "offer": "losangelescrimes",
+    "offer_name": "Losangelescrimes",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "midnight-ghost-hunt-scout",
+    "url": "https://cp.alfahost.eu/?midnight-ghost-hunt-scout",
+    "offer": "midnight-ghost-hunt",
+    "offer_name": "Midnight Ghost Hunt",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "midnight-ghost-hunt-standard",
+    "url": "https://cp.alfahost.eu/?midnight-ghost-hunt-standard",
+    "offer": "midnight-ghost-hunt",
+    "offer_name": "Midnight Ghost Hunt",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "midnight-ghost-hunt-clan",
+    "url": "https://cp.alfahost.eu/?midnight-ghost-hunt-clan",
+    "offer": "midnight-ghost-hunt",
+    "offer_name": "Midnight Ghost Hunt",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "midnight-ghost-hunt-network",
+    "url": "https://cp.alfahost.eu/?midnight-ghost-hunt-network",
+    "offer": "midnight-ghost-hunt",
+    "offer_name": "Midnight Ghost Hunt",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "mohaa-starter",
+    "url": "https://cp.alfahost.eu/?mohaa-starter",
+    "offer": "mohaa",
+    "offer_name": "Mohaa",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "mohaa-plus",
+    "url": "https://cp.alfahost.eu/?mohaa-plus",
+    "offer": "mohaa",
+    "offer_name": "Mohaa",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "mohaa-pro",
+    "url": "https://cp.alfahost.eu/?mohaa-pro",
+    "offer": "mohaa",
+    "offer_name": "Mohaa",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "mohaa-ultra",
+    "url": "https://cp.alfahost.eu/?mohaa-ultra",
+    "offer": "mohaa",
+    "offer_name": "Mohaa",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "mount-blade-ii-bannerlord-scout",
+    "url": "https://cp.alfahost.eu/?mount-blade-ii-bannerlord-scout",
+    "offer": "mount-blade-ii-bannerlord",
+    "offer_name": "Mount Blade ii Bannerlord",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "mount-blade-ii-bannerlord-standard",
+    "url": "https://cp.alfahost.eu/?mount-blade-ii-bannerlord-standard",
+    "offer": "mount-blade-ii-bannerlord",
+    "offer_name": "Mount Blade ii Bannerlord",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "mount-blade-ii-bannerlord-clan",
+    "url": "https://cp.alfahost.eu/?mount-blade-ii-bannerlord-clan",
+    "offer": "mount-blade-ii-bannerlord",
+    "offer_name": "Mount Blade ii Bannerlord",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "mount-blade-ii-bannerlord-network",
+    "url": "https://cp.alfahost.eu/?mount-blade-ii-bannerlord-network",
+    "offer": "mount-blade-ii-bannerlord",
+    "offer_name": "Mount Blade ii Bannerlord",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "nazi-zombies-portable-starter",
+    "url": "https://cp.alfahost.eu/?nazi-zombies-portable-starter",
+    "offer": "nazi-zombies-portable",
+    "offer_name": "Nazi Zombies Portable",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "nazi-zombies-portable-plus",
+    "url": "https://cp.alfahost.eu/?nazi-zombies-portable-plus",
+    "offer": "nazi-zombies-portable",
+    "offer_name": "Nazi Zombies Portable",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "nazi-zombies-portable-pro",
+    "url": "https://cp.alfahost.eu/?nazi-zombies-portable-pro",
+    "offer": "nazi-zombies-portable",
+    "offer_name": "Nazi Zombies Portable",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "nazi-zombies-portable-ultra",
+    "url": "https://cp.alfahost.eu/?nazi-zombies-portable-ultra",
+    "offer": "nazi-zombies-portable",
+    "offer_name": "Nazi Zombies Portable",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "neosvr-scout",
+    "url": "https://cp.alfahost.eu/?neosvr-scout",
+    "offer": "neosvr",
+    "offer_name": "Neosvr",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "neosvr-standard",
+    "url": "https://cp.alfahost.eu/?neosvr-standard",
+    "offer": "neosvr",
+    "offer_name": "Neosvr",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "neosvr-clan",
+    "url": "https://cp.alfahost.eu/?neosvr-clan",
+    "offer": "neosvr",
+    "offer_name": "Neosvr",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "neosvr-network",
+    "url": "https://cp.alfahost.eu/?neosvr-network",
+    "offer": "neosvr",
+    "offer_name": "Neosvr",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "neverwinter-nights-ee-starter",
+    "url": "https://cp.alfahost.eu/?neverwinter-nights-ee-starter",
+    "offer": "neverwinter-nights-ee",
+    "offer_name": "Neverwinter Nights Ee",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "neverwinter-nights-ee-plus",
+    "url": "https://cp.alfahost.eu/?neverwinter-nights-ee-plus",
+    "offer": "neverwinter-nights-ee",
+    "offer_name": "Neverwinter Nights Ee",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "neverwinter-nights-ee-pro",
+    "url": "https://cp.alfahost.eu/?neverwinter-nights-ee-pro",
+    "offer": "neverwinter-nights-ee",
+    "offer_name": "Neverwinter Nights Ee",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "neverwinter-nights-ee-ultra",
+    "url": "https://cp.alfahost.eu/?neverwinter-nights-ee-ultra",
+    "offer": "neverwinter-nights-ee",
+    "offer_name": "Neverwinter Nights Ee",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "nightingale-scout",
+    "url": "https://cp.alfahost.eu/?nightingale-scout",
+    "offer": "nightingale",
+    "offer_name": "Nightingale",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "nightingale-standard",
+    "url": "https://cp.alfahost.eu/?nightingale-standard",
+    "offer": "nightingale",
+    "offer_name": "Nightingale",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "nightingale-clan",
+    "url": "https://cp.alfahost.eu/?nightingale-clan",
+    "offer": "nightingale",
+    "offer_name": "Nightingale",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "nightingale-network",
+    "url": "https://cp.alfahost.eu/?nightingale-network",
+    "offer": "nightingale",
+    "offer_name": "Nightingale",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "novalife-amboise-scout",
+    "url": "https://cp.alfahost.eu/?novalife-amboise-scout",
+    "offer": "novalife-amboise",
+    "offer_name": "Novalife Amboise",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "novalife-amboise-standard",
+    "url": "https://cp.alfahost.eu/?novalife-amboise-standard",
+    "offer": "novalife-amboise",
+    "offer_name": "Novalife Amboise",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "novalife-amboise-clan",
+    "url": "https://cp.alfahost.eu/?novalife-amboise-clan",
+    "offer": "novalife-amboise",
+    "offer_name": "Novalife Amboise",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "novalife-amboise-network",
+    "url": "https://cp.alfahost.eu/?novalife-amboise-network",
+    "offer": "novalife-amboise",
+    "offer_name": "Novalife Amboise",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "nuclear-option-scout",
+    "url": "https://cp.alfahost.eu/?nuclear-option-scout",
+    "offer": "nuclear-option",
+    "offer_name": "Nuclear Option",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "nuclear-option-standard",
+    "url": "https://cp.alfahost.eu/?nuclear-option-standard",
+    "offer": "nuclear-option",
+    "offer_name": "Nuclear Option",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "nuclear-option-clan",
+    "url": "https://cp.alfahost.eu/?nuclear-option-clan",
+    "offer": "nuclear-option",
+    "offer_name": "Nuclear Option",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "nuclear-option-network",
+    "url": "https://cp.alfahost.eu/?nuclear-option-network",
+    "offer": "nuclear-option",
+    "offer_name": "Nuclear Option",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "open-fortress-starter",
+    "url": "https://cp.alfahost.eu/?open-fortress-starter",
+    "offer": "open-fortress",
+    "offer_name": "Open Fortress",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "open-fortress-plus",
+    "url": "https://cp.alfahost.eu/?open-fortress-plus",
+    "offer": "open-fortress",
+    "offer_name": "Open Fortress",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "open-fortress-pro",
+    "url": "https://cp.alfahost.eu/?open-fortress-pro",
+    "offer": "open-fortress",
+    "offer_name": "Open Fortress",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "open-fortress-ultra",
+    "url": "https://cp.alfahost.eu/?open-fortress-ultra",
+    "offer": "open-fortress",
+    "offer_name": "Open Fortress",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "openarena-starter",
+    "url": "https://cp.alfahost.eu/?openarena-starter",
+    "offer": "openarena",
+    "offer_name": "Openarena",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "openarena-plus",
+    "url": "https://cp.alfahost.eu/?openarena-plus",
+    "offer": "openarena",
+    "offer_name": "Openarena",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "openarena-pro",
+    "url": "https://cp.alfahost.eu/?openarena-pro",
+    "offer": "openarena",
+    "offer_name": "Openarena",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "openarena-ultra",
+    "url": "https://cp.alfahost.eu/?openarena-ultra",
+    "offer": "openarena",
+    "offer_name": "Openarena",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "openra-starter",
+    "url": "https://cp.alfahost.eu/?openra-starter",
+    "offer": "openra",
+    "offer_name": "OpenRA",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "openra-plus",
+    "url": "https://cp.alfahost.eu/?openra-plus",
+    "offer": "openra",
+    "offer_name": "OpenRA",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "openra-pro",
+    "url": "https://cp.alfahost.eu/?openra-pro",
+    "offer": "openra",
+    "offer_name": "OpenRA",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "openra-ultra",
+    "url": "https://cp.alfahost.eu/?openra-ultra",
+    "offer": "openra",
+    "offer_name": "OpenRA",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "path-of-titans-scout",
+    "url": "https://cp.alfahost.eu/?path-of-titans-scout",
+    "offer": "path-of-titans",
+    "offer_name": "Path of Titans",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "path-of-titans-standard",
+    "url": "https://cp.alfahost.eu/?path-of-titans-standard",
+    "offer": "path-of-titans",
+    "offer_name": "Path of Titans",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "path-of-titans-clan",
+    "url": "https://cp.alfahost.eu/?path-of-titans-clan",
+    "offer": "path-of-titans",
+    "offer_name": "Path of Titans",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "path-of-titans-network",
+    "url": "https://cp.alfahost.eu/?path-of-titans-network",
+    "offer": "path-of-titans",
+    "offer_name": "Path of Titans",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "puck-starter",
+    "url": "https://cp.alfahost.eu/?puck-starter",
+    "offer": "puck",
+    "offer_name": "Puck",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "puck-plus",
+    "url": "https://cp.alfahost.eu/?puck-plus",
+    "offer": "puck",
+    "offer_name": "Puck",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "puck-pro",
+    "url": "https://cp.alfahost.eu/?puck-pro",
+    "offer": "puck",
+    "offer_name": "Puck",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "puck-ultra",
+    "url": "https://cp.alfahost.eu/?puck-ultra",
+    "offer": "puck",
+    "offer_name": "Puck",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "quake-live-starter",
+    "url": "https://cp.alfahost.eu/?quake-live-starter",
+    "offer": "quake-live",
+    "offer_name": "Quake Live",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "quake-live-plus",
+    "url": "https://cp.alfahost.eu/?quake-live-plus",
+    "offer": "quake-live",
+    "offer_name": "Quake Live",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "quake-live-pro",
+    "url": "https://cp.alfahost.eu/?quake-live-pro",
+    "offer": "quake-live",
+    "offer_name": "Quake Live",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "quake-live-ultra",
+    "url": "https://cp.alfahost.eu/?quake-live-ultra",
+    "offer": "quake-live",
+    "offer_name": "Quake Live",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "r5reloaded-scout",
+    "url": "https://cp.alfahost.eu/?r5reloaded-scout",
+    "offer": "r5reloaded",
+    "offer_name": "R5reloaded",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "r5reloaded-standard",
+    "url": "https://cp.alfahost.eu/?r5reloaded-standard",
+    "offer": "r5reloaded",
+    "offer_name": "R5reloaded",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "r5reloaded-clan",
+    "url": "https://cp.alfahost.eu/?r5reloaded-clan",
+    "offer": "r5reloaded",
+    "offer_name": "R5reloaded",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "r5reloaded-network",
+    "url": "https://cp.alfahost.eu/?r5reloaded-network",
+    "offer": "r5reloaded",
+    "offer_name": "R5reloaded",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "racing-scout",
+    "url": "https://cp.alfahost.eu/?racing-scout",
+    "offer": "racing",
+    "offer_name": "Racing",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "racing-standard",
+    "url": "https://cp.alfahost.eu/?racing-standard",
+    "offer": "racing",
+    "offer_name": "Racing",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "racing-clan",
+    "url": "https://cp.alfahost.eu/?racing-clan",
+    "offer": "racing",
+    "offer_name": "Racing",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "racing-network",
+    "url": "https://cp.alfahost.eu/?racing-network",
+    "offer": "racing",
+    "offer_name": "Racing",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "red-dead-scout",
+    "url": "https://cp.alfahost.eu/?red-dead-scout",
+    "offer": "red-dead",
+    "offer_name": "Red Dead",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "red-dead-standard",
+    "url": "https://cp.alfahost.eu/?red-dead-standard",
+    "offer": "red-dead",
+    "offer_name": "Red Dead",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "red-dead-clan",
+    "url": "https://cp.alfahost.eu/?red-dead-clan",
+    "offer": "red-dead",
+    "offer_name": "Red Dead",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "red-dead-network",
+    "url": "https://cp.alfahost.eu/?red-dead-network",
+    "offer": "red-dead",
+    "offer_name": "Red Dead",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "renown-iron",
+    "url": "https://cp.alfahost.eu/?renown-iron",
+    "offer": "renown",
+    "offer_name": "Renown",
+    "package": "iron",
+    "package_name": "Iron",
+    "price_pln": "4 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "renown-silver",
+    "url": "https://cp.alfahost.eu/?renown-silver",
+    "offer": "renown",
+    "offer_name": "Renown",
+    "package": "silver",
+    "package_name": "Silver",
+    "price_pln": "15 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "renown-gold",
+    "url": "https://cp.alfahost.eu/?renown-gold",
+    "offer": "renown",
+    "offer_name": "Renown",
+    "package": "gold",
+    "package_name": "Gold",
+    "price_pln": "22 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "renown-diamond",
+    "url": "https://cp.alfahost.eu/?renown-diamond",
+    "offer": "renown",
+    "offer_name": "Renown",
+    "package": "diamond",
+    "package_name": "Diamond",
+    "price_pln": "40 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "resonite-scout",
+    "url": "https://cp.alfahost.eu/?resonite-scout",
+    "offer": "resonite",
+    "offer_name": "Resonite",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "resonite-standard",
+    "url": "https://cp.alfahost.eu/?resonite-standard",
+    "offer": "resonite",
+    "offer_name": "Resonite",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "resonite-clan",
+    "url": "https://cp.alfahost.eu/?resonite-clan",
+    "offer": "resonite",
+    "offer_name": "Resonite",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "resonite-network",
+    "url": "https://cp.alfahost.eu/?resonite-network",
+    "offer": "resonite",
+    "offer_name": "Resonite",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "rimworld-iron",
+    "url": "https://cp.alfahost.eu/?rimworld-iron",
+    "offer": "rimworld",
+    "offer_name": "RimWorld",
+    "package": "iron",
+    "package_name": "Iron",
+    "price_pln": "4 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "rimworld-silver",
+    "url": "https://cp.alfahost.eu/?rimworld-silver",
+    "offer": "rimworld",
+    "offer_name": "RimWorld",
+    "package": "silver",
+    "package_name": "Silver",
+    "price_pln": "15 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "rimworld-gold",
+    "url": "https://cp.alfahost.eu/?rimworld-gold",
+    "offer": "rimworld",
+    "offer_name": "RimWorld",
+    "package": "gold",
+    "package_name": "Gold",
+    "price_pln": "22 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "rimworld-diamond",
+    "url": "https://cp.alfahost.eu/?rimworld-diamond",
+    "offer": "rimworld",
+    "offer_name": "RimWorld",
+    "package": "diamond",
+    "package_name": "Diamond",
+    "price_pln": "40 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "risk-of-rain-2-iron",
+    "url": "https://cp.alfahost.eu/?risk-of-rain-2-iron",
+    "offer": "risk-of-rain-2",
+    "offer_name": "Risk of Rain 2",
+    "package": "iron",
+    "package_name": "Iron",
+    "price_pln": "4 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "risk-of-rain-2-silver",
+    "url": "https://cp.alfahost.eu/?risk-of-rain-2-silver",
+    "offer": "risk-of-rain-2",
+    "offer_name": "Risk of Rain 2",
+    "package": "silver",
+    "package_name": "Silver",
+    "price_pln": "15 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "risk-of-rain-2-gold",
+    "url": "https://cp.alfahost.eu/?risk-of-rain-2-gold",
+    "offer": "risk-of-rain-2",
+    "offer_name": "Risk of Rain 2",
+    "package": "gold",
+    "package_name": "Gold",
+    "price_pln": "22 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "risk-of-rain-2-diamond",
+    "url": "https://cp.alfahost.eu/?risk-of-rain-2-diamond",
+    "offer": "risk-of-rain-2",
+    "offer_name": "Risk of Rain 2",
+    "package": "diamond",
+    "package_name": "Diamond",
+    "price_pln": "40 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "sandbox-scout",
+    "url": "https://cp.alfahost.eu/?sandbox-scout",
+    "offer": "sandbox",
+    "offer_name": "Sandbox",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "sandbox-standard",
+    "url": "https://cp.alfahost.eu/?sandbox-standard",
+    "offer": "sandbox",
+    "offer_name": "Sandbox",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "sandbox-clan",
+    "url": "https://cp.alfahost.eu/?sandbox-clan",
+    "offer": "sandbox",
+    "offer_name": "Sandbox",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "sandbox-network",
+    "url": "https://cp.alfahost.eu/?sandbox-network",
+    "offer": "sandbox",
+    "offer_name": "Sandbox",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "scp-secret-laboratory-scout",
+    "url": "https://cp.alfahost.eu/?scp-secret-laboratory-scout",
+    "offer": "scp-secret-laboratory",
+    "offer_name": "SCP Secret Laboratory",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "scp-secret-laboratory-standard",
+    "url": "https://cp.alfahost.eu/?scp-secret-laboratory-standard",
+    "offer": "scp-secret-laboratory",
+    "offer_name": "SCP Secret Laboratory",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "scp-secret-laboratory-clan",
+    "url": "https://cp.alfahost.eu/?scp-secret-laboratory-clan",
+    "offer": "scp-secret-laboratory",
+    "offer_name": "SCP Secret Laboratory",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "scp-secret-laboratory-network",
+    "url": "https://cp.alfahost.eu/?scp-secret-laboratory-network",
+    "offer": "scp-secret-laboratory",
+    "offer_name": "SCP Secret Laboratory",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "scum-scout",
+    "url": "https://cp.alfahost.eu/?scum-scout",
+    "offer": "scum",
+    "offer_name": "Scum",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "scum-standard",
+    "url": "https://cp.alfahost.eu/?scum-standard",
+    "offer": "scum",
+    "offer_name": "Scum",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "scum-clan",
+    "url": "https://cp.alfahost.eu/?scum-clan",
+    "offer": "scum",
+    "offer_name": "Scum",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "scum-network",
+    "url": "https://cp.alfahost.eu/?scum-network",
+    "offer": "scum",
+    "offer_name": "Scum",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "smalland-survive-the-wilds-scout",
+    "url": "https://cp.alfahost.eu/?smalland-survive-the-wilds-scout",
+    "offer": "smalland-survive-the-wilds",
+    "offer_name": "Smalland Survive the Wilds",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "smalland-survive-the-wilds-standard",
+    "url": "https://cp.alfahost.eu/?smalland-survive-the-wilds-standard",
+    "offer": "smalland-survive-the-wilds",
+    "offer_name": "Smalland Survive the Wilds",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "smalland-survive-the-wilds-clan",
+    "url": "https://cp.alfahost.eu/?smalland-survive-the-wilds-clan",
+    "offer": "smalland-survive-the-wilds",
+    "offer_name": "Smalland Survive the Wilds",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "smalland-survive-the-wilds-network",
+    "url": "https://cp.alfahost.eu/?smalland-survive-the-wilds-network",
+    "offer": "smalland-survive-the-wilds",
+    "offer_name": "Smalland Survive the Wilds",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "solace-crafting-iron",
+    "url": "https://cp.alfahost.eu/?solace-crafting-iron",
+    "offer": "solace-crafting",
+    "offer_name": "Solace Crafting",
+    "package": "iron",
+    "package_name": "Iron",
+    "price_pln": "4 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "solace-crafting-silver",
+    "url": "https://cp.alfahost.eu/?solace-crafting-silver",
+    "offer": "solace-crafting",
+    "offer_name": "Solace Crafting",
+    "package": "silver",
+    "package_name": "Silver",
+    "price_pln": "15 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "solace-crafting-gold",
+    "url": "https://cp.alfahost.eu/?solace-crafting-gold",
+    "offer": "solace-crafting",
+    "offer_name": "Solace Crafting",
+    "package": "gold",
+    "package_name": "Gold",
+    "price_pln": "22 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "solace-crafting-diamond",
+    "url": "https://cp.alfahost.eu/?solace-crafting-diamond",
+    "offer": "solace-crafting",
+    "offer_name": "Solace Crafting",
+    "package": "diamond",
+    "package_name": "Diamond",
+    "price_pln": "40 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "soldat-starter",
+    "url": "https://cp.alfahost.eu/?soldat-starter",
+    "offer": "soldat",
+    "offer_name": "Soldat",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "soldat-plus",
+    "url": "https://cp.alfahost.eu/?soldat-plus",
+    "offer": "soldat",
+    "offer_name": "Soldat",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "soldat-pro",
+    "url": "https://cp.alfahost.eu/?soldat-pro",
+    "offer": "soldat",
+    "offer_name": "Soldat",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "soldat-ultra",
+    "url": "https://cp.alfahost.eu/?soldat-ultra",
+    "offer": "soldat",
+    "offer_name": "Soldat",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "soldat-2-starter",
+    "url": "https://cp.alfahost.eu/?soldat-2-starter",
+    "offer": "soldat-2",
+    "offer_name": "Soldat 2",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "soldat-2-plus",
+    "url": "https://cp.alfahost.eu/?soldat-2-plus",
+    "offer": "soldat-2",
+    "offer_name": "Soldat 2",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "soldat-2-pro",
+    "url": "https://cp.alfahost.eu/?soldat-2-pro",
+    "offer": "soldat-2",
+    "offer_name": "Soldat 2",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "soldat-2-ultra",
+    "url": "https://cp.alfahost.eu/?soldat-2-ultra",
+    "offer": "soldat-2",
+    "offer_name": "Soldat 2",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "sonic-robo-blast-2-starter",
+    "url": "https://cp.alfahost.eu/?sonic-robo-blast-2-starter",
+    "offer": "sonic-robo-blast-2",
+    "offer_name": "Sonic Robo Blast 2",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "sonic-robo-blast-2-plus",
+    "url": "https://cp.alfahost.eu/?sonic-robo-blast-2-plus",
+    "offer": "sonic-robo-blast-2",
+    "offer_name": "Sonic Robo Blast 2",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "sonic-robo-blast-2-pro",
+    "url": "https://cp.alfahost.eu/?sonic-robo-blast-2-pro",
+    "offer": "sonic-robo-blast-2",
+    "offer_name": "Sonic Robo Blast 2",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "sonic-robo-blast-2-ultra",
+    "url": "https://cp.alfahost.eu/?sonic-robo-blast-2-ultra",
+    "offer": "sonic-robo-blast-2",
+    "offer_name": "Sonic Robo Blast 2",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "sonsoftheforest-scout",
+    "url": "https://cp.alfahost.eu/?sonsoftheforest-scout",
+    "offer": "sonsoftheforest",
+    "offer_name": "Sonsoftheforest",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "sonsoftheforest-standard",
+    "url": "https://cp.alfahost.eu/?sonsoftheforest-standard",
+    "offer": "sonsoftheforest",
+    "offer_name": "Sonsoftheforest",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "sonsoftheforest-clan",
+    "url": "https://cp.alfahost.eu/?sonsoftheforest-clan",
+    "offer": "sonsoftheforest",
+    "offer_name": "Sonsoftheforest",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "sonsoftheforest-network",
+    "url": "https://cp.alfahost.eu/?sonsoftheforest-network",
+    "offer": "sonsoftheforest",
+    "offer_name": "Sonsoftheforest",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "sourcecoop-starter",
+    "url": "https://cp.alfahost.eu/?sourcecoop-starter",
+    "offer": "sourcecoop",
+    "offer_name": "Sourcecoop",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "sourcecoop-plus",
+    "url": "https://cp.alfahost.eu/?sourcecoop-plus",
+    "offer": "sourcecoop",
+    "offer_name": "Sourcecoop",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "sourcecoop-pro",
+    "url": "https://cp.alfahost.eu/?sourcecoop-pro",
+    "offer": "sourcecoop",
+    "offer_name": "Sourcecoop",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "sourcecoop-ultra",
+    "url": "https://cp.alfahost.eu/?sourcecoop-ultra",
+    "offer": "sourcecoop",
+    "offer_name": "Sourcecoop",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "spacestation-14-iron",
+    "url": "https://cp.alfahost.eu/?spacestation-14-iron",
+    "offer": "spacestation-14",
+    "offer_name": "Spacestation 14",
+    "package": "iron",
+    "package_name": "Iron",
+    "price_pln": "4 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "spacestation-14-silver",
+    "url": "https://cp.alfahost.eu/?spacestation-14-silver",
+    "offer": "spacestation-14",
+    "offer_name": "Spacestation 14",
+    "package": "silver",
+    "package_name": "Silver",
+    "price_pln": "15 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "spacestation-14-gold",
+    "url": "https://cp.alfahost.eu/?spacestation-14-gold",
+    "offer": "spacestation-14",
+    "offer_name": "Spacestation 14",
+    "package": "gold",
+    "package_name": "Gold",
+    "price_pln": "22 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "spacestation-14-diamond",
+    "url": "https://cp.alfahost.eu/?spacestation-14-diamond",
+    "offer": "spacestation-14",
+    "offer_name": "Spacestation 14",
+    "package": "diamond",
+    "package_name": "Diamond",
+    "price_pln": "40 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "squad-scout",
+    "url": "https://cp.alfahost.eu/?squad-scout",
+    "offer": "squad",
+    "offer_name": "Squad",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "squad-standard",
+    "url": "https://cp.alfahost.eu/?squad-standard",
+    "offer": "squad",
+    "offer_name": "Squad",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "squad-clan",
+    "url": "https://cp.alfahost.eu/?squad-clan",
+    "offer": "squad",
+    "offer_name": "Squad",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "squad-network",
+    "url": "https://cp.alfahost.eu/?squad-network",
+    "offer": "squad",
+    "offer_name": "Squad",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "starbound-iron",
+    "url": "https://cp.alfahost.eu/?starbound-iron",
+    "offer": "starbound",
+    "offer_name": "Starbound",
+    "package": "iron",
+    "package_name": "Iron",
+    "price_pln": "4 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "starbound-silver",
+    "url": "https://cp.alfahost.eu/?starbound-silver",
+    "offer": "starbound",
+    "offer_name": "Starbound",
+    "package": "silver",
+    "package_name": "Silver",
+    "price_pln": "15 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "starbound-gold",
+    "url": "https://cp.alfahost.eu/?starbound-gold",
+    "offer": "starbound",
+    "offer_name": "Starbound",
+    "package": "gold",
+    "package_name": "Gold",
+    "price_pln": "22 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "starbound-diamond",
+    "url": "https://cp.alfahost.eu/?starbound-diamond",
+    "offer": "starbound",
+    "offer_name": "Starbound",
+    "package": "diamond",
+    "package_name": "Diamond",
+    "price_pln": "40 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "starmade-iron",
+    "url": "https://cp.alfahost.eu/?starmade-iron",
+    "offer": "starmade",
+    "offer_name": "Starmade",
+    "package": "iron",
+    "package_name": "Iron",
+    "price_pln": "4 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "starmade-silver",
+    "url": "https://cp.alfahost.eu/?starmade-silver",
+    "offer": "starmade",
+    "offer_name": "Starmade",
+    "package": "silver",
+    "package_name": "Silver",
+    "price_pln": "15 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "starmade-gold",
+    "url": "https://cp.alfahost.eu/?starmade-gold",
+    "offer": "starmade",
+    "offer_name": "Starmade",
+    "package": "gold",
+    "package_name": "Gold",
+    "price_pln": "22 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "starmade-diamond",
+    "url": "https://cp.alfahost.eu/?starmade-diamond",
+    "offer": "starmade",
+    "offer_name": "Starmade",
+    "package": "diamond",
+    "package_name": "Diamond",
+    "price_pln": "40 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "starrupture-scout",
+    "url": "https://cp.alfahost.eu/?starrupture-scout",
+    "offer": "starrupture",
+    "offer_name": "Starrupture",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "starrupture-standard",
+    "url": "https://cp.alfahost.eu/?starrupture-standard",
+    "offer": "starrupture",
+    "offer_name": "Starrupture",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "starrupture-clan",
+    "url": "https://cp.alfahost.eu/?starrupture-clan",
+    "offer": "starrupture",
+    "offer_name": "Starrupture",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "starrupture-network",
+    "url": "https://cp.alfahost.eu/?starrupture-network",
+    "offer": "starrupture",
+    "offer_name": "Starrupture",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "stationeers-scout",
+    "url": "https://cp.alfahost.eu/?stationeers-scout",
+    "offer": "stationeers",
+    "offer_name": "Stationeers",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "stationeers-standard",
+    "url": "https://cp.alfahost.eu/?stationeers-standard",
+    "offer": "stationeers",
+    "offer_name": "Stationeers",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "stationeers-clan",
+    "url": "https://cp.alfahost.eu/?stationeers-clan",
+    "offer": "stationeers",
+    "offer_name": "Stationeers",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "stationeers-network",
+    "url": "https://cp.alfahost.eu/?stationeers-network",
+    "offer": "stationeers",
+    "offer_name": "Stationeers",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "stormworks-iron",
+    "url": "https://cp.alfahost.eu/?stormworks-iron",
+    "offer": "stormworks",
+    "offer_name": "Stormworks",
+    "package": "iron",
+    "package_name": "Iron",
+    "price_pln": "4 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "stormworks-silver",
+    "url": "https://cp.alfahost.eu/?stormworks-silver",
+    "offer": "stormworks",
+    "offer_name": "Stormworks",
+    "package": "silver",
+    "package_name": "Silver",
+    "price_pln": "15 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "stormworks-gold",
+    "url": "https://cp.alfahost.eu/?stormworks-gold",
+    "offer": "stormworks",
+    "offer_name": "Stormworks",
+    "package": "gold",
+    "package_name": "Gold",
+    "price_pln": "22 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "stormworks-diamond",
+    "url": "https://cp.alfahost.eu/?stormworks-diamond",
+    "offer": "stormworks",
+    "offer_name": "Stormworks",
+    "package": "diamond",
+    "package_name": "Diamond",
+    "price_pln": "40 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "subnautica-nitrox-mod-iron",
+    "url": "https://cp.alfahost.eu/?subnautica-nitrox-mod-iron",
+    "offer": "subnautica-nitrox-mod",
+    "offer_name": "Subnautica Nitrox Mod",
+    "package": "iron",
+    "package_name": "Iron",
+    "price_pln": "4 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "subnautica-nitrox-mod-silver",
+    "url": "https://cp.alfahost.eu/?subnautica-nitrox-mod-silver",
+    "offer": "subnautica-nitrox-mod",
+    "offer_name": "Subnautica Nitrox Mod",
+    "package": "silver",
+    "package_name": "Silver",
+    "price_pln": "15 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "subnautica-nitrox-mod-gold",
+    "url": "https://cp.alfahost.eu/?subnautica-nitrox-mod-gold",
+    "offer": "subnautica-nitrox-mod",
+    "offer_name": "Subnautica Nitrox Mod",
+    "package": "gold",
+    "package_name": "Gold",
+    "price_pln": "22 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "subnautica-nitrox-mod-diamond",
+    "url": "https://cp.alfahost.eu/?subnautica-nitrox-mod-diamond",
+    "offer": "subnautica-nitrox-mod",
+    "offer_name": "Subnautica Nitrox Mod",
+    "package": "diamond",
+    "package_name": "Diamond",
+    "price_pln": "40 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "sunkenland-scout",
+    "url": "https://cp.alfahost.eu/?sunkenland-scout",
+    "offer": "sunkenland",
+    "offer_name": "Sunkenland",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "sunkenland-standard",
+    "url": "https://cp.alfahost.eu/?sunkenland-standard",
+    "offer": "sunkenland",
+    "offer_name": "Sunkenland",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "sunkenland-clan",
+    "url": "https://cp.alfahost.eu/?sunkenland-clan",
+    "offer": "sunkenland",
+    "offer_name": "Sunkenland",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "sunkenland-network",
+    "url": "https://cp.alfahost.eu/?sunkenland-network",
+    "offer": "sunkenland",
+    "offer_name": "Sunkenland",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "supertuxkart-starter",
+    "url": "https://cp.alfahost.eu/?supertuxkart-starter",
+    "offer": "supertuxkart",
+    "offer_name": "SuperTuxKart",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "supertuxkart-plus",
+    "url": "https://cp.alfahost.eu/?supertuxkart-plus",
+    "offer": "supertuxkart",
+    "offer_name": "SuperTuxKart",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "supertuxkart-pro",
+    "url": "https://cp.alfahost.eu/?supertuxkart-pro",
+    "offer": "supertuxkart",
+    "offer_name": "SuperTuxKart",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "supertuxkart-ultra",
+    "url": "https://cp.alfahost.eu/?supertuxkart-ultra",
+    "offer": "supertuxkart",
+    "offer_name": "SuperTuxKart",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "survival-scout",
+    "url": "https://cp.alfahost.eu/?survival-scout",
+    "offer": "survival",
+    "offer_name": "Survival",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "survival-standard",
+    "url": "https://cp.alfahost.eu/?survival-standard",
+    "offer": "survival",
+    "offer_name": "Survival",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "survival-clan",
+    "url": "https://cp.alfahost.eu/?survival-clan",
+    "offer": "survival",
+    "offer_name": "Survival",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "survival-network",
+    "url": "https://cp.alfahost.eu/?survival-network",
+    "offer": "survival",
+    "offer_name": "Survival",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "svencoop-starter",
+    "url": "https://cp.alfahost.eu/?svencoop-starter",
+    "offer": "svencoop",
+    "offer_name": "Svencoop",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "svencoop-plus",
+    "url": "https://cp.alfahost.eu/?svencoop-plus",
+    "offer": "svencoop",
+    "offer_name": "Svencoop",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "svencoop-pro",
+    "url": "https://cp.alfahost.eu/?svencoop-pro",
+    "offer": "svencoop",
+    "offer_name": "Svencoop",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "svencoop-ultra",
+    "url": "https://cp.alfahost.eu/?svencoop-ultra",
+    "offer": "svencoop",
+    "offer_name": "Svencoop",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "swords-n-magic-and-stuff-iron",
+    "url": "https://cp.alfahost.eu/?swords-n-magic-and-stuff-iron",
+    "offer": "swords-n-magic-and-stuff",
+    "offer_name": "Swords 'n Magic and Stuff",
+    "package": "iron",
+    "package_name": "Iron",
+    "price_pln": "4 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "swords-n-magic-and-stuff-silver",
+    "url": "https://cp.alfahost.eu/?swords-n-magic-and-stuff-silver",
+    "offer": "swords-n-magic-and-stuff",
+    "offer_name": "Swords 'n Magic and Stuff",
+    "package": "silver",
+    "package_name": "Silver",
+    "price_pln": "15 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "swords-n-magic-and-stuff-gold",
+    "url": "https://cp.alfahost.eu/?swords-n-magic-and-stuff-gold",
+    "offer": "swords-n-magic-and-stuff",
+    "offer_name": "Swords 'n Magic and Stuff",
+    "package": "gold",
+    "package_name": "Gold",
+    "price_pln": "22 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "swords-n-magic-and-stuff-diamond",
+    "url": "https://cp.alfahost.eu/?swords-n-magic-and-stuff-diamond",
+    "offer": "swords-n-magic-and-stuff",
+    "offer_name": "Swords 'n Magic and Stuff",
+    "package": "diamond",
+    "package_name": "Diamond",
+    "price_pln": "40 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "team-fortress-2-scout",
+    "url": "https://cp.alfahost.eu/?team-fortress-2-scout",
+    "offer": "team-fortress-2",
+    "offer_name": "Team Fortress 2",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "team-fortress-2-standard",
+    "url": "https://cp.alfahost.eu/?team-fortress-2-standard",
+    "offer": "team-fortress-2",
+    "offer_name": "Team Fortress 2",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "team-fortress-2-clan",
+    "url": "https://cp.alfahost.eu/?team-fortress-2-clan",
+    "offer": "team-fortress-2",
+    "offer_name": "Team Fortress 2",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "team-fortress-2-network",
+    "url": "https://cp.alfahost.eu/?team-fortress-2-network",
+    "offer": "team-fortress-2",
+    "offer_name": "Team Fortress 2",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "team-fortress-2-classic-scout",
+    "url": "https://cp.alfahost.eu/?team-fortress-2-classic-scout",
+    "offer": "team-fortress-2-classic",
+    "offer_name": "Team Fortress 2 Classic",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "team-fortress-2-classic-standard",
+    "url": "https://cp.alfahost.eu/?team-fortress-2-classic-standard",
+    "offer": "team-fortress-2-classic",
+    "offer_name": "Team Fortress 2 Classic",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "team-fortress-2-classic-clan",
+    "url": "https://cp.alfahost.eu/?team-fortress-2-classic-clan",
+    "offer": "team-fortress-2-classic",
+    "offer_name": "Team Fortress 2 Classic",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "team-fortress-2-classic-network",
+    "url": "https://cp.alfahost.eu/?team-fortress-2-classic-network",
+    "offer": "team-fortress-2-classic",
+    "offer_name": "Team Fortress 2 Classic",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "teeworlds-starter",
+    "url": "https://cp.alfahost.eu/?teeworlds-starter",
+    "offer": "teeworlds",
+    "offer_name": "Teeworlds",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "teeworlds-plus",
+    "url": "https://cp.alfahost.eu/?teeworlds-plus",
+    "offer": "teeworlds",
+    "offer_name": "Teeworlds",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "teeworlds-pro",
+    "url": "https://cp.alfahost.eu/?teeworlds-pro",
+    "offer": "teeworlds",
+    "offer_name": "Teeworlds",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "teeworlds-ultra",
+    "url": "https://cp.alfahost.eu/?teeworlds-ultra",
+    "offer": "teeworlds",
+    "offer_name": "Teeworlds",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "terratech-worlds-scout",
+    "url": "https://cp.alfahost.eu/?terratech-worlds-scout",
+    "offer": "terratech-worlds",
+    "offer_name": "Terratech Worlds",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "terratech-worlds-standard",
+    "url": "https://cp.alfahost.eu/?terratech-worlds-standard",
+    "offer": "terratech-worlds",
+    "offer_name": "Terratech Worlds",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "terratech-worlds-clan",
+    "url": "https://cp.alfahost.eu/?terratech-worlds-clan",
+    "offer": "terratech-worlds",
+    "offer_name": "Terratech Worlds",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "terratech-worlds-network",
+    "url": "https://cp.alfahost.eu/?terratech-worlds-network",
+    "offer": "terratech-worlds",
+    "offer_name": "Terratech Worlds",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "the-forest-scout",
+    "url": "https://cp.alfahost.eu/?the-forest-scout",
+    "offer": "the-forest",
+    "offer_name": "the Forest",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "the-forest-standard",
+    "url": "https://cp.alfahost.eu/?the-forest-standard",
+    "offer": "the-forest",
+    "offer_name": "the Forest",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "the-forest-clan",
+    "url": "https://cp.alfahost.eu/?the-forest-clan",
+    "offer": "the-forest",
+    "offer_name": "the Forest",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "the-forest-network",
+    "url": "https://cp.alfahost.eu/?the-forest-network",
+    "offer": "the-forest",
+    "offer_name": "the Forest",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "the-isle-scout",
+    "url": "https://cp.alfahost.eu/?the-isle-scout",
+    "offer": "the-isle",
+    "offer_name": "the Isle",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "the-isle-standard",
+    "url": "https://cp.alfahost.eu/?the-isle-standard",
+    "offer": "the-isle",
+    "offer_name": "the Isle",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "the-isle-clan",
+    "url": "https://cp.alfahost.eu/?the-isle-clan",
+    "offer": "the-isle",
+    "offer_name": "the Isle",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "the-isle-network",
+    "url": "https://cp.alfahost.eu/?the-isle-network",
+    "offer": "the-isle",
+    "offer_name": "the Isle",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "thefront-scout",
+    "url": "https://cp.alfahost.eu/?thefront-scout",
+    "offer": "thefront",
+    "offer_name": "Thefront",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "thefront-standard",
+    "url": "https://cp.alfahost.eu/?thefront-standard",
+    "offer": "thefront",
+    "offer_name": "Thefront",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "thefront-clan",
+    "url": "https://cp.alfahost.eu/?thefront-clan",
+    "offer": "thefront",
+    "offer_name": "Thefront",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "thefront-network",
+    "url": "https://cp.alfahost.eu/?thefront-network",
+    "offer": "thefront",
+    "offer_name": "Thefront",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "tower-unite-scout",
+    "url": "https://cp.alfahost.eu/?tower-unite-scout",
+    "offer": "tower-unite",
+    "offer_name": "Tower Unite",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "tower-unite-standard",
+    "url": "https://cp.alfahost.eu/?tower-unite-standard",
+    "offer": "tower-unite",
+    "offer_name": "Tower Unite",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "tower-unite-clan",
+    "url": "https://cp.alfahost.eu/?tower-unite-clan",
+    "offer": "tower-unite",
+    "offer_name": "Tower Unite",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "tower-unite-network",
+    "url": "https://cp.alfahost.eu/?tower-unite-network",
+    "offer": "tower-unite",
+    "offer_name": "Tower Unite",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "trackmania-starter",
+    "url": "https://cp.alfahost.eu/?trackmania-starter",
+    "offer": "trackmania",
+    "offer_name": "Trackmania",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "trackmania-plus",
+    "url": "https://cp.alfahost.eu/?trackmania-plus",
+    "offer": "trackmania",
+    "offer_name": "Trackmania",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "trackmania-pro",
+    "url": "https://cp.alfahost.eu/?trackmania-pro",
+    "offer": "trackmania",
+    "offer_name": "Trackmania",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "trackmania-ultra",
+    "url": "https://cp.alfahost.eu/?trackmania-ultra",
+    "offer": "trackmania",
+    "offer_name": "Trackmania",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "truck-simulator-scout",
+    "url": "https://cp.alfahost.eu/?truck-simulator-scout",
+    "offer": "truck-simulator",
+    "offer_name": "Truck Simulator",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "truck-simulator-standard",
+    "url": "https://cp.alfahost.eu/?truck-simulator-standard",
+    "offer": "truck-simulator",
+    "offer_name": "Truck Simulator",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "truck-simulator-clan",
+    "url": "https://cp.alfahost.eu/?truck-simulator-clan",
+    "offer": "truck-simulator",
+    "offer_name": "Truck Simulator",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "truck-simulator-network",
+    "url": "https://cp.alfahost.eu/?truck-simulator-network",
+    "offer": "truck-simulator",
+    "offer_name": "Truck Simulator",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "unturned-iron",
+    "url": "https://cp.alfahost.eu/?unturned-iron",
+    "offer": "unturned",
+    "offer_name": "Unturned",
+    "package": "iron",
+    "package_name": "Iron",
+    "price_pln": "4 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "unturned-silver",
+    "url": "https://cp.alfahost.eu/?unturned-silver",
+    "offer": "unturned",
+    "offer_name": "Unturned",
+    "package": "silver",
+    "package_name": "Silver",
+    "price_pln": "15 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "unturned-gold",
+    "url": "https://cp.alfahost.eu/?unturned-gold",
+    "offer": "unturned",
+    "offer_name": "Unturned",
+    "package": "gold",
+    "package_name": "Gold",
+    "price_pln": "22 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "unturned-diamond",
+    "url": "https://cp.alfahost.eu/?unturned-diamond",
+    "offer": "unturned",
+    "offer_name": "Unturned",
+    "package": "diamond",
+    "package_name": "Diamond",
+    "price_pln": "40 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "urbanterror-starter",
+    "url": "https://cp.alfahost.eu/?urbanterror-starter",
+    "offer": "urbanterror",
+    "offer_name": "Urbanterror",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "urbanterror-plus",
+    "url": "https://cp.alfahost.eu/?urbanterror-plus",
+    "offer": "urbanterror",
+    "offer_name": "Urbanterror",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "urbanterror-pro",
+    "url": "https://cp.alfahost.eu/?urbanterror-pro",
+    "offer": "urbanterror",
+    "offer_name": "Urbanterror",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "urbanterror-ultra",
+    "url": "https://cp.alfahost.eu/?urbanterror-ultra",
+    "offer": "urbanterror",
+    "offer_name": "Urbanterror",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "vein-scout",
+    "url": "https://cp.alfahost.eu/?vein-scout",
+    "offer": "vein",
+    "offer_name": "Vein",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "vein-standard",
+    "url": "https://cp.alfahost.eu/?vein-standard",
+    "offer": "vein",
+    "offer_name": "Vein",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "vein-clan",
+    "url": "https://cp.alfahost.eu/?vein-clan",
+    "offer": "vein",
+    "offer_name": "Vein",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "vein-network",
+    "url": "https://cp.alfahost.eu/?vein-network",
+    "offer": "vein",
+    "offer_name": "Vein",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "veloren-iron",
+    "url": "https://cp.alfahost.eu/?veloren-iron",
+    "offer": "veloren",
+    "offer_name": "Veloren",
+    "package": "iron",
+    "package_name": "Iron",
+    "price_pln": "4 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "veloren-silver",
+    "url": "https://cp.alfahost.eu/?veloren-silver",
+    "offer": "veloren",
+    "offer_name": "Veloren",
+    "package": "silver",
+    "package_name": "Silver",
+    "price_pln": "15 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "veloren-gold",
+    "url": "https://cp.alfahost.eu/?veloren-gold",
+    "offer": "veloren",
+    "offer_name": "Veloren",
+    "package": "gold",
+    "package_name": "Gold",
+    "price_pln": "22 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "veloren-diamond",
+    "url": "https://cp.alfahost.eu/?veloren-diamond",
+    "offer": "veloren",
+    "offer_name": "Veloren",
+    "package": "diamond",
+    "package_name": "Diamond",
+    "price_pln": "40 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "vintage-story-iron",
+    "url": "https://cp.alfahost.eu/?vintage-story-iron",
+    "offer": "vintage-story",
+    "offer_name": "Vintage Story",
+    "package": "iron",
+    "package_name": "Iron",
+    "price_pln": "4 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "vintage-story-silver",
+    "url": "https://cp.alfahost.eu/?vintage-story-silver",
+    "offer": "vintage-story",
+    "offer_name": "Vintage Story",
+    "package": "silver",
+    "package_name": "Silver",
+    "price_pln": "15 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "vintage-story-gold",
+    "url": "https://cp.alfahost.eu/?vintage-story-gold",
+    "offer": "vintage-story",
+    "offer_name": "Vintage Story",
+    "package": "gold",
+    "package_name": "Gold",
+    "price_pln": "22 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "vintage-story-diamond",
+    "url": "https://cp.alfahost.eu/?vintage-story-diamond",
+    "offer": "vintage-story",
+    "offer_name": "Vintage Story",
+    "package": "diamond",
+    "package_name": "Diamond",
+    "price_pln": "40 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "voyagers-of-nera-scout",
+    "url": "https://cp.alfahost.eu/?voyagers-of-nera-scout",
+    "offer": "voyagers-of-nera",
+    "offer_name": "Voyagers of Nera",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "voyagers-of-nera-standard",
+    "url": "https://cp.alfahost.eu/?voyagers-of-nera-standard",
+    "offer": "voyagers-of-nera",
+    "offer_name": "Voyagers of Nera",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "voyagers-of-nera-clan",
+    "url": "https://cp.alfahost.eu/?voyagers-of-nera-clan",
+    "offer": "voyagers-of-nera",
+    "offer_name": "Voyagers of Nera",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "voyagers-of-nera-network",
+    "url": "https://cp.alfahost.eu/?voyagers-of-nera-network",
+    "offer": "voyagers-of-nera",
+    "offer_name": "Voyagers of Nera",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "windrose-scout",
+    "url": "https://cp.alfahost.eu/?windrose-scout",
+    "offer": "windrose",
+    "offer_name": "Windrose",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "windrose-standard",
+    "url": "https://cp.alfahost.eu/?windrose-standard",
+    "offer": "windrose",
+    "offer_name": "Windrose",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "windrose-clan",
+    "url": "https://cp.alfahost.eu/?windrose-clan",
+    "offer": "windrose",
+    "offer_name": "Windrose",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "windrose-network",
+    "url": "https://cp.alfahost.eu/?windrose-network",
+    "offer": "windrose",
+    "offer_name": "Windrose",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "wolfenstein-enemy-territory-scout",
+    "url": "https://cp.alfahost.eu/?wolfenstein-enemy-territory-scout",
+    "offer": "wolfenstein-enemy-territory",
+    "offer_name": "Wolfenstein Enemy Territory",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "16 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "wolfenstein-enemy-territory-standard",
+    "url": "https://cp.alfahost.eu/?wolfenstein-enemy-territory-standard",
+    "offer": "wolfenstein-enemy-territory",
+    "offer_name": "Wolfenstein Enemy Territory",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "28 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "wolfenstein-enemy-territory-clan",
+    "url": "https://cp.alfahost.eu/?wolfenstein-enemy-territory-clan",
+    "offer": "wolfenstein-enemy-territory",
+    "offer_name": "Wolfenstein Enemy Territory",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "42 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "wolfenstein-enemy-territory-network",
+    "url": "https://cp.alfahost.eu/?wolfenstein-enemy-territory-network",
+    "offer": "wolfenstein-enemy-territory",
+    "offer_name": "Wolfenstein Enemy Territory",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "55 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "wurm-unlimited-scout",
+    "url": "https://cp.alfahost.eu/?wurm-unlimited-scout",
+    "offer": "wurm-unlimited",
+    "offer_name": "Wurm Unlimited",
+    "package": "scout",
+    "package_name": "Scout",
+    "price_pln": "24 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "wurm-unlimited-standard",
+    "url": "https://cp.alfahost.eu/?wurm-unlimited-standard",
+    "offer": "wurm-unlimited",
+    "offer_name": "Wurm Unlimited",
+    "package": "standard",
+    "package_name": "Standard",
+    "price_pln": "36 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "wurm-unlimited-clan",
+    "url": "https://cp.alfahost.eu/?wurm-unlimited-clan",
+    "offer": "wurm-unlimited",
+    "offer_name": "Wurm Unlimited",
+    "package": "clan",
+    "package_name": "Clan",
+    "price_pln": "52 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "wurm-unlimited-network",
+    "url": "https://cp.alfahost.eu/?wurm-unlimited-network",
+    "offer": "wurm-unlimited",
+    "offer_name": "Wurm Unlimited",
+    "package": "network",
+    "package_name": "Network",
+    "price_pln": "75 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "xonotic-starter",
+    "url": "https://cp.alfahost.eu/?xonotic-starter",
+    "offer": "xonotic",
+    "offer_name": "Xonotic",
+    "package": "starter",
+    "package_name": "Starter",
+    "price_pln": "3 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "xonotic-plus",
+    "url": "https://cp.alfahost.eu/?xonotic-plus",
+    "offer": "xonotic",
+    "offer_name": "Xonotic",
+    "package": "plus",
+    "package_name": "Plus",
+    "price_pln": "8 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "xonotic-pro",
+    "url": "https://cp.alfahost.eu/?xonotic-pro",
+    "offer": "xonotic",
+    "offer_name": "Xonotic",
+    "package": "pro",
+    "package_name": "Pro",
+    "price_pln": "14 zł",
+    "orders_paused": false
+  },
+  {
+    "key": "xonotic-ultra",
+    "url": "https://cp.alfahost.eu/?xonotic-ultra",
+    "offer": "xonotic",
+    "offer_name": "Xonotic",
+    "package": "ultra",
+    "package_name": "Ultra",
+    "price_pln": "20 zł",
+    "orders_paused": false
+  }
+]
