@@ -14,6 +14,8 @@ const copy = {
   pl: { title: "Oferta specjalna", description: "Wybrane pakiety w lepszej cenie.", link: "Sprawdź ofertę" },
   en: { title: "Special offers", description: "Selected packages at a better price.", link: "View offer" },
   ru: { title: "Специальное предложение", description: "Отдельные тарифы по выгодной цене.", link: "Смотреть предложение" },
+  uk: { title: "Спеціальна пропозиція", description: "Вибрані пакети за вигіднішою ціною.", link: "Переглянути пропозицію" },
+  fr: { title: "Offres spéciales", description: "Une sélection de packs à meilleur prix.", link: "Voir l’offre" },
 };
 
 export default function SaleBanner({ locale }: { locale: Locale }) {

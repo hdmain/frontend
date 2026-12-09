@@ -7525,5 +7525,5023 @@
       "maxVcpu": 24,
       "packageCount": 4
     }
+  ],
+  "uk": [
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "One Minecraft server - pick a plan, then choose your engine.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Minecraft",
+      "slug": "minecraft",
+      "summary": "One Minecraft server - pick a plan, then choose your engine.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Rust dedicated server with RCON.",
+      "from": {
+        "standard": 18,
+        "standard_formatted": "18 zł"
+      },
+      "name": "Rust",
+      "slug": "rust",
+      "summary": "Rust dedicated server with RCON.",
+      "ram": [
+        4,
+        16
+      ],
+      "disk": [
+        30,
+        100
+      ],
+      "maxVcpu": 600,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Palworld dedicated multiplayer with anti-DDoS included.",
+      "from": {
+        "standard": 20,
+        "standard_formatted": "20 zł"
+      },
+      "name": "Palworld",
+      "slug": "palworld",
+      "summary": "Palworld dedicated multiplayer with anti-DDoS included.",
+      "ram": [
+        8,
+        24
+      ],
+      "disk": [
+        40,
+        120
+      ],
+      "maxVcpu": 600,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "app",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Node.js, Python, Bun or Deno with predictable resources - from tiny bots to heavy fleets.",
+      "from": {
+        "standard": 1.99,
+        "standard_formatted": "1.99 zł"
+      },
+      "name": "Discord Bot",
+      "slug": "discord",
+      "summary": "Node.js, Python, Bun or Deno with predictable resources - from tiny bots to heavy fleets.",
+      "ram": [
+        0.5,
+        8
+      ],
+      "disk": [
+        1,
+        20
+      ],
+      "maxVcpu": 200,
+      "packageCount": 6
+    },
+    {
+      "available": true,
+      "category": "app",
+      "cpu": "Ryzen 9 5900X",
+      "description": "qBittorrent WebUI seedbox on Calagopus - download, seed and manage torrents from the panel.",
+      "from": {
+        "standard": 9.99,
+        "standard_formatted": "9.99 zł"
+      },
+      "name": "Torrent Box",
+      "slug": "torrent-box",
+      "summary": "qBittorrent WebUI seedbox on Calagopus - download, seed and manage torrents from the panel.",
+      "ram": [
+        1,
+        8
+      ],
+      "disk": [
+        5,
+        40
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Americas Army game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Americas Army",
+      "slug": "americas-army",
+      "summary": "Americas Army game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Among Us game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Among Us",
+      "slug": "among-us",
+      "summary": "Among Us game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Archean game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Archean",
+      "slug": "archean",
+      "summary": "Archean game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "ARK game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "ARK",
+      "slug": "ark",
+      "summary": "ARK game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Arma game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Arma",
+      "slug": "arma",
+      "summary": "Arma game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Aska game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Aska",
+      "slug": "aska",
+      "summary": "Aska game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Astroneer game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Astroneer",
+      "slug": "astroneer",
+      "summary": "Astroneer game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Avorion game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Avorion",
+      "slug": "avorion",
+      "summary": "Avorion game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Barotrauma game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Barotrauma",
+      "slug": "barotrauma",
+      "summary": "Barotrauma game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "BeamNG game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "BeamNG",
+      "slug": "beamng",
+      "summary": "BeamNG game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Call of Duty game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Call of Duty",
+      "slug": "call-of-duty",
+      "summary": "Call of Duty game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Carrier Command 2 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Carrier Command 2",
+      "slug": "carrier-command-2",
+      "summary": "Carrier Command 2 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Counter-Strike game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Counter-Strike",
+      "slug": "counter-strike",
+      "summary": "Counter-Strike game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Cs2d game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Cs2d",
+      "slug": "cs2d",
+      "summary": "Cs2d game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Cubeengine game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Cubeengine",
+      "slug": "cubeengine",
+      "summary": "Cubeengine game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Cubic Odyssey game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Cubic Odyssey",
+      "slug": "cubic-odyssey",
+      "summary": "Cubic Odyssey game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Ddnet game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Ddnet",
+      "slug": "ddnet",
+      "summary": "Ddnet game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Ddracenetwork game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Ddracenetwork",
+      "slug": "ddracenetwork",
+      "summary": "Ddracenetwork game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Don't Starve game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Don't Starve",
+      "slug": "dont-starve",
+      "summary": "Don't Starve game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Doom game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Doom",
+      "slug": "doom",
+      "summary": "Doom game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Eft game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Eft",
+      "slug": "eft",
+      "summary": "Eft game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Factorio game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Factorio",
+      "slug": "factorio",
+      "summary": "Factorio game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Factory game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Factory",
+      "slug": "factory",
+      "summary": "Factory game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "FPS game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "FPS",
+      "slug": "fps",
+      "summary": "FPS game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Ftl Tachyon game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Ftl Tachyon",
+      "slug": "ftl-tachyon",
+      "summary": "Ftl Tachyon game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "GTA game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "GTA",
+      "slug": "gta",
+      "summary": "GTA game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Half Life 2 Deathmatch game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Half Life 2 Deathmatch",
+      "slug": "half-life-2-deathmatch",
+      "summary": "Half Life 2 Deathmatch game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Half-Life game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Half-Life",
+      "slug": "half-life",
+      "summary": "Half-Life game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Hogwarp game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Hogwarp",
+      "slug": "hogwarp",
+      "summary": "Hogwarp game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Hytale game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Hytale",
+      "slug": "hytale",
+      "summary": "Hytale game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Just Cause game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Just Cause",
+      "slug": "just-cause",
+      "summary": "Just Cause game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Kerbal Space Program game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Kerbal Space Program",
+      "slug": "kerbal-space-program",
+      "summary": "Kerbal Space Program game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "League Sandbox game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "League Sandbox",
+      "slug": "league-sandbox",
+      "summary": "League Sandbox game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Losangelescrimes game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Losangelescrimes",
+      "slug": "losangelescrimes",
+      "summary": "Losangelescrimes game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Midnight Ghost Hunt game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Midnight Ghost Hunt",
+      "slug": "midnight-ghost-hunt",
+      "summary": "Midnight Ghost Hunt game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Mohaa game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Mohaa",
+      "slug": "mohaa",
+      "summary": "Mohaa game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Mount Blade ii Bannerlord game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Mount Blade ii Bannerlord",
+      "slug": "mount-blade-ii-bannerlord",
+      "summary": "Mount Blade ii Bannerlord game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Nazi Zombies Portable game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Nazi Zombies Portable",
+      "slug": "nazi-zombies-portable",
+      "summary": "Nazi Zombies Portable game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Neosvr game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Neosvr",
+      "slug": "neosvr",
+      "summary": "Neosvr game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Neverwinter Nights Ee game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Neverwinter Nights Ee",
+      "slug": "neverwinter-nights-ee",
+      "summary": "Neverwinter Nights Ee game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Nightingale game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Nightingale",
+      "slug": "nightingale",
+      "summary": "Nightingale game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Novalife Amboise game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Novalife Amboise",
+      "slug": "novalife-amboise",
+      "summary": "Novalife Amboise game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Nuclear Option game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Nuclear Option",
+      "slug": "nuclear-option",
+      "summary": "Nuclear Option game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Open Fortress game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Open Fortress",
+      "slug": "open-fortress",
+      "summary": "Open Fortress game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Openarena game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Openarena",
+      "slug": "openarena",
+      "summary": "Openarena game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "OpenRA game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "OpenRA",
+      "slug": "openra",
+      "summary": "OpenRA game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Path of Titans game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Path of Titans",
+      "slug": "path-of-titans",
+      "summary": "Path of Titans game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Puck game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Puck",
+      "slug": "puck",
+      "summary": "Puck game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Quake Live game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Quake Live",
+      "slug": "quake-live",
+      "summary": "Quake Live game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "R5reloaded game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "R5reloaded",
+      "slug": "r5reloaded",
+      "summary": "R5reloaded game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Racing game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Racing",
+      "slug": "racing",
+      "summary": "Racing game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Red Dead game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Red Dead",
+      "slug": "red-dead",
+      "summary": "Red Dead game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Renown game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Renown",
+      "slug": "renown",
+      "summary": "Renown game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Resonite game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Resonite",
+      "slug": "resonite",
+      "summary": "Resonite game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "RimWorld game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "RimWorld",
+      "slug": "rimworld",
+      "summary": "RimWorld game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Risk of Rain 2 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Risk of Rain 2",
+      "slug": "risk-of-rain-2",
+      "summary": "Risk of Rain 2 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Sandbox game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Sandbox",
+      "slug": "sandbox",
+      "summary": "Sandbox game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "SCP Secret Laboratory game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "SCP Secret Laboratory",
+      "slug": "scp-secret-laboratory",
+      "summary": "SCP Secret Laboratory game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Scum game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Scum",
+      "slug": "scum",
+      "summary": "Scum game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Smalland Survive the Wilds game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Smalland Survive the Wilds",
+      "slug": "smalland-survive-the-wilds",
+      "summary": "Smalland Survive the Wilds game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Solace Crafting game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Solace Crafting",
+      "slug": "solace-crafting",
+      "summary": "Solace Crafting game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Soldat game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Soldat",
+      "slug": "soldat",
+      "summary": "Soldat game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Soldat 2 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Soldat 2",
+      "slug": "soldat-2",
+      "summary": "Soldat 2 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Sonic Robo Blast 2 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Sonic Robo Blast 2",
+      "slug": "sonic-robo-blast-2",
+      "summary": "Sonic Robo Blast 2 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Sonsoftheforest game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Sonsoftheforest",
+      "slug": "sonsoftheforest",
+      "summary": "Sonsoftheforest game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Sourcecoop game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Sourcecoop",
+      "slug": "sourcecoop",
+      "summary": "Sourcecoop game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Spacestation 14 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Spacestation 14",
+      "slug": "spacestation-14",
+      "summary": "Spacestation 14 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Squad game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Squad",
+      "slug": "squad",
+      "summary": "Squad game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Starbound game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Starbound",
+      "slug": "starbound",
+      "summary": "Starbound game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Starmade game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Starmade",
+      "slug": "starmade",
+      "summary": "Starmade game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Starrupture game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Starrupture",
+      "slug": "starrupture",
+      "summary": "Starrupture game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Stationeers game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Stationeers",
+      "slug": "stationeers",
+      "summary": "Stationeers game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Stormworks game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Stormworks",
+      "slug": "stormworks",
+      "summary": "Stormworks game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Subnautica Nitrox Mod game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Subnautica Nitrox Mod",
+      "slug": "subnautica-nitrox-mod",
+      "summary": "Subnautica Nitrox Mod game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Sunkenland game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Sunkenland",
+      "slug": "sunkenland",
+      "summary": "Sunkenland game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "SuperTuxKart game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "SuperTuxKart",
+      "slug": "supertuxkart",
+      "summary": "SuperTuxKart game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Survival game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Survival",
+      "slug": "survival",
+      "summary": "Survival game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Svencoop game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Svencoop",
+      "slug": "svencoop",
+      "summary": "Svencoop game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Swords 'n Magic and Stuff game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Swords 'n Magic and Stuff",
+      "slug": "swords-n-magic-and-stuff",
+      "summary": "Swords 'n Magic and Stuff game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Team Fortress 2 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Team Fortress 2",
+      "slug": "team-fortress-2",
+      "summary": "Team Fortress 2 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Team Fortress 2 Classic game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Team Fortress 2 Classic",
+      "slug": "team-fortress-2-classic",
+      "summary": "Team Fortress 2 Classic game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Teeworlds game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Teeworlds",
+      "slug": "teeworlds",
+      "summary": "Teeworlds game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Terratech Worlds game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Terratech Worlds",
+      "slug": "terratech-worlds",
+      "summary": "Terratech Worlds game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "the Forest game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "the Forest",
+      "slug": "the-forest",
+      "summary": "the Forest game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "the Isle game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "the Isle",
+      "slug": "the-isle",
+      "summary": "the Isle game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Thefront game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Thefront",
+      "slug": "thefront",
+      "summary": "Thefront game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Tower Unite game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Tower Unite",
+      "slug": "tower-unite",
+      "summary": "Tower Unite game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Trackmania game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Trackmania",
+      "slug": "trackmania",
+      "summary": "Trackmania game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Truck Simulator game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Truck Simulator",
+      "slug": "truck-simulator",
+      "summary": "Truck Simulator game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Unturned game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Unturned",
+      "slug": "unturned",
+      "summary": "Unturned game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Urbanterror game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Urbanterror",
+      "slug": "urbanterror",
+      "summary": "Urbanterror game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Vein game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Vein",
+      "slug": "vein",
+      "summary": "Vein game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Veloren game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Veloren",
+      "slug": "veloren",
+      "summary": "Veloren game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Vintage Story game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Vintage Story",
+      "slug": "vintage-story",
+      "summary": "Vintage Story game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Voyagers of Nera game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Voyagers of Nera",
+      "slug": "voyagers-of-nera",
+      "summary": "Voyagers of Nera game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Windrose game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Windrose",
+      "slug": "windrose",
+      "summary": "Windrose game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Wolfenstein Enemy Territory game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Wolfenstein Enemy Territory",
+      "slug": "wolfenstein-enemy-territory",
+      "summary": "Wolfenstein Enemy Territory game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Wurm Unlimited game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Wurm Unlimited",
+      "slug": "wurm-unlimited",
+      "summary": "Wurm Unlimited game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Xonotic game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Xonotic",
+      "slug": "xonotic",
+      "summary": "Xonotic game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "vps",
+      "cpu": "",
+      "description": "A compact virtual server with 20 public ports for small applications, test environments and services that do not require a dedicated public IPv4 address.",
+      "from": {
+        "standard": 4.99,
+        "standard_formatted": "4.99 zł"
+      },
+      "name": "VPS NAT",
+      "slug": "vps-nat",
+      "summary": "Affordable NAT VPS with 20 public ports for lightweight services and private projects.",
+      "ram": [
+        0.5,
+        6
+      ],
+      "disk": [
+        5,
+        50
+      ],
+      "maxVcpu": 2,
+      "packageCount": 8
+    },
+    {
+      "available": true,
+      "category": "vps",
+      "cpu": "AMD EPYC 7551P",
+      "description": "Retail list prices from the upstream catalog. Full root, public IPv4 and PletX filtering.",
+      "from": {
+        "standard": 24.28,
+        "standard_formatted": "24.28 zł"
+      },
+      "name": "VPS KVM · Germany",
+      "slug": "vps-kvm-de",
+      "summary": "Dedicated KVM VPS in Frankfurt - public IPv4, 1 Gbit/s, anti-DDoS.",
+      "ram": [
+        8,
+        96
+      ],
+      "disk": [
+        75,
+        500
+      ],
+      "maxVcpu": 18,
+      "packageCount": 8
+    },
+    {
+      "available": true,
+      "category": "vps",
+      "cpu": "Intel i9-10900K",
+      "description": "Retail list prices from the upstream catalog. Full root and public IPv4.",
+      "from": {
+        "standard": 17.61,
+        "standard_formatted": "17.61 zł"
+      },
+      "name": "VPS KVM · Netherlands",
+      "slug": "vps-kvm-nl",
+      "summary": "Dedicated KVM VPS in the Netherlands - public IPv4, 1 Gbit/s.",
+      "ram": [
+        4,
+        64
+      ],
+      "disk": [
+        75,
+        400
+      ],
+      "maxVcpu": 14,
+      "packageCount": 8
+    },
+    {
+      "available": true,
+      "category": "vps",
+      "cpu": "Intel Xeon E3-1225 v6 @ 3.30GHz",
+      "description": "Full root KVM on a local Poland node (4× Intel Xeon E3-1225 v6 @ 3.30GHz). Public IPv4 and Anti-DDoS port filters included.",
+      "from": {
+        "standard": 12,
+        "standard_formatted": "12 zł"
+      },
+      "name": "VPS KVM · Poland",
+      "slug": "vps-kvm-pl",
+      "summary": "Dedicated KVM VPS in Poland - public IPv4, Anti-DDoS, Intel Xeon E3-1225 v6.",
+      "ram": [
+        2,
+        8
+      ],
+      "disk": [
+        20,
+        80
+      ],
+      "maxVcpu": 4,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "dedicated",
+      "cpu": "Ryzen / Xeon",
+      "description": "Full hardware dedication with remote management in EU datacenter.",
+      "from": {
+        "standard": 211,
+        "standard_formatted": "211 zł"
+      },
+      "name": "Dedicated",
+      "slug": "dedicated",
+      "summary": "Bare-metal machines for high-load communities and custom stacks.",
+      "ram": [
+        32,
+        256
+      ],
+      "disk": [
+        500,
+        4000
+      ],
+      "maxVcpu": 24,
+      "packageCount": 4
+    }
+  ],
+  "fr": [
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "One Minecraft server - pick a plan, then choose your engine.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Minecraft",
+      "slug": "minecraft",
+      "summary": "One Minecraft server - pick a plan, then choose your engine.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Rust dedicated server with RCON.",
+      "from": {
+        "standard": 18,
+        "standard_formatted": "18 zł"
+      },
+      "name": "Rust",
+      "slug": "rust",
+      "summary": "Rust dedicated server with RCON.",
+      "ram": [
+        4,
+        16
+      ],
+      "disk": [
+        30,
+        100
+      ],
+      "maxVcpu": 600,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Palworld dedicated multiplayer with anti-DDoS included.",
+      "from": {
+        "standard": 20,
+        "standard_formatted": "20 zł"
+      },
+      "name": "Palworld",
+      "slug": "palworld",
+      "summary": "Palworld dedicated multiplayer with anti-DDoS included.",
+      "ram": [
+        8,
+        24
+      ],
+      "disk": [
+        40,
+        120
+      ],
+      "maxVcpu": 600,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "app",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Node.js, Python, Bun or Deno with predictable resources - from tiny bots to heavy fleets.",
+      "from": {
+        "standard": 1.99,
+        "standard_formatted": "1.99 zł"
+      },
+      "name": "Discord Bot",
+      "slug": "discord",
+      "summary": "Node.js, Python, Bun or Deno with predictable resources - from tiny bots to heavy fleets.",
+      "ram": [
+        0.5,
+        8
+      ],
+      "disk": [
+        1,
+        20
+      ],
+      "maxVcpu": 200,
+      "packageCount": 6
+    },
+    {
+      "available": true,
+      "category": "app",
+      "cpu": "Ryzen 9 5900X",
+      "description": "qBittorrent WebUI seedbox on Calagopus - download, seed and manage torrents from the panel.",
+      "from": {
+        "standard": 9.99,
+        "standard_formatted": "9.99 zł"
+      },
+      "name": "Torrent Box",
+      "slug": "torrent-box",
+      "summary": "qBittorrent WebUI seedbox on Calagopus - download, seed and manage torrents from the panel.",
+      "ram": [
+        1,
+        8
+      ],
+      "disk": [
+        5,
+        40
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Americas Army game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Americas Army",
+      "slug": "americas-army",
+      "summary": "Americas Army game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Among Us game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Among Us",
+      "slug": "among-us",
+      "summary": "Among Us game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Archean game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Archean",
+      "slug": "archean",
+      "summary": "Archean game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "ARK game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "ARK",
+      "slug": "ark",
+      "summary": "ARK game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Arma game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Arma",
+      "slug": "arma",
+      "summary": "Arma game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Aska game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Aska",
+      "slug": "aska",
+      "summary": "Aska game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Astroneer game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Astroneer",
+      "slug": "astroneer",
+      "summary": "Astroneer game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Avorion game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Avorion",
+      "slug": "avorion",
+      "summary": "Avorion game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Barotrauma game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Barotrauma",
+      "slug": "barotrauma",
+      "summary": "Barotrauma game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "BeamNG game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "BeamNG",
+      "slug": "beamng",
+      "summary": "BeamNG game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Call of Duty game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Call of Duty",
+      "slug": "call-of-duty",
+      "summary": "Call of Duty game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Carrier Command 2 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Carrier Command 2",
+      "slug": "carrier-command-2",
+      "summary": "Carrier Command 2 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Counter-Strike game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Counter-Strike",
+      "slug": "counter-strike",
+      "summary": "Counter-Strike game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Cs2d game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Cs2d",
+      "slug": "cs2d",
+      "summary": "Cs2d game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Cubeengine game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Cubeengine",
+      "slug": "cubeengine",
+      "summary": "Cubeengine game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Cubic Odyssey game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Cubic Odyssey",
+      "slug": "cubic-odyssey",
+      "summary": "Cubic Odyssey game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Ddnet game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Ddnet",
+      "slug": "ddnet",
+      "summary": "Ddnet game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Ddracenetwork game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Ddracenetwork",
+      "slug": "ddracenetwork",
+      "summary": "Ddracenetwork game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Don't Starve game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Don't Starve",
+      "slug": "dont-starve",
+      "summary": "Don't Starve game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Doom game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Doom",
+      "slug": "doom",
+      "summary": "Doom game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Eft game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Eft",
+      "slug": "eft",
+      "summary": "Eft game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Factorio game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Factorio",
+      "slug": "factorio",
+      "summary": "Factorio game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Factory game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Factory",
+      "slug": "factory",
+      "summary": "Factory game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "FPS game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "FPS",
+      "slug": "fps",
+      "summary": "FPS game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Ftl Tachyon game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Ftl Tachyon",
+      "slug": "ftl-tachyon",
+      "summary": "Ftl Tachyon game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "GTA game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "GTA",
+      "slug": "gta",
+      "summary": "GTA game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Half Life 2 Deathmatch game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Half Life 2 Deathmatch",
+      "slug": "half-life-2-deathmatch",
+      "summary": "Half Life 2 Deathmatch game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Half-Life game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Half-Life",
+      "slug": "half-life",
+      "summary": "Half-Life game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Hogwarp game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Hogwarp",
+      "slug": "hogwarp",
+      "summary": "Hogwarp game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Hytale game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Hytale",
+      "slug": "hytale",
+      "summary": "Hytale game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Just Cause game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Just Cause",
+      "slug": "just-cause",
+      "summary": "Just Cause game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Kerbal Space Program game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Kerbal Space Program",
+      "slug": "kerbal-space-program",
+      "summary": "Kerbal Space Program game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "League Sandbox game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "League Sandbox",
+      "slug": "league-sandbox",
+      "summary": "League Sandbox game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Losangelescrimes game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Losangelescrimes",
+      "slug": "losangelescrimes",
+      "summary": "Losangelescrimes game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Midnight Ghost Hunt game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Midnight Ghost Hunt",
+      "slug": "midnight-ghost-hunt",
+      "summary": "Midnight Ghost Hunt game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Mohaa game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Mohaa",
+      "slug": "mohaa",
+      "summary": "Mohaa game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Mount Blade ii Bannerlord game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Mount Blade ii Bannerlord",
+      "slug": "mount-blade-ii-bannerlord",
+      "summary": "Mount Blade ii Bannerlord game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Nazi Zombies Portable game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Nazi Zombies Portable",
+      "slug": "nazi-zombies-portable",
+      "summary": "Nazi Zombies Portable game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Neosvr game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Neosvr",
+      "slug": "neosvr",
+      "summary": "Neosvr game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Neverwinter Nights Ee game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Neverwinter Nights Ee",
+      "slug": "neverwinter-nights-ee",
+      "summary": "Neverwinter Nights Ee game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Nightingale game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Nightingale",
+      "slug": "nightingale",
+      "summary": "Nightingale game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Novalife Amboise game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Novalife Amboise",
+      "slug": "novalife-amboise",
+      "summary": "Novalife Amboise game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Nuclear Option game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Nuclear Option",
+      "slug": "nuclear-option",
+      "summary": "Nuclear Option game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Open Fortress game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Open Fortress",
+      "slug": "open-fortress",
+      "summary": "Open Fortress game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Openarena game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Openarena",
+      "slug": "openarena",
+      "summary": "Openarena game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "OpenRA game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "OpenRA",
+      "slug": "openra",
+      "summary": "OpenRA game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Path of Titans game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Path of Titans",
+      "slug": "path-of-titans",
+      "summary": "Path of Titans game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Puck game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Puck",
+      "slug": "puck",
+      "summary": "Puck game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Quake Live game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Quake Live",
+      "slug": "quake-live",
+      "summary": "Quake Live game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "R5reloaded game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "R5reloaded",
+      "slug": "r5reloaded",
+      "summary": "R5reloaded game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Racing game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Racing",
+      "slug": "racing",
+      "summary": "Racing game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Red Dead game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Red Dead",
+      "slug": "red-dead",
+      "summary": "Red Dead game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Renown game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Renown",
+      "slug": "renown",
+      "summary": "Renown game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Resonite game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Resonite",
+      "slug": "resonite",
+      "summary": "Resonite game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "RimWorld game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "RimWorld",
+      "slug": "rimworld",
+      "summary": "RimWorld game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Risk of Rain 2 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Risk of Rain 2",
+      "slug": "risk-of-rain-2",
+      "summary": "Risk of Rain 2 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Sandbox game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Sandbox",
+      "slug": "sandbox",
+      "summary": "Sandbox game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "SCP Secret Laboratory game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "SCP Secret Laboratory",
+      "slug": "scp-secret-laboratory",
+      "summary": "SCP Secret Laboratory game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Scum game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Scum",
+      "slug": "scum",
+      "summary": "Scum game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Smalland Survive the Wilds game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Smalland Survive the Wilds",
+      "slug": "smalland-survive-the-wilds",
+      "summary": "Smalland Survive the Wilds game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Solace Crafting game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Solace Crafting",
+      "slug": "solace-crafting",
+      "summary": "Solace Crafting game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Soldat game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Soldat",
+      "slug": "soldat",
+      "summary": "Soldat game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Soldat 2 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Soldat 2",
+      "slug": "soldat-2",
+      "summary": "Soldat 2 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Sonic Robo Blast 2 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Sonic Robo Blast 2",
+      "slug": "sonic-robo-blast-2",
+      "summary": "Sonic Robo Blast 2 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Sonsoftheforest game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Sonsoftheforest",
+      "slug": "sonsoftheforest",
+      "summary": "Sonsoftheforest game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Sourcecoop game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Sourcecoop",
+      "slug": "sourcecoop",
+      "summary": "Sourcecoop game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Spacestation 14 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Spacestation 14",
+      "slug": "spacestation-14",
+      "summary": "Spacestation 14 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Squad game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Squad",
+      "slug": "squad",
+      "summary": "Squad game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Starbound game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Starbound",
+      "slug": "starbound",
+      "summary": "Starbound game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Starmade game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Starmade",
+      "slug": "starmade",
+      "summary": "Starmade game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Starrupture game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Starrupture",
+      "slug": "starrupture",
+      "summary": "Starrupture game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Stationeers game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Stationeers",
+      "slug": "stationeers",
+      "summary": "Stationeers game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Stormworks game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Stormworks",
+      "slug": "stormworks",
+      "summary": "Stormworks game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Subnautica Nitrox Mod game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Subnautica Nitrox Mod",
+      "slug": "subnautica-nitrox-mod",
+      "summary": "Subnautica Nitrox Mod game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Sunkenland game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Sunkenland",
+      "slug": "sunkenland",
+      "summary": "Sunkenland game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "SuperTuxKart game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "SuperTuxKart",
+      "slug": "supertuxkart",
+      "summary": "SuperTuxKart game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Survival game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Survival",
+      "slug": "survival",
+      "summary": "Survival game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Svencoop game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Svencoop",
+      "slug": "svencoop",
+      "summary": "Svencoop game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Swords 'n Magic and Stuff game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Swords 'n Magic and Stuff",
+      "slug": "swords-n-magic-and-stuff",
+      "summary": "Swords 'n Magic and Stuff game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Team Fortress 2 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Team Fortress 2",
+      "slug": "team-fortress-2",
+      "summary": "Team Fortress 2 game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Team Fortress 2 Classic game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Team Fortress 2 Classic",
+      "slug": "team-fortress-2-classic",
+      "summary": "Team Fortress 2 Classic game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Teeworlds game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Teeworlds",
+      "slug": "teeworlds",
+      "summary": "Teeworlds game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Terratech Worlds game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Terratech Worlds",
+      "slug": "terratech-worlds",
+      "summary": "Terratech Worlds game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "the Forest game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "the Forest",
+      "slug": "the-forest",
+      "summary": "the Forest game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "the Isle game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "the Isle",
+      "slug": "the-isle",
+      "summary": "the Isle game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Thefront game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Thefront",
+      "slug": "thefront",
+      "summary": "Thefront game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Tower Unite game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Tower Unite",
+      "slug": "tower-unite",
+      "summary": "Tower Unite game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Trackmania game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Trackmania",
+      "slug": "trackmania",
+      "summary": "Trackmania game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Truck Simulator game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Truck Simulator",
+      "slug": "truck-simulator",
+      "summary": "Truck Simulator game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Unturned game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Unturned",
+      "slug": "unturned",
+      "summary": "Unturned game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Urbanterror game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Urbanterror",
+      "slug": "urbanterror",
+      "summary": "Urbanterror game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Vein game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Vein",
+      "slug": "vein",
+      "summary": "Vein game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Veloren game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Veloren",
+      "slug": "veloren",
+      "summary": "Veloren game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Vintage Story game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Vintage Story",
+      "slug": "vintage-story",
+      "summary": "Vintage Story game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Voyagers of Nera game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Voyagers of Nera",
+      "slug": "voyagers-of-nera",
+      "summary": "Voyagers of Nera game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Windrose game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Windrose",
+      "slug": "windrose",
+      "summary": "Windrose game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Wolfenstein Enemy Territory game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Wolfenstein Enemy Territory",
+      "slug": "wolfenstein-enemy-territory",
+      "summary": "Wolfenstein Enemy Territory game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Wurm Unlimited game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Wurm Unlimited",
+      "slug": "wurm-unlimited",
+      "summary": "Wurm Unlimited game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "game",
+      "cpu": "Ryzen 9 5900X",
+      "description": "Xonotic game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "from": {
+        "standard": 4,
+        "standard_formatted": "4 zł"
+      },
+      "name": "Xonotic",
+      "slug": "xonotic",
+      "summary": "Xonotic game server - same Iron/Silver/Gold/Diamond plans as Minecraft.",
+      "ram": [
+        1,
+        12
+      ],
+      "disk": [
+        10,
+        80
+      ],
+      "maxVcpu": 400,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "vps",
+      "cpu": "",
+      "description": "A compact virtual server with 20 public ports for small applications, test environments and services that do not require a dedicated public IPv4 address.",
+      "from": {
+        "standard": 4.99,
+        "standard_formatted": "4.99 zł"
+      },
+      "name": "VPS NAT",
+      "slug": "vps-nat",
+      "summary": "Affordable NAT VPS with 20 public ports for lightweight services and private projects.",
+      "ram": [
+        0.5,
+        6
+      ],
+      "disk": [
+        5,
+        50
+      ],
+      "maxVcpu": 2,
+      "packageCount": 8
+    },
+    {
+      "available": true,
+      "category": "vps",
+      "cpu": "AMD EPYC 7551P",
+      "description": "Retail list prices from the upstream catalog. Full root, public IPv4 and PletX filtering.",
+      "from": {
+        "standard": 24.28,
+        "standard_formatted": "24.28 zł"
+      },
+      "name": "VPS KVM · Germany",
+      "slug": "vps-kvm-de",
+      "summary": "Dedicated KVM VPS in Frankfurt - public IPv4, 1 Gbit/s, anti-DDoS.",
+      "ram": [
+        8,
+        96
+      ],
+      "disk": [
+        75,
+        500
+      ],
+      "maxVcpu": 18,
+      "packageCount": 8
+    },
+    {
+      "available": true,
+      "category": "vps",
+      "cpu": "Intel i9-10900K",
+      "description": "Retail list prices from the upstream catalog. Full root and public IPv4.",
+      "from": {
+        "standard": 17.61,
+        "standard_formatted": "17.61 zł"
+      },
+      "name": "VPS KVM · Netherlands",
+      "slug": "vps-kvm-nl",
+      "summary": "Dedicated KVM VPS in the Netherlands - public IPv4, 1 Gbit/s.",
+      "ram": [
+        4,
+        64
+      ],
+      "disk": [
+        75,
+        400
+      ],
+      "maxVcpu": 14,
+      "packageCount": 8
+    },
+    {
+      "available": true,
+      "category": "vps",
+      "cpu": "Intel Xeon E3-1225 v6 @ 3.30GHz",
+      "description": "Full root KVM on a local Poland node (4× Intel Xeon E3-1225 v6 @ 3.30GHz). Public IPv4 and Anti-DDoS port filters included.",
+      "from": {
+        "standard": 12,
+        "standard_formatted": "12 zł"
+      },
+      "name": "VPS KVM · Poland",
+      "slug": "vps-kvm-pl",
+      "summary": "Dedicated KVM VPS in Poland - public IPv4, Anti-DDoS, Intel Xeon E3-1225 v6.",
+      "ram": [
+        2,
+        8
+      ],
+      "disk": [
+        20,
+        80
+      ],
+      "maxVcpu": 4,
+      "packageCount": 4
+    },
+    {
+      "available": true,
+      "category": "dedicated",
+      "cpu": "Ryzen / Xeon",
+      "description": "Full hardware dedication with remote management in EU datacenter.",
+      "from": {
+        "standard": 211,
+        "standard_formatted": "211 zł"
+      },
+      "name": "Dedicated",
+      "slug": "dedicated",
+      "summary": "Bare-metal machines for high-load communities and custom stacks.",
+      "ram": [
+        32,
+        256
+      ],
+      "disk": [
+        500,
+        4000
+      ],
+      "maxVcpu": 24,
+      "packageCount": 4
+    }
   ]
 }

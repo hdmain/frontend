@@ -64,6 +64,46 @@ export const torrentCopy = {
       { q: "Как заказать услугу?", a: "Выберите тариф и перейдите в панель клиента по кнопке покупки. Перед подтверждением проверьте конфигурацию, цену и условия заказа." },
     ], contact: "Помощь с выбором тарифа", packages: "Сравнить тарифы",
   },
+  uk: {
+    title: "TorrentBox хостинг у Польщі - seedbox qBittorrent",
+    description: "Torrent Box AlfaHost: seedbox у Польщі з qBittorrent WebUI, захистом від DDoS і чотирма конфігураціями. Порівняйте тарифи та ресурси.",
+    heading: "TorrentBox: керуйте seedbox у браузері",
+    intro: "TorrentBox дає змогу завантажувати й роздавати файли на віддаленому сервері. AlfaHost Torrent Box надає qBittorrent WebUI для керування завданнями з браузера. Передавання файлів відбувається на сервері, тож ваш комп’ютер не мусить залишатися увімкненим.",
+    sections: [
+      { title: "Відеоплеєр у старших тарифах", text: "Тарифи Plus, Pro та Ultra мають відеоплеєр. У тарифі Starter цього доповнення немає. Оберіть старший тариф, якщо вам потрібен відеоплеєр у Torrent Box." },
+      { title: "qBittorrent WebUI", text: "Додавайте завдання, стежте за завантаженням і керуйте роздачами через qBittorrent. Веб-інтерфейс дає змогу працювати без встановлення торрент-клієнта на кожен пристрій." },
+      { title: "Для чого потрібен seedbox?", text: "Для поширення власних файлів, відкритих наборів даних і образів Linux. Обирайте ресурси з урахуванням кількості активних завдань і розміру файлів, які зберігаєте." },
+      { title: "Як обрати тариф?", text: "Почніть з обсягу диска для ваших файлів. Більше RAM і CPU знадобиться для більшої кількості завдань. Порівняйте актуальні ціни, ресурси й кількість бекапів у тарифах вище." },
+    ], faqTitle: "Запитання про Torrent Box",
+    faq: [
+      { q: "У яких тарифах є відеоплеєр?", a: "Відеоплеєр входить у Plus, Pro та Ultra. У тарифі Starter його немає." },
+      { q: "TorrentBox і seedbox - це одне й те саме?", a: "Seedbox - це віддалений сервер для завантаження й роздачі торентів. Torrent Box - послуга AlfaHost на основі qBittorrent з WebUI." },
+      { q: "Де розташовані сервери?", a: "Сервери Torrent Box AlfaHost розташовані в Польщі." },
+      { q: "Чи потрібно тримати комп’ютер увімкненим?", a: "Ні. Завдання виконуються на віддаленому сервері. Браузер потрібен лише для керування через WebUI." },
+      { q: "Чи входить захист від DDoS?", a: "Так, актуальні тарифи Torrent Box мають захист від DDoS. Ресурси й кількість бекапів указані в кожній конфігурації." },
+      { q: "Як замовити послугу?", a: "Оберіть тариф і перейдіть до панелі клієнта кнопкою покупки. Перед підтвердженням перевірте конфігурацію, ціну та умови замовлення." },
+    ], contact: "Допомога з вибором тарифу", packages: "Порівняти тарифи",
+  },
+  fr: {
+    title: "Hébergement TorrentBox en Pologne - seedbox qBittorrent",
+    description: "Torrent Box AlfaHost : une seedbox en Pologne avec qBittorrent WebUI, protection anti-DDoS et quatre configurations. Comparez les packs et les ressources.",
+    heading: "TorrentBox : gérez votre seedbox depuis le navigateur",
+    intro: "TorrentBox permet de télécharger et de partager des fichiers sur un serveur distant. AlfaHost Torrent Box fournit qBittorrent WebUI pour gérer vos tâches depuis le navigateur. Les transferts tournent sur le serveur, votre ordinateur n’a donc pas besoin de rester allumé.",
+    sections: [
+      { title: "Lecteur vidéo dans les packs supérieurs", text: "Les packs Plus, Pro et Ultra incluent un lecteur vidéo. Le pack Starter ne l’inclut pas. Choisissez un pack supérieur si vous voulez le lecteur vidéo avec votre Torrent Box." },
+      { title: "qBittorrent WebUI", text: "Ajoutez des tâches, suivez les téléchargements et gérez le seed via qBittorrent. L’interface web évite d’installer un client torrent sur chaque appareil." },
+      { title: "À quoi sert une seedbox ?", text: "À distribuer vos propres fichiers, partager des jeux de données ouverts ou télécharger et partager des images Linux. Choisissez les ressources selon le nombre de tâches actives et la taille de vos fichiers." },
+      { title: "Comment choisir un pack ?", text: "Commencez par l’espace disque nécessaire à vos fichiers. Plus de RAM et de CPU aident avec un grand nombre de tâches. Comparez ci-dessus les prix, ressources et sauvegardes actuels." },
+    ], faqTitle: "Questions sur Torrent Box",
+    faq: [
+      { q: "Quels packs incluent le lecteur vidéo ?", a: "Le lecteur vidéo est inclus dans Plus, Pro et Ultra. Il n’est pas inclus dans Starter." },
+      { q: "TorrentBox et seedbox, c’est pareil ?", a: "Une seedbox est un serveur distant pour télécharger et partager des torrents. Torrent Box est le service d’AlfaHost basé sur qBittorrent avec WebUI." },
+      { q: "Où sont situés les serveurs ?", a: "Les serveurs Torrent Box d’AlfaHost sont situés en Pologne." },
+      { q: "Mon ordinateur doit-il rester allumé ?", a: "Non. Le serveur distant exécute vos tâches. Le navigateur sert uniquement à les gérer via WebUI." },
+      { q: "La protection anti-DDoS est-elle incluse ?", a: "Oui, les packs Torrent Box actuels incluent la protection anti-DDoS. Ressources et sauvegardes sont indiquées pour chaque configuration." },
+      { q: "Comment commander ?", a: "Choisissez un pack puis suivez le bouton d’achat vers l’espace client. Vérifiez la configuration, le prix et les conditions avant de confirmer." },
+    ], contact: "Aide au choix d’un pack", packages: "Comparer les packs",
+  },
 };
 
 export default function TorrentBoxContent({ locale }: { locale: Locale }) {

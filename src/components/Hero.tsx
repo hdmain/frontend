@@ -18,6 +18,8 @@ const holidayGreeting = {
   pl: "Wesołych Świąt od AlfaHost",
   en: "Happy holidays from AlfaHost",
   ru: "С праздниками от AlfaHost",
+  uk: "Зі святами від AlfaHost",
+  fr: "Joyeuses fêtes de la part d’AlfaHost",
 };
 
 export default function Hero({ t, locale }: Props) {

@@ -18,6 +18,8 @@ import styles from "./SiteHeader.module.css";
 
 type Props = { locale: Locale; t: Dictionary["nav"]; path?: string };
 
+const pick = (locale: Locale, text: Record<Locale, string>) => text[locale];
+
 export default function SiteHeader({ locale, t, path }: Props) {
   const [open, setOpen] = useState(false);
   const [activeMenu, setActiveMenu] = useState<string | null>(null);
@@ -48,29 +50,29 @@ export default function SiteHeader({ locale, t, path }: Props) {
         { label: n.games, description: n.gamesDesc, href: page("game-servers"), path: "game-servers", icon: Gamepad2 },
         { label: n.nat, description: n.natDesc, href: page("nat-vps"), path: "nat-vps", icon: Network },
         { label: "VPS PL", description: "Polska · Intel Xeon · SSD", href: page("offer/vps-kvm-pl"), path: "offer/vps-kvm-pl", icon: Server },
-        { label: "VPS DE", description: locale === "pl" ? "Niemcy · AMD EPYC · SSD" : locale === "ru" ? "Германия · AMD EPYC · SSD" : "Germany · AMD EPYC · SSD", href: page("offer/vps-kvm-de"), path: "offer/vps-kvm-de", icon: Server },
-        { label: "VPS NL", description: locale === "pl" ? "Holandia · Intel i9 · SSD" : locale === "ru" ? "Нидерланды · Intel i9 · SSD" : "The Netherlands · Intel i9 · SSD", href: page("offer/vps-kvm-nl"), path: "offer/vps-kvm-nl", icon: Server },
-        { label: locale === "pl" ? "Serwery dedykowane" : locale === "ru" ? "Выделенные серверы" : "Dedicated servers", description: "Ryzen / Xeon", href: page("offer/dedicated"), path: "offer/dedicated", icon: Server },
-        { label: locale === "pl" ? "Aplikacje na VPS" : locale === "ru" ? "Приложения на VPS" : "Apps on VPS", description: locale === "pl" ? "Immich, OpenClaw, n8n i 17 innych" : locale === "ru" ? "Immich, OpenClaw, n8n и ещё 17" : "Immich, OpenClaw, n8n and 17 more", href: page("self-hosted"), path: "self-hosted", icon: LayoutGrid },
+        { label: "VPS DE", description: pick(locale, { pl: "Niemcy · AMD EPYC · SSD", en: "Germany · AMD EPYC · SSD", ru: "Германия · AMD EPYC · SSD", uk: "Німеччина · AMD EPYC · SSD", fr: "Allemagne · AMD EPYC · SSD" }), href: page("offer/vps-kvm-de"), path: "offer/vps-kvm-de", icon: Server },
+        { label: "VPS NL", description: pick(locale, { pl: "Holandia · Intel i9 · SSD", en: "The Netherlands · Intel i9 · SSD", ru: "Нидерланды · Intel i9 · SSD", uk: "Нідерланди · Intel i9 · SSD", fr: "Pays-Bas · Intel i9 · SSD" }), href: page("offer/vps-kvm-nl"), path: "offer/vps-kvm-nl", icon: Server },
+        { label: pick(locale, { pl: "Serwery dedykowane", en: "Dedicated servers", ru: "Выделенные серверы", uk: "Виділені сервери", fr: "Serveurs dédiés" }), description: "Ryzen / Xeon", href: page("offer/dedicated"), path: "offer/dedicated", icon: Server },
+        { label: pick(locale, { pl: "Aplikacje na VPS", en: "Apps on VPS", ru: "Приложения на VPS", uk: "Застосунки на VPS", fr: "Applications sur VPS" }), description: pick(locale, { pl: "Immich, OpenClaw, n8n i 17 innych", en: "Immich, OpenClaw, n8n and 17 more", ru: "Immich, OpenClaw, n8n и ещё 17", uk: "Immich, OpenClaw, n8n і ще 17", fr: "Immich, OpenClaw, n8n et 17 autres" }), href: page("self-hosted"), path: "self-hosted", icon: LayoutGrid },
       ] },
     ], footer: { label: n.all, href: page("hosting"), path: "hosting" } },
     { id: "about", label: n.about, sections: [
       { title: n.infrastructure, links: [
         { label: n.infrastructure, description: n.infrastructureDesc, href: page("infrastructure"), path: "infrastructure", icon: Building2 },
         { label: t.antiddos, description: n.ddosDesc, href: page("ddos-protection"), path: "ddos-protection", icon: ShieldCheck },
-        { label: locale === "pl" ? "Program partnerski" : locale === "ru" ? "Партнёрская программа" : "Partner program", description: locale === "pl" ? "Dla serwerów, społeczności i twórców" : locale === "ru" ? "Для серверов, сообществ и авторов" : "For servers, communities and creators", href: page("partner"), path: "partner", icon: Handshake },
-        { label: locale === "pl" ? "Kariera" : locale === "ru" ? "Карьера" : "Careers", description: locale === "pl" ? "Dołącz do zespołu AlfaHost" : locale === "ru" ? "Присоединяйтесь к команде AlfaHost" : "Join the AlfaHost team", href: page("careers"), path: "careers", icon: BriefcaseBusiness },
+        { label: pick(locale, { pl: "Program partnerski", en: "Partner program", ru: "Партнёрская программа", uk: "Партнерська програма", fr: "Programme partenaire" }), description: pick(locale, { pl: "Dla serwerów, społeczności i twórców", en: "For servers, communities and creators", ru: "Для серверов, сообществ и авторов", uk: "Для серверів, спільнот і авторів", fr: "Pour serveurs, communautés et créateurs" }), href: page("partner"), path: "partner", icon: Handshake },
+        { label: pick(locale, { pl: "Kariera", en: "Careers", ru: "Карьера", uk: "Кар’єра", fr: "Carrières" }), description: pick(locale, { pl: "Dołącz do zespołu AlfaHost", en: "Join the AlfaHost team", ru: "Присоединяйтесь к команде AlfaHost", uk: "Приєднуйтеся до команди AlfaHost", fr: "Rejoignez l’équipe AlfaHost" }), href: page("careers"), path: "careers", icon: BriefcaseBusiness },
       ] },
       { title: n.legal, links: [
-        { label: locale === "pl" ? "Polityka prywatności" : locale === "ru" ? "Конфиденциальность" : "Privacy policy", description: "", href: page("privacy"), path: "privacy", icon: LockKeyhole },
-        { label: locale === "pl" ? "Regulamin" : locale === "ru" ? "Условия использования" : "Terms of service", description: "", href: page("terms"), path: "terms", icon: FileText },
-        { label: locale === "pl" ? "Polityka cookies" : locale === "ru" ? "Файлы cookie" : "Cookie policy", description: "", href: page("cookies"), path: "cookies", icon: Cookie },
+        { label: pick(locale, { pl: "Polityka prywatności", en: "Privacy policy", ru: "Конфиденциальность", uk: "Конфіденційність", fr: "Politique de confidentialité" }), description: "", href: page("privacy"), path: "privacy", icon: LockKeyhole },
+        { label: pick(locale, { pl: "Regulamin", en: "Terms of service", ru: "Условия использования", uk: "Умови користування", fr: "Conditions d’utilisation" }), description: "", href: page("terms"), path: "terms", icon: FileText },
+        { label: pick(locale, { pl: "Polityka cookies", en: "Cookie policy", ru: "Файлы cookie", uk: "Файли cookie", fr: "Politique de cookies" }), description: "", href: page("cookies"), path: "cookies", icon: Cookie },
       ] },
     ] },
     { id: "support", label: n.help, sections: [
       { title: n.help, links: [
         { label: t.faq, description: "", href: page("faq"), path: "faq", icon: CircleHelp },
-        { label: locale === "pl" ? "Dokumentacja" : locale === "ru" ? "Документация" : "Documentation", description: "", href: "https://docs.alfahost.eu/", path: "", icon: BookOpen },
+        { label: pick(locale, { pl: "Dokumentacja", en: "Documentation", ru: "Документация", uk: "Документація", fr: "Documentation" }), description: "", href: "https://docs.alfahost.eu/", path: "", icon: BookOpen },
         { label: t.contact, description: "support@alfahost.eu · admin@alfahost.eu", href: page("contact"), path: "contact", icon: Mail },
       ] },
     ] },

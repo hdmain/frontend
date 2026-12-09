@@ -1,5 +1,6 @@
 import type { Locale } from "@/i18n/config";
 import { isOfferAvailable } from "@/lib/offerAvailability";
+import { appCopyFr, appCopyUk, installLabels } from "@/lib/selfHostedExtra";
 
 /**
  * Self-hosted application landing pages ("<app> on a VPS").
@@ -44,14 +45,19 @@ export type SelfHostedApp = {
   copy: Record<Locale, Copy>;
 };
 
+/** Ukrainian and French labels come from selfHostedExtra.ts, keyed by the English text. */
+const L = (en: string, pl: string, ru: string): Record<Locale, string> => ({
+  en, pl, ru, uk: installLabels[en]?.[0] ?? en, fr: installLabels[en]?.[1] ?? en,
+});
+
 const docker = {
-  label: { en: "Install Docker and Compose", pl: "Zainstaluj Dockera i Compose", ru: "Установите Docker и Compose" },
+  label: L("Install Docker and Compose", "Zainstaluj Dockera i Compose", "Установите Docker и Compose"),
   code: "curl -fsSL https://get.docker.com | sh",
 };
 
-const L = (en: string, pl: string, ru: string): Record<Locale, string> => ({ en, pl, ru });
+type RawApp = Omit<SelfHostedApp, "copy"> & { copy: Record<"en" | "pl" | "ru", Copy> };
 
-export const selfHostedApps: SelfHostedApp[] = [
+const rawApps: RawApp[] = [
   {
     slug: "openclaw",
     name: "OpenClaw",
@@ -825,6 +831,11 @@ export const selfHostedApps: SelfHostedApp[] = [
   },
 ];
 
+export const selfHostedApps: SelfHostedApp[] = rawApps.map((app) => ({
+  ...app,
+  copy: { ...app.copy, uk: appCopyUk[app.slug], fr: appCopyFr[app.slug] },
+}));
+
 export function recommendedPlan(app: SelfHostedApp): VpsPlanSlug {
   return app.plans.find((slug) => isOfferAvailable(slug, true)) ?? app.plans[app.plans.length - 1];
 }
@@ -1021,6 +1032,124 @@ export const selfHostedCopy = {
       { q: `Можно ли установить ${a.name} через Docker?`, a: `Да. Каждый KVM VPS в AlfaHost даёт полный root-доступ, поэтому вы установите Docker и запустите ${a.name} командами из инструкции выше за несколько минут.` },
       { q: `Будет ли ${a.name} работать на NAT VPS?`, a: `NAT VPS использует общий IPv4 и пробрасывает ограниченное число портов, поэтому подходит для тестов. Для публичного ${a.name} с доменом и HTTPS рекомендуем KVM VPS с собственным IPv4.` },
       { q: `Защищён ли сервер с ${a.name} от DDoS?`, a: `Да. Фильтрация DDoS включена в тарифы VPS AlfaHost без доплат, поэтому ваш ${a.name} остаётся онлайн во время атак.` },
+    ],
+  },
+  uk: {
+    nav: "Застосунки на VPS",
+    navDesc: "Immich, OpenClaw, n8n і ще 17",
+    indexTitle: "Self-hosted застосунки на VPS",
+    indexLead: "Покрокові інструкції та рекомендовані тарифи VPS для 20 найпопулярніших застосунків для самостійного хостингу - від AI-агентів і бекапу фото до VPN та автоматизації.",
+    indexMeta: "Розгорніть Immich, OpenClaw, Nextcloud, n8n, Jellyfin, Ollama та інші на VPS. Вимоги, інструкції зі встановлення та тарифи VPS в ЄС із захистом від DDoS.",
+    homeTitle: "Популярні застосунки для вашого VPS",
+    homeLead: "Оберіть застосунок - вимоги, інструкція зі встановлення та відповідний тариф в одному місці.",
+    seeAll: "Усі застосунки",
+    h1: (n: string) => `Хостинг ${n} на VPS`,
+    metaTitle: (n: string) => `${n} на VPS - хостинг ${n} у Європі`,
+    order: (n: string) => `Замовити VPS для ${n}`,
+    guide: "Інструкція зі встановлення",
+    whatIs: (n: string) => `Що таке ${n}?`,
+    usesTitle: "Для чого використовують",
+    reqTitle: (n: string) => `Вимоги ${n} до VPS`,
+    reqLead: "Мінімальні ресурси для запуску та наша рекомендація для комфортної щоденної роботи.",
+    min: "Мінімум",
+    rec: "Рекомендовано",
+    cpu: "vCPU",
+    ram: "RAM",
+    disk: "Диск",
+    recommendedPlan: "Рекомендований тариф",
+    from: "від",
+    perMonth: "/міс.",
+    viewPlan: "Переглянути тариф",
+    installTitle: (n: string) => `Як встановити ${n} на VPS`,
+    installLead: "Для чистого VPS з Ubuntu 24.04 або Debian 12. Підключіться по SSH як root і виконайте:",
+    step: "Крок",
+    tipTitle: "Порада",
+    whyTitle: (n: string) => `Чому ${n} в AlfaHost`,
+    why: [
+      { t: "Повний root на KVM", d: "Власне ядро, Docker, будь-який дистрибутив Linux і жодних обмежень віртуального хостингу." },
+      { t: "Anti-DDoS у вартості", d: "Постійна фільтрація захищає ваші публічні сервіси без доплат." },
+      { t: "Дата-центри в ЄС", d: "Польща, Німеччина та Нідерланди - низькі затримки та зберігання відповідно до GDPR." },
+      { t: "Публічна IPv4", d: "Окрема адреса для доменів, HTTPS-сертифікатів і VPN." },
+    ],
+    helpChip: "Безкоштовна допомога зі встановленням",
+    helpTitle: (n: string) => `Безкоштовна допомога зі встановленням ${n}`,
+    helpText: (n: string) => `Замовте VPS, і наша команда безкоштовно допоможе встановити й налаштувати ${n}. Напишіть у підтримку, який застосунок хочете запустити, і ми розгорнемо його разом з вами.`,
+    helpCta: "Попросити безкоштовне встановлення",
+    indexHelp: "Не знаєте, з чого почати? Ми безкоштовно допомагаємо встановити будь-який застосунок з цього списку - після замовлення VPS просто напишіть у підтримку.",
+    faqTitle: "Часті запитання",
+    relatedTitle: "Інші застосунки для self-hosting",
+    details: "Деталі",
+    port: "Порт за замовчуванням",
+    stack: "Технології",
+    license: "Ліцензія",
+    website: "Офіційний сайт",
+    home: "Головна",
+    faq: (a: SelfHostedApp, plan: string, price: string) => [
+      { q: `Скільки RAM потрібно ${a.name} на VPS?`, a: `${a.name} запуститься на ${a.min.ram} GB RAM і ${a.min.cpu} vCPU. Для щоденної роботи рекомендуємо ${a.rec.ram} GB RAM, ${a.rec.cpu} vCPU і близько ${a.rec.disk} GB диска.` },
+      { q: `Чи можете ви встановити ${a.name} за мене?`, a: `Так. Ми безкоштовно допомагаємо встановити й налаштувати ${a.name} на вашому VPS в AlfaHost. Після замовлення напишіть у підтримку, який застосунок вам потрібен.` },
+      { q: `Який VPS обрати для ${a.name}?`, a: `Рекомендуємо ${plan}${price ? `, від ${price} на місяць` : ""}. Ресурси можна збільшити пізніше, коли зросте навантаження.` },
+      { q: `Чи можна встановити ${a.name} через Docker?`, a: `Так. Кожен KVM VPS в AlfaHost дає повний root-доступ, тож ви встановите Docker і запустите ${a.name} командами з інструкції вище за кілька хвилин.` },
+      { q: `Чи працюватиме ${a.name} на NAT VPS?`, a: `NAT VPS використовує спільну IPv4 і перенаправляє обмежену кількість портів, тож підходить для тестів. Для публічного ${a.name} з доменом і HTTPS рекомендуємо KVM VPS з власною публічною IPv4.` },
+      { q: `Чи захищений сервер з ${a.name} від DDoS?`, a: `Так. Фільтрація DDoS входить у тарифи VPS AlfaHost без доплат, тож ваш ${a.name} залишається онлайн під час атак.` },
+    ],
+  },
+  fr: {
+    nav: "Applications sur VPS",
+    navDesc: "Immich, OpenClaw, n8n et 17 autres",
+    indexTitle: "Applications auto-hébergées sur VPS",
+    indexLead: "Guides pas à pas et offres VPS recommandées pour les 20 applications auto-hébergées les plus populaires, des agents IA et de la sauvegarde photo au VPN et à l’automatisation.",
+    indexMeta: "Hébergez Immich, OpenClaw, Nextcloud, n8n, Jellyfin, Ollama et plus sur un VPS. Prérequis, guides d’installation et offres VPS dans l’UE avec anti-DDoS.",
+    homeTitle: "Des applications populaires, prêtes pour votre VPS",
+    homeLead: "Choisissez une application : prérequis, guide d’installation et offre adaptée au même endroit.",
+    seeAll: "Toutes les applications",
+    h1: (n: string) => `Hébergement ${n} sur VPS`,
+    metaTitle: (n: string) => `${n} sur un VPS - hébergement ${n} auto-hébergé dans l’UE`,
+    order: (n: string) => `Commander un VPS pour ${n}`,
+    guide: "Guide d’installation",
+    whatIs: (n: string) => `Qu’est-ce que ${n} ?`,
+    usesTitle: "À quoi ça sert",
+    reqTitle: (n: string) => `Prérequis VPS pour ${n}`,
+    reqLead: "Ressources minimales pour démarrer et notre recommandation pour un usage quotidien confortable.",
+    min: "Minimum",
+    rec: "Recommandé",
+    cpu: "vCPU",
+    ram: "RAM",
+    disk: "Disque",
+    recommendedPlan: "Offre recommandée",
+    from: "dès",
+    perMonth: "/mois",
+    viewPlan: "Voir l’offre",
+    installTitle: (n: string) => `Comment installer ${n} sur un VPS`,
+    installLead: "Pour un VPS neuf sous Ubuntu 24.04 ou Debian 12. Connectez-vous en SSH en root et lancez :",
+    step: "Étape",
+    tipTitle: "Conseil d’hébergement",
+    whyTitle: (n: string) => `Pourquoi héberger ${n} chez AlfaHost`,
+    why: [
+      { t: "Root complet sur KVM", d: "Votre propre noyau, Docker, n’importe quelle distribution Linux et aucune limite d’hébergement mutualisé." },
+      { t: "Anti-DDoS inclus", d: "Un filtrage permanent protège vos services publics sans frais supplémentaires." },
+      { t: "Datacenters dans l’UE", d: "Pologne, Allemagne et Pays-Bas : faible latence et stockage conforme au RGPD." },
+      { t: "IPv4 publique", d: "Une adresse dédiée pour vos domaines, certificats HTTPS et VPN." },
+    ],
+    helpChip: "Aide gratuite à l’installation",
+    helpTitle: (n: string) => `Aide gratuite pour installer ${n}`,
+    helpText: (n: string) => `Commandez un VPS et notre équipe vous aide gratuitement à installer et configurer ${n}. Écrivez au support en indiquant l’application voulue et nous la mettons en route avec vous.`,
+    helpCta: "Demander une installation gratuite",
+    indexHelp: "Vous ne savez pas par où commencer ? Nous aidons gratuitement à installer chaque application de cette liste : écrivez simplement au support après avoir commandé votre VPS.",
+    faqTitle: "Questions fréquentes",
+    relatedTitle: "D’autres applications à auto-héberger",
+    details: "Détails",
+    port: "Port par défaut",
+    stack: "Technologie",
+    license: "Licence",
+    website: "Site officiel",
+    home: "Accueil",
+    faq: (a: SelfHostedApp, plan: string, price: string) => [
+      { q: `De combien de RAM ${a.name} a-t-il besoin sur un VPS ?`, a: `${a.name} démarre avec ${a.min.ram} GB de RAM et ${a.min.cpu} vCPU. Pour un usage quotidien, nous recommandons ${a.rec.ram} GB de RAM, ${a.rec.cpu} vCPU et environ ${a.rec.disk} GB de disque.` },
+      { q: `Pouvez-vous installer ${a.name} pour moi ?`, a: `Oui. Nous aidons gratuitement à installer et configurer ${a.name} sur votre VPS AlfaHost. Après la commande, écrivez au support en indiquant l’application souhaitée.` },
+      { q: `Quel VPS choisir pour ${a.name} ?`, a: `Nous recommandons ${plan}${price ? `, disponible dès ${price} par mois` : ""}. Vous pourrez augmenter les ressources plus tard si l’usage grandit.` },
+      { q: `Puis-je installer ${a.name} avec Docker ?`, a: `Oui. Chaque VPS KVM AlfaHost offre un accès root complet : installez Docker et lancez ${a.name} avec les commandes du guide ci-dessus en quelques minutes.` },
+      { q: `${a.name} fonctionne-t-il sur un VPS NAT ?`, a: `Un VPS NAT partage une adresse IPv4 et ne redirige qu’un nombre limité de ports : il convient aux tests. Pour une instance ${a.name} publique avec domaine et HTTPS, nous recommandons un VPS KVM avec sa propre IPv4 publique.` },
+      { q: `Mon serveur ${a.name} est-il protégé contre les attaques DDoS ?`, a: `Oui. Le filtrage anti-DDoS est inclus dans les offres VPS AlfaHost sans frais supplémentaires, votre instance ${a.name} reste donc en ligne pendant les attaques.` },
     ],
   },
 } satisfies Record<Locale, unknown>;

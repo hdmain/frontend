@@ -73,6 +73,8 @@ export default function RootPage() {
                 var p=(prefs[i]||"").toLowerCase().split("-")[0];
                 if(p==="pl"){location.replace("${localeHref("pl")}");return;}
                 if(p==="ru"){location.replace("${localeHref("ru")}");return;}
+                if(p==="uk"){location.replace("${localeHref("uk")}");return;}
+                if(p==="fr"){location.replace("${localeHref("fr")}");return;}
                 if(p==="en")return; // first preference is English -> stay on / (already English)
               }
             }catch(e){}

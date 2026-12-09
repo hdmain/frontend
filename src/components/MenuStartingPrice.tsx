@@ -20,6 +20,8 @@ const labels = {
   pl: { from: "Od", period: "/mies." },
   en: { from: "From", period: "/mo" },
   ru: { from: "От", period: "/мес." },
+  uk: { from: "Від", period: "/міс." },
+  fr: { from: "Dès", period: "/mois" },
 };
 
 export default function MenuStartingPrice({ path, locale }: { path: string; locale: Locale }) {

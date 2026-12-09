@@ -9,12 +9,16 @@ const categoryLabels = {
   pl: ["Hosted by", "Serwer działa na", "Materiały dla partnerów", "Grafiki ofertowe", "Szablony postów", "Discord", "Podgląd linku"],
   en: ["Hosted by", "Server runs on", "Partner graphics", "Offer graphics", "Post templates", "Discord", "Link preview"],
   ru: ["Hosted by", "Сервер работает на", "Материалы для партнёров", "Графика предложений", "Шаблоны публикаций", "Discord", "Превью ссылки"],
+  uk: ["Hosted by", "Сервер працює на", "Матеріали для партнерів", "Графіка пропозицій", "Шаблони публікацій", "Discord", "Прев’ю посилання"],
+  fr: ["Hosted by", "Serveur propulsé par", "Visuels partenaires", "Visuels d’offres", "Modèles de publications", "Discord", "Aperçu de lien"],
 };
 
 export const brandCopy = {
   pl: { title: "Materiały marki", lead: "Oficjalne oznaczenia AlfaHost do Twojej strony i projektów. Wybierz wariant lub pobierz całą paczkę.", download: "Pobierz całą paczkę ZIP" },
   en: { title: "Brand assets", lead: "Official AlfaHost badges for your website and projects. Choose a variant or download the complete pack.", download: "Download complete ZIP pack" },
   ru: { title: "Материалы бренда", lead: "Официальные обозначения AlfaHost для вашего сайта и проектов. Выберите вариант или скачайте весь набор.", download: "Скачать весь набор ZIP" },
+  uk: { title: "Матеріали бренду", lead: "Офіційні позначення AlfaHost для вашого сайту та проєктів. Оберіть варіант або завантажте весь набір.", download: "Завантажити весь набір ZIP" },
+  fr: { title: "Ressources de marque", lead: "Badges officiels AlfaHost pour votre site et vos projets. Choisissez une variante ou téléchargez le pack complet.", download: "Télécharger le pack ZIP complet" },
 };
 
 export default function BrandAssets({ locale }: { locale: Locale }) {

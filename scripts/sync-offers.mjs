@@ -9,7 +9,7 @@ async function read(path) {
   );
 }
 
-const entries = await Promise.all(["en", "pl", "ru"].map(async (locale) => {
+const entries = await Promise.all(["en", "pl", "ru", "uk", "fr"].map(async (locale) => {
   const data = await read(`/v1/offers?lang=${locale}&currency=PLN`);
   if (!Array.isArray(data.offers) || !data.offers.length) throw new Error(`Empty catalogue: ${locale}`);
   const offers = await Promise.all(data.offers.map(async (offer) => {

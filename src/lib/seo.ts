@@ -10,12 +10,16 @@ const ogLocaleMap: Record<Locale, string> = {
   en: "en_US",
   pl: "pl_PL",
   ru: "ru_RU",
+  uk: "uk_UA",
+  fr: "fr_FR",
 };
 
 const hreflangMap: Record<Locale, string> = {
   en: "en",
   pl: "pl",
   ru: "ru",
+  uk: "uk",
+  fr: "fr",
 };
 
 export function ogLocale(locale: Locale): string {

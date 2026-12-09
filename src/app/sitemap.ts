@@ -11,6 +11,8 @@ const langs: Record<Locale, string> = {
   en: "en",
   pl: "pl",
   ru: "ru",
+  uk: "uk",
+  fr: "fr",
 };
 
 function langAlternates(subpath: string): Record<string, string> {

@@ -6,6 +6,8 @@ const names: Record<Locale, Record<Country, string>> = {
   pl: { pl: "Polska", de: "Niemcy", nl: "Holandia", eu: "Unia Europejska" },
   en: { pl: "Poland", de: "Germany", nl: "The Netherlands", eu: "European Union" },
   ru: { pl: "Польша", de: "Германия", nl: "Нидерланды", eu: "Европейский союз" },
+  uk: { pl: "Польща", de: "Німеччина", nl: "Нідерланди", eu: "Європейський Союз" },
+  fr: { pl: "Pologne", de: "Allemagne", nl: "Pays-Bas", eu: "Union européenne" },
 };
 
 export default function LocationFlags({ location, locale }: { location: string; locale: Locale }) {

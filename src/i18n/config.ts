@@ -1,4 +1,4 @@
-export const locales = ["en", "pl", "ru"] as const;
+export const locales = ["en", "pl", "ru", "uk", "fr"] as const;
 export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = "en";
 
@@ -6,17 +6,21 @@ export const localeNames: Record<Locale, string> = {
   en: "EN",
   pl: "PL",
   ru: "RU",
+  uk: "UA",
+  fr: "FR",
 };
 
 export function isLocale(value: string): value is Locale {
   return locales.includes(value as Locale);
 }
 
-/** Map a BCP-47 tag (e.g. pl-PL, ru-RU, en-US) to a supported locale. */
+/** Map a BCP-47 tag (e.g. pl-PL, ru-RU, uk-UA, fr-FR, en-US) to a supported locale. */
 export function localeFromTag(tag: string): Locale | null {
   const primary = tag.trim().toLowerCase().split("-")[0];
   if (primary === "pl") return "pl";
   if (primary === "ru") return "ru";
+  if (primary === "uk") return "uk";
+  if (primary === "fr") return "fr";
   if (primary === "en") return "en";
   return null;
 }

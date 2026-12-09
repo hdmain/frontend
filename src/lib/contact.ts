@@ -20,4 +20,18 @@ export const contactCopy = {
     discord: "Сообщество Discord", discordDesc: "Присоединяйтесь к сообществу AlfaHost, задавайте вопросы и следите за объявлениями.",
     join: "Открыть Discord", resources: "Полезные ссылки", docs: "Документация", status: "Статус сервисов", panel: "Панель клиента",
   },
+  uk: {
+    title: "Поговорімо.", lead: "Питання про хостинг, допомога із сервером чи адміністративні питання? Оберіть зручний спосіб зв’язку.",
+    support: "Технічна підтримка", supportDesc: "Допомога з послугами, налаштуванням сервера та технічними проблемами.",
+    admin: "Адміністрація", adminDesc: "Адміністративні питання, співпраця та організаційні запити.",
+    discord: "Спільнота Discord", discordDesc: "Приєднуйтеся до спільноти AlfaHost, ставте запитання та стежте за оголошеннями.",
+    join: "Відкрити Discord", resources: "Корисні посилання", docs: "Документація", status: "Статус сервісів", panel: "Панель клієнта",
+  },
+  fr: {
+    title: "Parlons-en.", lead: "Une question sur l’offre, besoin d’aide avec un serveur ou une demande administrative ? Choisissez le bon contact.",
+    support: "Support technique", supportDesc: "Aide sur les services, la configuration des serveurs et les problèmes techniques.",
+    admin: "Administration", adminDesc: "Questions administratives, partenariats et demandes d’organisation.",
+    discord: "Communauté Discord", discordDesc: "Rejoignez la communauté AlfaHost, posez vos questions et suivez les annonces.",
+    join: "Rejoindre Discord", resources: "Liens utiles", docs: "Documentation", status: "État des services", panel: "Espace client",
+  },
 };

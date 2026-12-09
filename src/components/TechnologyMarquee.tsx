@@ -7,6 +7,8 @@ const copy = {
   en: { title: "Built with" },
   pl: { title: "Korzystamy z" },
   ru: { title: "Мы используем" },
+  uk: { title: "Ми використовуємо" },
+  fr: { title: "Nous utilisons" },
 };
 
 // Hardware, protection and OS brands already documented in the hosting catalog.

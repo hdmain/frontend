@@ -17,6 +17,8 @@ type Props = {
 function privacyLabel(locale: Locale): string {
   if (locale === "pl") return "Polityka prywatności";
   if (locale === "ru") return "Политика конфиденциальности";
+  if (locale === "uk") return "Політика конфіденційності";
+  if (locale === "fr") return "Politique de confidentialité";
   return "Privacy Policy";
 }
 

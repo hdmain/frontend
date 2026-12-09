@@ -11,6 +11,8 @@ const copyLabels = {
   en: { copy: "Copy", copied: "Copied" },
   pl: { copy: "Kopiuj", copied: "Skopiowano" },
   ru: { copy: "Копировать", copied: "Скопировано" },
+  uk: { copy: "Копіювати", copied: "Скопійовано" },
+  fr: { copy: "Copier", copied: "Copié" },
 };
 
 export function CodeBlock({ code, locale }: { code: string; locale: Locale }) {

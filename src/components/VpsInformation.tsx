@@ -54,13 +54,37 @@ const copy = {
     osTitle: "Доступные операционные системы", osLead: "Дистрибутивы Linux и Windows Server доступны для KVM VPS DE и NL. Выберите систему под ваше программное обеспечение.",
     contact: "Помощь с выбором VPS", compare: "Сравнить локации",
   },
+  uk: {
+    title: "KVM VPS для ваших проєктів",
+    lead: "Оберіть Польщу, Німеччину або Нідерланди, ресурси та операційну систему. Повний адміністративний доступ дає змогу підготувати середовище для власних застосунків і сервісів.",
+    features: [
+      { title: "Віртуалізація KVM", text: "Власне системне середовище з повним адміністративним доступом. Налаштовуйте застосунки, облікові записи та сервіси під задачі проєкту." },
+      { title: "Публічна IPv4 і порт 1 Гбіт/с", text: "Публікуйте застосунки та сервіси через публічну адресу IPv4. Мережевий порт 1 Гбіт/с входить у пропозицію KVM VPS." },
+      { title: "SSD і вибір ресурсів", text: "Порівняйте CPU, RAM і обсяг SSD у кожному пакеті. Підберіть конфігурацію для застосунків, баз даних, тестових середовищ або панелей керування." },
+      { title: "Три локації", text: "VPS PL працює в Польщі на Intel Xeon E3-1225 v6. VPS DE працює у Франкфурті на AMD EPYC 7551P. VPS NL використовує Intel i9-10900K у Нідерландах. Актуальна ціна й наявність указані в конфігурації." },
+    ],
+    osTitle: "Доступні операційні системи", osLead: "Дистрибутиви Linux і Windows Server доступні для KVM VPS DE та NL. Оберіть систему під ваше програмне забезпечення.",
+    contact: "Допомога з вибором VPS", compare: "Порівняти локації",
+  },
+  fr: {
+    title: "VPS KVM pour vos projets",
+    lead: "Choisissez la Pologne, l’Allemagne ou les Pays-Bas, puis vos ressources et votre système d’exploitation. L’accès administrateur complet vous permet de préparer l’environnement de vos applications et services.",
+    features: [
+      { title: "Virtualisation KVM", text: "Votre propre environnement système avec accès administrateur complet. Configurez applications, comptes utilisateurs et services selon votre projet." },
+      { title: "IPv4 publique et port 1 Gbit/s", text: "Exposez vos applications et services via une adresse IPv4 publique. Un port réseau 1 Gbit/s est inclus dans l’offre VPS KVM." },
+      { title: "Stockage SSD et ressources au choix", text: "Comparez CPU, RAM et capacité SSD pour chaque pack. Choisissez la configuration adaptée à vos applications, bases de données, environnements de test ou panels." },
+      { title: "Trois localisations", text: "Le VPS PL tourne en Pologne sur Intel Xeon E3-1225 v6. Le VPS DE tourne à Francfort sur AMD EPYC 7551P. Le VPS NL utilise un Intel i9-10900K aux Pays-Bas. Consultez chaque configuration pour le prix et la disponibilité actuels." },
+    ],
+    osTitle: "Systèmes d’exploitation disponibles", osLead: "Distributions Linux et Windows Server disponibles pour les VPS KVM DE et NL. Choisissez le système adapté à vos logiciels.",
+    contact: "Aide au choix d’un VPS", compare: "Comparer les localisations",
+  },
 };
 
 export default function VpsInformation({ locale, slug }: { locale: Locale; slug?: string }) {
   const polish = slug === "vps-kvm-pl";
   const plan = getPlan(locale, "vps-kvm-pl");
   const localSystems = ["os-13", "os-12", "os-14", "os-7", "os-8", "os-9"].map((id) => systems.find((system) => system.id === id)!);
-  const plNote = { pl: "VPS PL: Debian 13, Debian 12, Ubuntu 24.04 LTS, Ubuntu 22.04 LTS, AlmaLinux 9 i Rocky Linux 9.", en: "VPS PL: Debian 13, Debian 12, Ubuntu 24.04 LTS, Ubuntu 22.04 LTS, AlmaLinux 9 and Rocky Linux 9.", ru: "VPS PL: Debian 13, Debian 12, Ubuntu 24.04 LTS, Ubuntu 22.04 LTS, AlmaLinux 9 и Rocky Linux 9." }[locale];
+  const plNote = { pl: "VPS PL: Debian 13, Debian 12, Ubuntu 24.04 LTS, Ubuntu 22.04 LTS, AlmaLinux 9 i Rocky Linux 9.", en: "VPS PL: Debian 13, Debian 12, Ubuntu 24.04 LTS, Ubuntu 22.04 LTS, AlmaLinux 9 and Rocky Linux 9.", ru: "VPS PL: Debian 13, Debian 12, Ubuntu 24.04 LTS, Ubuntu 22.04 LTS, AlmaLinux 9 и Rocky Linux 9.", uk: "VPS PL: Debian 13, Debian 12, Ubuntu 24.04 LTS, Ubuntu 22.04 LTS, AlmaLinux 9 і Rocky Linux 9.", fr: "VPS PL : Debian 13, Debian 12, Ubuntu 24.04 LTS, Ubuntu 22.04 LTS, AlmaLinux 9 et Rocky Linux 9." }[locale];
   const t = polish && plan ? { ...copy[locale], lead: plan.description, osLead: plNote, features: [copy[locale].features[0], { title: "Intel Xeon E3-1225 v6", text: `${plan.cpu} · ${plan.ram} RAM · ${plan.disk} SSD` }, { title: "IPv4 · Anti-DDoS", text: plan.summary }] } : copy[locale];
   return <section className={`container ${styles.section}`}>
     <h2 className="sectionTitle">{t.title}</h2><p className={styles.lead}>{t.lead}</p>

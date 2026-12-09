@@ -698,10 +698,38 @@ function terms(locale: Locale): LegalDocument {
   };
 }
 
+/**
+ * Ukrainian and French pages show the English text with a translated title and a
+ * notice: legal wording is not machine-translated, and the Polish version is binding.
+ */
+const englishOnly: Partial<Record<Locale, { titles: Record<LegalDocId, string>; notice: string; heading: string }>> = {
+  uk: {
+    titles: { privacy: "Політика конфіденційності", terms: "Умови надання послуг", cookies: "Політика cookie" },
+    heading: "Мова документа",
+    notice: "Цей документ доступний польською, англійською та російською мовами. Нижче наведено англійську версію; у разі розбіжностей обов’язковою є польська версія. Якщо маєте запитання, напишіть на support@alfahost.eu.",
+  },
+  fr: {
+    titles: { privacy: "Politique de confidentialité", terms: "Conditions d’utilisation", cookies: "Politique relative aux cookies" },
+    heading: "Langue du document",
+    notice: "Ce document est disponible en polonais, en anglais et en russe. La version anglaise figure ci-dessous ; en cas de divergence, la version polonaise fait foi. Pour toute question, écrivez à support@alfahost.eu.",
+  },
+};
+
 export function getLegalDocument(
   locale: Locale,
   id: LegalDocId,
 ): LegalDocument {
+  const fallback = englishOnly[locale];
+  if (fallback) {
+    const doc = getLegalDocument("en", id);
+    const title = fallback.titles[id];
+    return {
+      ...doc,
+      title,
+      metaTitle: `${title} | AlfaHost`,
+      sections: [{ heading: fallback.heading, paragraphs: [fallback.notice] }, ...doc.sections],
+    };
+  }
   switch (id) {
     case "privacy":
       return privacy(locale);

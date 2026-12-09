@@ -105,12 +105,14 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
   };
 
   const contactOnly = plan.slug === "dedicated";
-  const contactLabel = locale === "pl" ? "Skontaktuj się" : locale === "ru" ? "Связаться с нами" : "Contact us";
+  const contactLabel = { pl: "Skontaktuj się", en: "Contact us", ru: "Связаться с нами", uk: "Зв’язатися з нами", fr: "Nous contacter" }[locale];
   const orderHref = (packageId?: string) => (contactOnly ? localePath(locale, "contact") : orderUrl(plan.slug, packageId));
   const stockText = {
     pl: { sold: "Sold out", regular: "Cena regularna" },
     en: { sold: "Sold out", regular: "Regular price" },
     ru: { sold: "Sold out", regular: "Обычная цена" },
+    uk: { sold: "Sold out", regular: "Звичайна ціна" },
+    fr: { sold: "Épuisé", regular: "Prix normal" },
   }[locale];
 
   return (
@@ -160,7 +162,7 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
                   </div>
                   <ul className={styles.packageSpecs}>
                     {plan.slug === "torrent-box" && <li>
-                      <span>{locale === "pl" ? "Odtwarzacz wideo" : locale === "ru" ? "Видеоплеер" : "Video player"}</span>
+                      <span>{{ pl: "Odtwarzacz wideo", en: "Video player", ru: "Видеоплеер", uk: "Відеоплеєр", fr: "Lecteur vidéo" }[locale]}</span>
                       <strong>{(pkg.videoplayer ?? ["plus", "pro", "ultra"].includes(pkg.id)) ? "✓" : "-"}</strong>
                     </li>}
                     <li>

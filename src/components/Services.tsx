@@ -20,6 +20,8 @@ export default function Services({ t, locale = "en" }: Props) {
     pl: { title: "VPS KVM", desc: "Serwery wirtualne w Polsce, Niemczech i Holandii. Dobierz zasoby oraz system do swoich aplikacji.", points: ["Wirtualizacja KVM", "Pełny dostęp administracyjny", "Publiczne IPv4", "Dyski SSD"] },
     en: { title: "KVM VPS", desc: "Virtual servers in Poland, Germany and the Netherlands. Choose resources and an operating system for your applications.", points: ["KVM virtualisation", "Full administrative access", "Public IPv4", "SSD storage"] },
     ru: { title: "KVM VPS", desc: "Виртуальные серверы в Польше, Германии и Нидерландах. Выберите ресурсы и систему для ваших приложений.", points: ["Виртуализация KVM", "Полный административный доступ", "Публичный IPv4", "SSD-диски"] },
+    uk: { title: "KVM VPS", desc: "Віртуальні сервери в Польщі, Німеччині та Нідерландах. Оберіть ресурси та систему для своїх застосунків.", points: ["Віртуалізація KVM", "Повний адміністративний доступ", "Публічна IPv4", "SSD-диски"] },
+    fr: { title: "VPS KVM", desc: "Serveurs virtuels en Pologne, en Allemagne et aux Pays-Bas. Choisissez les ressources et le système adaptés à vos applications.", points: ["Virtualisation KVM", "Accès administrateur complet", "IPv4 publique", "Stockage SSD"] },
   }[locale];
   const services = [
     { ...t.items[0], plans: games, image: "/offers/minecraft.jpg", path: "game-servers", icon: Gamepad2 },

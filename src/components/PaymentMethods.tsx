@@ -6,6 +6,8 @@ const labels: Record<Locale, string> = {
   pl: "Akceptowane płatności",
   en: "Accepted payment methods",
   ru: "Способы оплаты",
+  uk: "Способи оплати",
+  fr: "Moyens de paiement acceptés",
 };
 
 export default function PaymentMethods({ locale, compact = false }: { locale: Locale; compact?: boolean }) {

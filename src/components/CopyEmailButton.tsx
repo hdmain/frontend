@@ -9,7 +9,9 @@ const copy = {
   pl: { label: "Kopiuj adres", copied: "Skopiowano", error: "Nie udało się skopiować. Zaznacz i skopiuj adres ręcznie." },
   en: { label: "Copy email", copied: "Copied", error: "Could not copy. Select and copy the address manually." },
   ru: { label: "Копировать адрес", copied: "Скопировано", error: "Не удалось скопировать. Выделите и скопируйте адрес вручную." },
-};
+  uk: { label: "Копіювати адресу", copied: "Скопійовано", error: "Не вдалося скопіювати. Виділіть і скопіюйте адресу вручну." },
+  fr: { label: "Copier l’adresse", copied: "Copié", error: "Copie impossible. Sélectionnez et copiez l’adresse manuellement." },
+} satisfies Record<Locale, Record<string, string>>;
 
 export default function CopyEmailButton({ email, locale }: { email: string; locale: Locale }) {
   const [status, setStatus] = useState<"idle" | "copied" | "error">("idle");

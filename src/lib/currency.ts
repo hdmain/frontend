@@ -18,9 +18,11 @@ export function isCurrency(value: string): value is Currency {
   return currencies.includes(value as Currency);
 }
 
-/** PL → PLN, every other language → USD */
+/** PL → PLN, FR → EUR, every other language → USD */
 export function defaultCurrencyForLocale(locale: Locale): Currency {
-  return locale === "pl" ? "PLN" : "USD";
+  if (locale === "pl") return "PLN";
+  if (locale === "fr") return "EUR";
+  return "USD";
 }
 
 export function readStoredCurrency(): Currency | null {
