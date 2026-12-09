@@ -55,6 +55,10 @@ type Props = {
   showHero?: boolean;
 };
 
+function isSoldOut(pkg: ApiPackage) {
+  return pkg.sold_out === true || pkg.in_stock === false;
+}
+
 export default function OfferDetail({ locale, t, plan, others, showHero = true }: Props) {
   const bg = asset(offerImage(plan.slug, plan.category));
   const currencyCtx = useOptionalCurrency();
@@ -92,7 +96,7 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
   const summary = offer?.summary || plan.summary;
   const description = plan.slug.startsWith("vps-kvm-") ? plan.description : offer?.description || plan.description;
   const available = isOfferAvailable(plan.slug, offer?.available ?? currencyCtx?.prices[plan.slug]?.available ?? plan.available ?? true);
-  const packages = offer?.packages ?? [];
+  const packages = [...(offer?.packages ?? [])].sort((a, b) => Number(isSoldOut(a)) - Number(isSoldOut(b)));
   const formatRam = (ramGB: number) => {
     if (plan.slug === "vps-nat") {
       return ramGB < 1 ? `${Math.round(ramGB * 1024)} MB` : `${ramGB} GB`;
@@ -138,7 +142,7 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
               const regularPrice = pkg.price_list_formatted || pkg.price_formatted;
               const onSale = pkg.discounted === true && !!pkg.price_sale_formatted && numericPrice(pkg.price_sale_formatted) < numericPrice(regularPrice);
               const price = onSale ? pkg.price_sale_formatted : pkg.price_formatted;
-              const soldOut = pkg.sold_out === true || pkg.in_stock === false;
+              const soldOut = isSoldOut(pkg);
               const packageAvailable = available && !soldOut;
               return (
                 <article key={pkg.id} className={`${styles.packageCard} ${soldOut ? styles.packageSoldOut : ""}`}>

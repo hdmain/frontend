@@ -41,9 +41,14 @@ export default function Offer({ locale, t, headingLevel: Heading = "h2", fullCat
       if (!needle) return true;
       return plan.name.toLocaleLowerCase(locale).includes(needle);
     });
-    if (!showCatalogTools) return filtered;
-    return [...filtered].sort((a, b) => compareGameCatalogPlans(a, b, locale));
-  }, [filter, locale, query, showCatalogTools, t.plans]);
+    return filtered.map((plan) => {
+      const live = currency?.prices[plan.slug];
+      return { plan, available: live?.available ?? plan.available ?? true, amount: live?.standard || plan.price };
+    }).sort((a, b) => {
+      if (a.available !== b.available) return a.available ? -1 : 1;
+      return showCatalogTools ? compareGameCatalogPlans(a.plan, b.plan, locale) : 0;
+    });
+  }, [currency?.prices, filter, locale, query, showCatalogTools, t.plans]);
   const resultTemplate = fullCatalog ? t.catalog.productResults : t.catalog.results;
   const resultText = resultTemplate
     .replace("{shown}", String(plans.length))
@@ -91,11 +96,8 @@ export default function Offer({ locale, t, headingLevel: Heading = "h2", fullCat
         )}
 
         <ul className={styles.grid}>
-          {plans.map((plan) => {
+          {plans.map(({ plan, available, amount }) => {
             const href = localePath(locale, offerPagePath(plan.slug));
-            const live = currency?.prices[plan.slug];
-            const available = live?.available ?? plan.available ?? true;
-            const amount = live?.standard || plan.price;
             return (
               <li key={plan.slug}>
                 <SpotlightCard
