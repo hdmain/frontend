@@ -3,7 +3,9 @@
   top: 0;
   z-index: 40;
   border-bottom: 1px solid var(--line);
-  background: var(--void);
+  background: color-mix(in srgb, var(--void) 78%, transparent);
+  backdrop-filter: blur(16px) saturate(1.4);
+  -webkit-backdrop-filter: blur(16px) saturate(1.4);
 }
 .inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: var(--nav-h); }
 .brand {

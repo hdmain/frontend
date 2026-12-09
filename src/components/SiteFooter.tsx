@@ -62,6 +62,7 @@ export default function SiteFooter({ locale, t }: Props) {
               <li>
                 <a href={localePath(locale, "ddos-protection")}>{t.antiddos}</a>
               </li>
+              <li><a href={localePath(locale, "self-hosted")}>{locale === "pl" ? "Aplikacje na VPS" : locale === "ru" ? "Приложения на VPS" : "Apps on VPS"}</a></li>
             </ul>
           </div>
           <div>

@@ -3,6 +3,7 @@ import { locales, type Locale } from "@/i18n/config";
 import { planSlugs } from "@/i18n/dictionaries";
 import { SITE_URL } from "@/lib/seo";
 import { siteSections } from "@/lib/siteNavigation";
+import { selfHostedSlugs } from "@/lib/selfHosted";
 
 export const dynamic = "force-static";
 
@@ -47,6 +48,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.8,
         alternates: { languages: langAlternates(`offer/${slug}`) },
       });
+    }
+
+    entries.push({ url: `${SITE_URL}/${locale}/self-hosted/`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.8, alternates: { languages: langAlternates("self-hosted/") } });
+    for (const app of selfHostedSlugs) {
+      entries.push({ url: `${SITE_URL}/${locale}/self-hosted/${app}/`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.7, alternates: { languages: langAlternates(`self-hosted/${app}/`) } });
     }
 
     for (const legal of ["privacy", "terms", "cookies"] as const) {

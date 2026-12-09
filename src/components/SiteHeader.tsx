@@ -51,6 +51,7 @@ export default function SiteHeader({ locale, t, path }: Props) {
         { label: "VPS DE", description: locale === "pl" ? "Niemcy · AMD EPYC · SSD" : locale === "ru" ? "Германия · AMD EPYC · SSD" : "Germany · AMD EPYC · SSD", href: page("offer/vps-kvm-de"), path: "offer/vps-kvm-de", icon: Server },
         { label: "VPS NL", description: locale === "pl" ? "Holandia · Intel i9 · SSD" : locale === "ru" ? "Нидерланды · Intel i9 · SSD" : "The Netherlands · Intel i9 · SSD", href: page("offer/vps-kvm-nl"), path: "offer/vps-kvm-nl", icon: Server },
         { label: locale === "pl" ? "Serwery dedykowane" : locale === "ru" ? "Выделенные серверы" : "Dedicated servers", description: "Ryzen / Xeon", href: page("offer/dedicated"), path: "offer/dedicated", icon: Server },
+        { label: locale === "pl" ? "Aplikacje na VPS" : locale === "ru" ? "Приложения на VPS" : "Apps on VPS", description: locale === "pl" ? "Immich, OpenClaw, n8n i 17 innych" : locale === "ru" ? "Immich, OpenClaw, n8n и ещё 17" : "Immich, OpenClaw, n8n and 17 more", href: page("self-hosted"), path: "self-hosted", icon: LayoutGrid },
       ] },
     ], footer: { label: n.all, href: page("hosting"), path: "hosting" } },
     { id: "about", label: n.about, sections: [

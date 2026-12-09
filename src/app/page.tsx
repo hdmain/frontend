@@ -4,6 +4,7 @@ import Hero from "@/components/Hero";
 import SaleBanner from "@/components/SaleBanner";
 import Protection from "@/components/Protection";
 import Services from "@/components/Services";
+import SelfHostedShowcase from "@/components/SelfHostedShowcase";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import WhyUs from "@/components/WhyUs";
@@ -38,6 +39,7 @@ export default function RootPage() {
           <WhyUs t={t.why} />
           <TechnologyMarquee locale="en" />
           <Services t={t.services} locale="en" />
+          <SelfHostedShowcase locale="en" />
           <Protection t={t.protection} />
           <Faq t={t.faq} />
         </div>

@@ -3,7 +3,8 @@
 .head > div { max-width: 40rem; }
 .viewAll { flex-shrink: 0; }
 .stack { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-.card { position: relative; display: flex; flex-direction: column; gap: 24px; padding: 0 32px 32px; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--void); transition: border-color .25s; }
+.card { position: relative; display: flex; flex-direction: column; gap: 24px; padding: 0 32px 32px; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; background: var(--void); transition: border-color .25s, transform .3s var(--ease), box-shadow .3s; }
+.card:hover { transform: translateY(-4px); box-shadow: 0 24px 60px -30px color-mix(in srgb, var(--accent) 55%, transparent); }
 .card:hover { border-color: var(--line-strong); }
 .card .price { position: absolute; top: 20px; right: 20px; z-index: 2; display: flex; align-items: baseline; gap: 5px; max-width: calc(100% - 40px); padding: 10px 14px; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--surface); color: var(--ink); font-variant-numeric: tabular-nums; }
 .price strong { font-family: var(--font-price); font-size: 1.15rem; font-weight: 600; letter-spacing: 0; font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
