@@ -13,6 +13,7 @@ import LocaleControls from "./LocaleControls";
 import ThemeToggle from "./ThemeToggle";
 import WolfMark from "./WolfMark";
 import MenuStartingPrice from "./MenuStartingPrice";
+import PromoBar from "./PromoBar";
 import LocationFlags from "./LocationFlags";
 import styles from "./SiteHeader.module.css";
 
@@ -80,6 +81,8 @@ export default function SiteHeader({ locale, t, path }: Props) {
   const close = () => { setActiveMenu(null); setOpen(false); };
 
   return (
+    <>
+    <PromoBar locale={locale} />
     <header className={styles.header} ref={header} onBlur={(event) => {
       if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) close();
     }}>
@@ -144,5 +147,6 @@ export default function SiteHeader({ locale, t, path }: Props) {
         </div>
       </div>
     </header>
+    </>
   );
 }
