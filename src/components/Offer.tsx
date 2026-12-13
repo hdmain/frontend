@@ -18,6 +18,7 @@ import SpotlightCard from "./effects/SpotlightCard";
 import { Icons } from "./Icons";
 import styles from "./Offer.module.css";
 import LocationFlags from "./LocationFlags";
+import PromoAmount from "@/components/PromoAmount";
 
 type Props = {
   locale: Locale;
@@ -130,7 +131,7 @@ export default function Offer({ locale, t, headingLevel: Heading = "h2", fullCat
                     <span className={styles.foot}>
                       <span className={styles.price}>
                         <span className={styles.from}>{t.from}</span>
-                        <span className={styles.amount}>{amount}</span>
+                        <span className={styles.amount}><PromoAmount amount={amount} /></span>
                         <span className={styles.period}>{t.perMonth}</span>
                       </span>
                       <span className={styles.cta}>

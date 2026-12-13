@@ -76,3 +76,7 @@ ul, ol { list-style: none; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* Christmas promo: regular price struck through next to the discounted one. */
+.promoOld { margin-right: .15em; font-size: .78em; font-weight: 500; opacity: .55; text-decoration: line-through; text-decoration-thickness: 1.5px; white-space: nowrap; }
+.promoNew { white-space: nowrap; }

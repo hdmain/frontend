@@ -3,12 +3,8 @@
 import { useEffect, useState } from "react";
 import { Check, Copy, Gift } from "lucide-react";
 import type { Locale } from "@/i18n/config";
+import { PROMO_CODE, PROMO_ENDS } from "@/lib/promo";
 import styles from "./PromoBar.module.css";
-
-/** Promo code shown in the bar above the header on every page. */
-export const PROMO_CODE = "CHRISTMAS15";
-/** The bar counts down to this moment (Polish time) and hides afterwards. */
-export const PROMO_ENDS = new Date("2026-12-27T23:59:59+01:00").getTime();
 
 const copy = {
   pl: { text: "Świąteczna zniżka -15% z kodem", copy: "Kopiuj kod", copied: "Skopiowano", ends: "Kończy się za", d: "d" },

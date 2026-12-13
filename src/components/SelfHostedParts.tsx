@@ -5,6 +5,7 @@ import { Check, Copy } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import offers from "@/i18n/papi-offers.json";
 import { useOptionalCurrency } from "./CurrencyProvider";
+import PromoAmount from "@/components/PromoAmount";
 import styles from "./SelfHosted.module.css";
 
 const copyLabels = {
@@ -43,5 +44,5 @@ export function PlanPrice({ slug, locale, from, period }: { slug: string; locale
   const hasLive = !!currency && Object.keys(currency.prices).length > 0;
   const amount = live?.available && live.standard ? live.standard : !hasLive && (!currency || currency.currency === "PLN") ? snapshot : undefined;
   if (!amount) return null;
-  return <p className={styles.planPrice}><span>{from}</span><strong>{amount}</strong><span>{period}</span></p>;
+  return <p className={styles.planPrice}><span>{from}</span><strong><PromoAmount amount={amount} /></strong><span>{period}</span></p>;
 }

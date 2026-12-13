@@ -16,6 +16,8 @@ import PaymentMethods from "./PaymentMethods";
 import styles from "./OfferDetail.module.css";
 import LocationFlags from "./LocationFlags";
 import { numericPrice } from "@/lib/prices";
+import { promoPrice, usePromoActive } from "@/lib/promo";
+import PromoAmount from "@/components/PromoAmount";
 
 type ApiPackage = {
   id: string;
@@ -107,6 +109,7 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
   const contactOnly = plan.slug === "dedicated";
   const contactLabel = { pl: "Skontaktuj się", en: "Contact us", ru: "Связаться с нами", uk: "Зв’язатися з нами", fr: "Nous contacter" }[locale];
   const orderHref = (packageId?: string) => (contactOnly ? localePath(locale, "contact") : orderUrl(plan.slug, packageId));
+  const promoActive = usePromoActive();
   const stockText = {
     pl: { sold: "Sold out", regular: "Cena regularna" },
     en: { sold: "Sold out", regular: "Regular price" },
@@ -143,7 +146,9 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
             {packages.map((pkg) => {
               const regularPrice = pkg.price_list_formatted || pkg.price_formatted;
               const onSale = pkg.discounted === true && !!pkg.price_sale_formatted && numericPrice(pkg.price_sale_formatted) < numericPrice(regularPrice);
-              const price = onSale ? pkg.price_sale_formatted : pkg.price_formatted;
+              const basePrice = (onSale ? pkg.price_sale_formatted : pkg.price_formatted) ?? pkg.price_formatted;
+              const price = promoActive ? promoPrice(basePrice) : basePrice;
+              const struck = onSale ? regularPrice : promoActive ? basePrice : "";
               const soldOut = isSoldOut(pkg);
               const packageAvailable = available && !soldOut;
               return (
@@ -154,8 +159,8 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
                     <p>{pkg.tagline}</p>
                   </div>
                   <div>
-                  {onSale && <p className={styles.discount}><del aria-label={stockText.regular}>{regularPrice}</del></p>}
-                  <p className={`${styles.packagePrice} ${onSale ? styles.salePrice : ""}`}>
+                  {struck && <p className={styles.discount}><del aria-label={stockText.regular}>{struck}</del></p>}
+                  <p className={`${styles.packagePrice} ${struck ? styles.salePrice : ""}`}>
                     <strong>{price}</strong>
                     <span>{t.perMonth}</span>
                   </p>
@@ -261,7 +266,7 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
                   />
                   <strong>{item.name}</strong>
                   <span>
-                    {t.from} {otherPrice}
+                    {t.from} <PromoAmount amount={otherPrice} />
                     {t.perMonth}
                   </span>
                 </a>

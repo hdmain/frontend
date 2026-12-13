@@ -4,6 +4,7 @@ import { isOfferAvailable } from "@/lib/offerAvailability";
 import type { Locale } from "@/i18n/config";
 import offers from "@/i18n/papi-offers.json";
 import { numericPrice } from "@/lib/prices";
+import PromoAmount from "@/components/PromoAmount";
 import { useOptionalCurrency } from "./CurrencyProvider";
 import styles from "./SiteHeader.module.css";
 
@@ -43,5 +44,5 @@ export default function MenuStartingPrice({ path, locale }: { path: string; loca
     : offers[locale].filter((offer) => slugs.includes(offer.slug) && isOfferAvailable(offer.slug, offer.available)).map((offer) => offer.from.standard_formatted);
   const amount = prices.reduce((lowest, price) => numericPrice(price) < numericPrice(lowest) ? price : lowest, "");
   if (!amount) return null;
-  return <small className={styles.menuPrice}>{labels[locale].from} {amount}{labels[locale].period}</small>;
+  return <small className={styles.menuPrice}>{labels[locale].from} <PromoAmount amount={amount} />{labels[locale].period}</small>;
 }
