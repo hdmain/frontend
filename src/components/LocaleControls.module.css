@@ -1,7 +1,10 @@
-.row { display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: var(--radius); }
-.field { display: inline-flex; margin: 0; }
-.field + .field { border-left: 1px solid var(--line); }
-.select { background: transparent; border: 0; border-radius: 4px; color: var(--muted); font: 600 .72rem var(--font-sans); padding: 6px; cursor: pointer; min-height: 36px; }
-.select:hover { color: var(--ink); background: var(--surface); }
-.select:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.row, .field { display: flex; align-items: center; }
+.field { position: relative; color: var(--muted); transition: color .18s; }
+.field:hover, .field:focus-within { color: var(--ink); }
+.field + .field { margin-left: 9px; }
+.field + .field::before { content: ""; height: 14px; width: 1px; background: var(--line-strong); }
+.field svg { position: absolute; right: 3px; pointer-events: none; }
+.field svg:first-of-type:not(:last-child) { left: 0; }
+.select { appearance: none; background: transparent; border: 0; border-radius: 4px; color: inherit; font: 600 .8rem var(--font-sans); padding: 0 19px 0 12px; cursor: pointer; min-height: 40px; }
+.row .field:first-child .select { padding-left: 23px; }
 .select option { background: var(--panel); color: var(--ink); }

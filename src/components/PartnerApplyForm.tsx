@@ -2,7 +2,8 @@
 
 import { useState, type FormEvent } from "react";
 import { Send } from "lucide-react";
-import { localePath, type Locale } from "@/i18n/config";
+import type { Locale } from "@/i18n/config";
+import PrivacyConsentText from "./PrivacyConsentText";
 import { isValidEmail } from "@/lib/email";
 import { PARTNER_EMAIL, partnerCopy } from "@/lib/partner";
 import styles from "./Partner.module.css";
@@ -50,7 +51,7 @@ export default function PartnerApplyForm({ locale }: { locale: Locale }) {
       <label>{t.fields.message}<textarea name="message" rows={5} required maxLength={2000} /></label>
       <label className={styles.consent}>
         <input type="checkbox" name="consent" required />
-        <span>{t.consent.split(/(Polityką prywatności|Privacy Policy|Политикой конфиденциальности)/).map((part, index) => index % 2 ? <a key={part} href={localePath(locale, "privacy")}>{part}</a> : part)}</span>
+        <PrivacyConsentText locale={locale} text={t.consent} />
       </label>
       {status === "invalid" && <p className={styles.error} role="alert">{t.invalidEmail}</p>}
       {status === "sent" && <p className={styles.sent} role="status">{t.sent} <a href={`mailto:${PARTNER_EMAIL}`}>{PARTNER_EMAIL}</a>.</p>}

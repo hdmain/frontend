@@ -1,6 +1,7 @@
 import Script from "next/script";
 import Faq from "@/components/Faq";
 import Hero from "@/components/Hero";
+import SolutionFinder from "@/components/SolutionFinder";
 import SaleBanner from "@/components/SaleBanner";
 import Protection from "@/components/Protection";
 import { HomeCta, HomeProducts, HomeStart } from "@/components/home/HomeSections";
@@ -35,16 +36,17 @@ export default function RootPage() {
       <main>
         <Hero t={t.hero} locale="en" />
         <div className={styles.stack}>
-          <WhyUs t={t.why} />
-          <TechnologyMarquee locale="en" />
           <HomeProducts locale="en" />
+          <SolutionFinder t={t.advisor} locale="en" />
+          <TechnologyMarquee locale="en" />
+          <WhyUs t={t.why} />
           <Protection t={t.protection} />
           <HomeStart locale="en" />
           <Faq t={t.faq} />
           <HomeCta locale="en" />
         </div>
       </main>
-      <SiteFooter locale="en" t={t.footer} />
+      <SiteFooter locale="en" t={t.footer} hideHelp />
 
       <Script
         id="faq-jsonld"

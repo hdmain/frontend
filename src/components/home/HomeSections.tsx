@@ -6,22 +6,25 @@ import { asset } from "@/lib/basePath";
 import { homeCopy } from "@/lib/homeCopy";
 import { legalEntity } from "@/lib/legal";
 import PaymentMethods from "../PaymentMethods";
-import StartingPrice from "./StartingPrice";
+import StartingPrice, { CatalogueCurrency } from "./StartingPrice";
+import "@fontsource/syne/700.css";
 import styles from "./Home.module.css";
 
 const DISCORD_URL = "https://dc.alfahost.eu";
 
-/** Product bento grid with live starting prices. */
+/** Service comparison with live starting prices. */
 export function HomeProducts({ locale }: { locale: Locale }) {
   const c = homeCopy[locale];
-  const gameSlugs = getDictionary(locale).offer.plans.filter(isGameServerPlan).map((plan) => plan.slug);
+  const { offer, advisor } = getDictionary(locale);
+  const gameSlugs = offer.plans.filter(isGameServerPlan).map((plan) => plan.slug);
   const products = [
-    { key: "games", ...c.products.games, image: "/media/game-servers-hero.webp", href: "game-servers", slugs: gameSlugs },
-    { key: "kvm", ...c.products.kvm, image: "/offers/vps.jpg", href: "vps", slugs: ["vps-kvm-pl", "vps-kvm-de", "vps-kvm-nl"] },
-    { key: "nat", ...c.products.nat, image: "/offers/vps-nat.jpg", href: "nat-vps", slugs: ["vps-nat"] },
-    { key: "dedicated", ...c.products.dedicated, image: "/offers/dedicated.jpg", href: "offer/dedicated", slugs: ["dedicated"] },
-    { key: "discord", ...c.products.discord, image: "/offers/discord.jpg", href: "offer/discord", slugs: ["discord"] },
-    { key: "torrent", ...c.products.torrent, image: "/offers/torrent-box.webp", href: "offer/torrent-box", slugs: ["torrent-box"] },
+    { ...c.products.games, image: "/media/game-servers-hero.webp", layout: styles.games, href: "game-servers", slugs: gameSlugs },
+    { ...c.products.kvm, image: "/offers/vps.jpg", layout: styles.vps, href: "vps", slugs: ["vps-kvm-pl", "vps-kvm-de", "vps-kvm-nl"] },
+    { ...c.products.nat, image: "/offers/vps-nat.jpg", layout: styles.vps, href: "nat-vps", slugs: ["vps-nat"] },
+    { ...c.products.dedicated, image: "/offers/dedicated.jpg", layout: styles.compact, href: "offer/dedicated", slugs: ["dedicated"] },
+    { ...c.products.webhost, image: "/offers/webhost.webp", layout: styles.compact, href: "offer/webhost", slugs: ["webhost"] },
+    { ...c.products.discord, image: "/offers/discord.jpg", layout: styles.compact, href: "offer/discord", slugs: ["discord"] },
+    { ...c.products.torrent, image: "/offers/torrent-box.webp", layout: styles.compact, href: "offer/torrent-box", slugs: ["torrent-box"] },
   ];
 
   return (
@@ -29,26 +32,35 @@ export function HomeProducts({ locale }: { locale: Locale }) {
       <div className="container">
         <header className={styles.productsHead}>
           <div>
-            <p className={styles.kicker}>{c.productsKicker}</p>
+            <p className="overline">{c.productsKicker}</p>
             <h2>{c.productsTitle}</h2>
           </div>
           <p>{c.productsLead}</p>
         </header>
-        <div className={styles.bento}>
+        <CatalogueCurrency locale={locale} />
+        <div className={styles.products}>
           {products.map((product) => (
-            <a key={product.key} href={localePath(locale, product.href)} className={`${styles.product} ${styles[product.key]}`}>
-              <Image src={asset(product.image)} alt="" fill sizes="(max-width: 800px) 100vw, 50vw" className={styles.productImage} />
-              <div className={styles.productBody}>
-                <p className={styles.hw}>{product.hw}</p>
-                <h3>{product.t}</h3>
-                <p className={styles.productDesc}>{product.d}</p>
-                <div className={styles.productFoot}>
-                  <StartingPrice slugs={product.slugs} locale={locale} from={c.from} period={c.perMonth} className={styles.price} />
-                  <span className={styles.see}>{c.see}<ArrowUpRight size={16} aria-hidden="true" /></span>
-                </div>
+            <a key={product.href} href={localePath(locale, product.href)} className={`${styles.product} ${product.layout}`} data-motion-reveal>
+              <Image src={asset(product.image)} alt="" fill className={styles.productImage} />
+              <p className={styles.hw}>{product.hw}</p>
+              <h3>{product.t}</h3>
+              <p className={styles.productDesc}>{product.d}</p>
+              <div className={styles.productFoot}>
+                <StartingPrice slugs={product.slugs} locale={locale} from={c.from} period={c.perMonth} className={styles.price} />
+                <span className={styles.see}>{c.see}<ArrowUpRight size={16} aria-hidden="true" /></span>
               </div>
             </a>
           ))}
+        </div>
+        <div className={styles.productsMeta}>
+          <div>
+            <StartingPrice slugs={offer.plans.map(plan => plan.slug)} locale={locale} from={c.from} period={c.perMonth} className={styles.price} />
+            <PaymentMethods locale={locale} compact />
+          </div>
+          <div>
+            <a href={localePath(locale, "hosting")}>{c.ctaOrder}<ArrowRight size={16} aria-hidden="true" /></a>
+            <a href="#solution-finder">{advisor.eyebrow}<ArrowRight size={16} aria-hidden="true" /></a>
+          </div>
         </div>
       </div>
     </section>
@@ -62,7 +74,7 @@ export function HomeStart({ locale }: { locale: Locale }) {
     <section className={styles.section}>
       <div className="container">
         <header className={styles.head}>
-          <p className={styles.kicker}>{c.stepsKicker}</p>
+          <p className="overline">{c.stepsKicker}</p>
           <h2 className="sectionTitle">{c.stepsTitle}</h2>
         </header>
         <div className={styles.startGrid}>
@@ -77,7 +89,6 @@ export function HomeStart({ locale }: { locale: Locale }) {
               <a className="btn btnPrimary" href={DISCORD_URL} target="_blank" rel="noopener noreferrer"><MessageCircle size={16} aria-hidden="true" />{c.discord}</a>
               <a className="btn btnGhost" href="https://docs.alfahost.eu/"><BookOpen size={16} aria-hidden="true" />{c.docs}</a>
             </div>
-            <PaymentMethods locale={locale} compact />
           </aside>
         </div>
       </div>
@@ -91,6 +102,7 @@ export function HomeCta({ locale }: { locale: Locale }) {
   return (
     <section className={`container ${styles.cta}`}>
       <div className={styles.ctaInner}>
+        <div className={styles.rack} aria-hidden="true" />
         <div>
           <h2>{c.ctaTitle}</h2>
           <p>{c.ctaText}</p>

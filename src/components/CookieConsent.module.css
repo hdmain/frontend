@@ -1,72 +1,35 @@
 .banner {
   position: fixed;
-  left: 0;
-  right: 0;
-  bottom: 0;
+  inset: auto 0 0;
   z-index: 80;
-  padding: 1rem;
+  padding: 12px 16px max(16px, env(safe-area-inset-bottom));
   pointer-events: none;
 }
-
 .inner {
   pointer-events: auto;
-  display: grid;
-  gap: 1rem;
-  max-width: 52rem;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  max-width: 44rem;
   margin: 0 auto;
-  padding: 1.15rem 1.25rem;
-  background: var(--black);
-  border: 1px solid var(--line);
-  border-left: 3px solid var(--red);
-  box-shadow: var(--overlay-shadow);
+  padding: 13px 16px;
+  background: color-mix(in srgb, var(--panel) 90%, transparent);
+  backdrop-filter: blur(22px);
+  border-radius: 12px;
+  border: 1px solid var(--line-strong);
+  box-shadow: 0 8px 36px #0003, inset 0 1px #ffffff08;
+  animation: rise .35s var(--ease);
 }
-
-.copy {
-  display: grid;
-  gap: 0.45rem;
-}
-
-.title {
-  font-family: var(--font-display);
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--red-hot);
-}
-
-.body {
-  font-size: 0.92rem;
-  line-height: 1.6;
-  color: var(--muted);
-}
-
-.body a {
-  color: var(--text);
-  text-decoration: underline;
-  text-underline-offset: 0.15em;
-}
-
-.body a:hover {
-  color: var(--red-hot);
-}
-
-.btn {
-  justify-self: start;
-  min-height: 2.75rem;
-  padding-inline: 1.25rem;
-  font-size: 0.85rem;
-}
-
-@media (min-width: 720px) {
-  .inner {
-    grid-template-columns: 1fr auto;
-    align-items: center;
-    gap: 1.5rem;
-    padding: 1.25rem 1.5rem;
-  }
-
-  .btn {
-    justify-self: end;
-  }
+.inner > svg { flex: none; color: var(--muted); }
+.body { font: 400 .8rem/1.55 var(--font-price); color: var(--muted); }
+.body a { color: var(--text); text-decoration: underline; text-underline-offset: .15em; white-space: nowrap; }
+.body a:hover { color: var(--accent-hot); }
+.accept { flex: none; font-size: .8rem; font-weight: 700; border-radius: 6px; padding: 10px 18px; background: var(--ink); color: var(--void); }
+.accept:hover { background: var(--muted); }
+@media (max-width: 640px) {
+  .banner { padding-inline: 10px; }
+  .inner { gap: 11px; padding: 13px; }
+  .inner > svg { display: none; }
+  .body { font-size: .76rem; }
+  .accept { padding: 12px; }
 }

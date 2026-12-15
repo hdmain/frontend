@@ -2,16 +2,17 @@
 
 import { isOfferAvailable } from "@/lib/offerAvailability";
 import { useEffect, useState } from "react";
-import { MapPin } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, Cpu, Database, HardDrive, MemoryStick, Network, ShieldCheck, Users, Archive, Video } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import { localePath } from "@/i18n/config";
 import { isGameServerPlan, type Dictionary, type OfferPlan } from "@/i18n/dictionaries";
 import { asset } from "@/lib/basePath";
 import { papiBaseUrl } from "@/lib/currency";
 import { orderUrl } from "@/lib/orderLinks";
-import { offerImage, offerLocation, offerPagePath } from "@/lib/siteNavigation";
+import { navigationCopy, offerImage, offerLocation, offerPagePath } from "@/lib/siteNavigation";
 import { useOptionalCurrency } from "./CurrencyProvider";
-import { Icons } from "./Icons";
+import { CurrencyField } from "./LocaleControls";
+import StartingPrice from "./home/StartingPrice";
 import PaymentMethods from "./PaymentMethods";
 import styles from "./OfferDetail.module.css";
 import LocationFlags from "./LocationFlags";
@@ -99,6 +100,10 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
   const description = plan.slug.startsWith("vps-kvm-") ? plan.description : offer?.description || plan.description;
   const available = isOfferAvailable(plan.slug, offer?.available ?? currencyCtx?.prices[plan.slug]?.available ?? plan.available ?? true);
   const packages = [...(offer?.packages ?? [])].sort((a, b) => Number(isSoldOut(a)) - Number(isSoldOut(b)));
+  const showBackups = packages.some(pkg => pkg.backups > 0);
+  const showDatabases = packages.some(pkg => pkg.databases > 0);
+  const showPorts = plan.slug !== "webhost" && packages.some(pkg => pkg.ports > 0);
+  const showPlayers = packages.some(pkg => pkg.players && pkg.players !== "-");
   const formatRam = (ramGB: number) => {
     if (plan.slug === "vps-nat") {
       return ramGB < 1 ? `${Math.round(ramGB * 1024)} MB` : `${ramGB} GB`;
@@ -127,18 +132,26 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
           aria-hidden
         />
         <div className={`container ${styles.heroInner}`}>
-          <a className={styles.back} href={localePath(locale, plan.slug.startsWith("vps-kvm-") ? "vps" : plan.slug === "vps-nat" ? "nat-vps" : ["dedicated", "torrent-box"].includes(plan.slug) ? "hosting" : "game-servers")}>
-            ← {t.backToOffer}
+          <a className={styles.back} href={localePath(locale, plan.slug.startsWith("vps-kvm-") ? "vps" : plan.slug === "vps-nat" ? "nat-vps" : ["dedicated", "torrent-box", "webhost"].includes(plan.slug) ? "hosting" : "game-servers")}>
+            <ArrowLeft size={16} aria-hidden="true" />{t.backToOffer}
           </a>
           <div className={styles.titleRow}>
             <h1>{title}</h1>
           </div>
           <p className={styles.summary}>{summary}</p>
-          {offerLocation(locale, plan.slug) && <p className={styles.location}><LocationFlags location={plan.slug} locale={locale} /><MapPin size={16} aria-hidden="true" />{offerLocation(locale, plan.slug)}</p>}
+          {offerLocation(locale, plan.slug) && <p className={styles.location}><LocationFlags location={plan.slug} locale={locale} />{offerLocation(locale, plan.slug)}</p>}
         </div>
       </div>}
 
       <div className={`container ${styles.catalog}`}>
+        {(loading || packages.length > 0) && (
+          <div className={styles.catalogHead}>
+            <h2>{navigationCopy[locale].configurations}</h2>
+            <div className={styles.currency}>
+              <CurrencyField label={{ en: "Currency", pl: "Waluta", fr: "Devise", ru: "Валюта", uk: "Валюта" }[locale]} />
+            </div>
+          </div>
+        )}
         {loading ? (
           <p className={styles.loading}>{t.loadingOffer}</p>
         ) : packages.length > 0 ? (
@@ -152,70 +165,68 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
               const soldOut = isSoldOut(pkg);
               const packageAvailable = available && !soldOut;
               return (
-                <article key={pkg.id} className={`${styles.packageCard} ${soldOut ? styles.packageSoldOut : ""}`}>
+                <article key={pkg.id} className={`${styles.packageCard} ${!packageAvailable ? styles.packageSoldOut : ""}`}>
                   <div className={styles.packageHead}>
-                    <h2>{pkg.name}</h2>
+                    <h3>{pkg.name}</h3>
                     {soldOut && <span className={styles.soldOutLabel}>{stockText.sold}</span>}
                     <p>{pkg.tagline}</p>
                   </div>
-                  <div>
-                  {struck && <p className={styles.discount}><del aria-label={stockText.regular}>{struck}</del></p>}
-                  <p className={`${styles.packagePrice} ${struck ? styles.salePrice : ""}`}>
+                  <p className={styles.packagePrice}>
                     <strong>{price}</strong>
                     <span>{t.perMonth}</span>
+                    {struck && <del aria-label={stockText.regular}>{struck}</del>}
                   </p>
-                  </div>
                   <ul className={styles.packageSpecs}>
                     {plan.slug === "torrent-box" && <li>
-                      <span>{{ pl: "Odtwarzacz wideo", en: "Video player", ru: "Видеоплеер", uk: "Відеоплеєр", fr: "Lecteur vidéo" }[locale]}</span>
+                      <span><Video />{{ pl: "Odtwarzacz wideo", en: "Video player", ru: "Видеоплеер", uk: "Відеоплеєр", fr: "Lecteur vidéo" }[locale]}</span>
                       <strong>{(pkg.videoplayer ?? ["plus", "pro", "ultra"].includes(pkg.id)) ? "✓" : "-"}</strong>
                     </li>}
                     <li>
-                      <span>{t.cpu}</span>
+                      <span><Cpu />{t.cpu}</span>
                       <strong>{pkg.vcpu}</strong>
                     </li>
                     <li>
-                      <span>{t.ram}</span>
+                      <span><MemoryStick />{t.ram}</span>
                       <strong>{formatRam(pkg.ram_gb)}</strong>
                     </li>
                     <li>
-                      <span>{t.disk}</span>
+                      <span><HardDrive />{t.disk}</span>
                       <strong>
                         {pkg.disk_gb} GB{plan.slug.startsWith("vps-kvm-") ? " SSD" : isGameServerPlan(plan) ? " NVMe" : ""}
                       </strong>
                     </li>
-                    {pkg.backups > 0 ? (
+                    {showBackups ? (
                       <li>
-                        <span>{t.backups}</span>
-                        <strong>{pkg.backups}</strong>
+                        <span><Archive />{t.backups}</span>
+                        <strong>{pkg.backups || "-"}</strong>
                       </li>
                     ) : null}
-                    {pkg.databases > 0 ? (
+                    {showDatabases ? (
                       <li>
-                        <span>{t.databases}</span>
-                        <strong>{pkg.databases}</strong>
+                        <span><Database />{t.databases}</span>
+                        <strong>{pkg.databases || "-"}</strong>
                       </li>
                     ) : null}
-                    {pkg.ports > 0 ? (
+                    {showPorts ? (
                       <li>
-                        <span>{plan.slug.startsWith("vps-kvm-") ? "IPv4" : plan.slug === "vps-nat" ? t.publicPorts : t.ports}</span>
-                        <strong>{plan.slug.startsWith("vps-kvm-") ? "✓" : pkg.ports}</strong>
+                        <span><Network />{plan.slug.startsWith("vps-kvm-") ? "IPv4" : plan.slug === "vps-nat" ? t.publicPorts : t.ports}</span>
+                        <strong>{pkg.ports > 0 && plan.slug.startsWith("vps-kvm-") ? "✓" : pkg.ports || "-"}</strong>
                       </li>
                     ) : null}
                     <li>
-                      <span>{t.antiddos}</span>
-                      <strong>{pkg.antiddos ? "✓" : "-"}</strong>
+                      <span><ShieldCheck />{t.antiddos}</span>
+                      <strong>{pkg.antiddos ? <Check size={17} aria-label="✓" /> : "-"}</strong>
                     </li>
-                    {pkg.players && pkg.players !== "-" ? (
+                    {showPlayers ? (
                       <li>
-                        <span>{t.players}</span>
-                        <strong>{pkg.players}</strong>
+                        <span><Users />{t.players}</span>
+                        <strong>{pkg.players || "-"}</strong>
                       </li>
                     ) : null}
                   </ul>
                   {packageAvailable ? (
                     <a className={`btn btnPrimary ${styles.buy}`} href={orderHref(pkg.id)}>
-                      {contactOnly ? contactLabel : t.buyPackage} {Icons.arrow}
+                      {contactOnly ? contactLabel : t.buyPackage} <ArrowRight size={16} aria-hidden="true" />
                     </a>
                   ) : (
                     <span className={`btn btnGhost ${styles.buy}`} aria-disabled="true">
@@ -229,9 +240,10 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
         ) : (
           <div className={styles.fallback}>
             <p>{description}</p>
+            {available && <StartingPrice slugs={[plan.slug]} locale={locale} from={t.from} period={t.perMonth} className={styles.packagePrice} />}
             {available ? (
               <a className="btn btnPrimary" href={orderHref()}>
-                {contactOnly ? contactLabel : t.orderNow} {Icons.arrow}
+                {contactOnly ? contactLabel : t.orderNow} <ArrowRight size={16} aria-hidden="true" />
               </a>
             ) : (
               <span className="btn btnGhost" aria-disabled="true">

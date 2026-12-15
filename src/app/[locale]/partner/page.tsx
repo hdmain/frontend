@@ -1,3 +1,4 @@
+import { asset } from "@/lib/basePath";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ArrowUpRight, BadgePercent, Check, ChevronRight, Globe, Megaphone, MessagesSquare, Plus, ShieldCheck, Sparkles } from "lucide-react";
@@ -37,7 +38,7 @@ export default async function PartnerPage({ params }: { params: Promise<{ locale
       <SiteHeader locale={locale} t={dict.nav} path="partner" />
       <main>
         <section className={styles.hero}>
-          <div className={styles.glow} aria-hidden="true" />
+          <div className={styles.glow} style={{ maskImage: `url("${asset("/icon.svg")}")` }} aria-hidden="true" />
           <div className="container">
             <nav className={styles.crumbs} aria-label="Breadcrumb"><a href={localeHref(locale)}>{t.home}</a><ChevronRight size={13} aria-hidden="true" /><span aria-current="page">{t.nav}</span></nav>
             <h1>{t.titleA} <em>{t.titleB}</em></h1>
@@ -78,7 +79,7 @@ export default async function PartnerPage({ params }: { params: Promise<{ locale
             <h2 className="sectionTitle">{t.partnersTitle}</h2>
             <p className="sectionLead">{t.partnersLead}</p>
             <div className={styles.slots}>
-              {[0, 1, 2].map((slot) => <a key={slot} className={styles.slot} href="#apply"><Plus size={24} aria-hidden="true" /><strong>{t.partnerSlot}</strong><span>{t.partnerSlotDesc}</span></a>)}
+              <a className={styles.slot} href="#apply"><Plus size={24} aria-hidden="true" /><strong>{t.partnerSlot}</strong><span>{t.partnerSlotDesc}</span></a>
             </div>
           </div>
         </section>

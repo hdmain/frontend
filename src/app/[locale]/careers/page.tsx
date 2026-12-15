@@ -1,3 +1,4 @@
+import { asset } from "@/lib/basePath";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ArrowUpRight, ChevronRight, Gamepad2, MessagesSquare, Users } from "lucide-react";
@@ -38,7 +39,7 @@ export default async function CareersPage({ params }: { params: Promise<{ locale
       <SiteHeader locale={locale} t={dict.nav} path="careers" />
       <main>
         <section className={styles.hero}>
-          <div className={styles.glow} aria-hidden="true" />
+          <div className={styles.glow} style={{ maskImage: `url("${asset("/icon.svg")}")` }} aria-hidden="true" />
           <div className="container">
             <nav className={styles.crumbs} aria-label="Breadcrumb"><a href={localeHref(locale)}>{t.home}</a><ChevronRight size={13} aria-hidden="true" /><span aria-current="page">{t.nav}</span></nav>
             <h1>{t.titleA} <em>{t.titleB}</em></h1>

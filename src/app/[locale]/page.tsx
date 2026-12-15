@@ -31,17 +31,17 @@ export default async function HomePage({
       <main>
         <Hero t={t.hero} locale={locale} />
         <div className={styles.stack}>
-          <WhyUs t={t.why} />
-          <TechnologyMarquee locale={locale} />
           <HomeProducts locale={locale} />
           <SolutionFinder t={t.advisor} locale={locale} />
+          <TechnologyMarquee locale={locale} />
+          <WhyUs t={t.why} />
           <Protection t={t.protection} />
           <HomeStart locale={locale} />
           <Faq t={t.faq} />
           <HomeCta locale={locale} />
         </div>
       </main>
-      <SiteFooter locale={locale} t={t.footer} />
+      <SiteFooter locale={locale} t={t.footer} hideHelp />
       <Script
         id="faq-jsonld"
         type="application/ld+json"

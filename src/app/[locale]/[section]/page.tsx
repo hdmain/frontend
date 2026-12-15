@@ -26,16 +26,16 @@ export function generateStaticParams() { return siteSections.map((section) => ({
 function pageContent(locale: Locale, section: SiteSection) {
   const t = getDictionary(locale);
   const n = navigationCopy[locale];
-  if (section === "brand-assets") return { ...brandCopy[locale], image: "/media/hero-dc.jpg" };
-  if (section === "contact") return { title: contactCopy[locale].title, lead: contactCopy[locale].lead, image: "/media/hero-dc.jpg" };
-  if (section === "hosting") return { title: serviceNavigationCopy[locale].catalog, lead: serviceNavigationCopy[locale].catalogLead, image: "/media/hero-dc.jpg" };
+  if (section === "brand-assets") return brandCopy[locale];
+  if (section === "contact") return { title: contactCopy[locale].title, lead: contactCopy[locale].lead };
+  if (section === "hosting") return { title: serviceNavigationCopy[locale].catalog, lead: serviceNavigationCopy[locale].catalogLead, image: "/media/server-stack.webp" };
   const plan = t.offer.plans.find((item) => item.slug === (section === "nat-vps" ? "vps-nat" : "vps-kvm-de"))!;
   if (section === "game-servers") return { title: n.games, lead: t.services.items[0].desc, image: "/media/game-servers-hero.webp", points: t.services.items[0].points };
   if (section === "vps") return { title: n.vps, lead: n.vpsDesc, image: "/media/hero-dc.jpg", points: plan.highlights };
   if (section === "nat-vps") return { title: plan.name, lead: plan.description, image: `/offers/${plan.slug}.jpg`, points: plan.highlights };
   if (section === "infrastructure") return { title: n.infrastructure, lead: t.why.lead, image: "/media/atman/waw1-181.jpg" };
-  if (section === "ddos-protection") return { title: t.nav.antiddos, lead: t.protection.lead, image: "/media/hero-dc.jpg" };
-  return { title: n.helpTitle, lead: t.faq.lead, image: "/media/hero-dc.jpg" };
+  if (section === "ddos-protection") return { title: t.nav.antiddos, lead: t.protection.lead, image: "/offers/vps-kvm-nl.webp" };
+  return { title: n.helpTitle, lead: t.faq.lead };
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; section: string }> }): Promise<Metadata> {
@@ -54,7 +54,7 @@ export default async function SectionPage({ params }: { params: Promise<{ locale
   const plan = t.offer.plans.find((item) => item.slug === (section === "nat-vps" ? "vps-nat" : "vps-kvm-de"))!;
   const product = section === "hosting" || section === "game-servers" || section === "nat-vps" || section === "vps";
   const gameOffer = { ...t.offer, title: n.chooseGame, lead: n.gamesDesc, plans: t.offer.plans.filter(isGameServerPlan) };
-  const kvmOffer = { ...t.offer, title: n.vps, lead: n.vpsDesc, plans: t.offer.plans.filter((item) => item.slug.startsWith("vps-kvm-")) };
+  const kvmOffer = { ...t.offer, title: n.configurations, lead: "", plans: t.offer.plans.filter((item) => item.slug.startsWith("vps-kvm-")) };
   const allOffer = {
     ...t.offer,
     title: serviceNavigationCopy[locale].catalog,
@@ -66,7 +66,19 @@ export default async function SectionPage({ params }: { params: Promise<{ locale
     <div className={styles.page}>
       <SiteHeader locale={locale} t={t.nav} path={section} />
       <main>
-        <PageIntro {...content} back={section === "game-servers" ? { href: localeHref(locale, "#services"), label: serviceNavigationCopy[locale].back } : undefined} location={section === "nat-vps" || section === "game-servers" || section === "infrastructure" ? offerLocation(locale, "vps-nat") : product ? serverLocationCopy[locale] : undefined} status={undefined} action={product ? { href: "#offer", label: section === "game-servers" ? n.chooseGame : section === "hosting" ? n.all : n.configurations } : undefined} />
+        <PageIntro
+          {...content}
+          back={section === "game-servers" ? { href: localeHref(locale, "#services"), label: serviceNavigationCopy[locale].back } : undefined}
+          location={
+            section === "nat-vps" || section === "game-servers" || section === "infrastructure"
+              ? offerLocation(locale, "vps-nat")
+              : section === "hosting" ? serverLocationCopy[locale] : undefined
+          }
+          action={product ? {
+            href: "#offer",
+            label: section === "game-servers" ? n.chooseGame : section === "hosting" ? serviceNavigationCopy[locale].viewAll : n.configurations,
+          } : undefined}
+        />
         {section === "hosting" && <Offer locale={locale} t={allOffer} fullCatalog />}
         {section === "contact" && <ContactChannels locale={locale} />}
         {section === "brand-assets" && <BrandAssets locale={locale} />}
@@ -82,7 +94,7 @@ export default async function SectionPage({ params }: { params: Promise<{ locale
         {section === "faq" && <div className={`container ${styles.pageActions}`}><a href="mailto:support@alfahost.eu" className="btn btnPrimary">{t.nav.contact}</a><a href="https://docs.alfahost.eu/" className="btn btnGhost">{t.footer.docs}</a></div>}
         {section === "infrastructure" && <div className={`container ${styles.pageActions}`}><a href={localePath(locale, "ddos-protection")} className="btn btnGhost">{t.nav.antiddos}</a></div>}
       </main>
-      <SiteFooter locale={locale} t={t.footer} />
+      <SiteFooter locale={locale} t={t.footer} hideHelp={section === "contact"} />
     </div>
   );
 }

@@ -1,16 +1,16 @@
-.section { padding: 110px 0; }
-.layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 80px; align-items: start; }
+.section { padding-block: var(--section); border-top: 1px solid var(--line); }
+.layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 7%; align-items: start; }
 .head { max-width: 25rem; }
-.accent { color: var(--accent); }
-.lead { margin-top: 20px; color: var(--muted); font-size: .88rem; line-height: 1.8; }
+.accent { color: var(--dim); }
+.lead { margin-top: 20px; color: var(--muted); font: 1rem/1.65 var(--font-price); }
 .list { border-top: 1px solid var(--line); }
 .item { border-bottom: 1px solid var(--line); }
 .button { display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 24px 0; gap: 20px; text-align: left; }
-.q { font-size: .88rem; font-weight: 600; line-height: 1.6; }
-.mark { display: grid; place-items: center; flex-shrink: 0; color: var(--muted); }
-.open .mark { color: var(--accent); }
+.q { font-size: 1rem; font-weight: 600; line-height: 1.6; }
+.mark { display: grid; place-items: center; flex-shrink: 0; color: var(--muted); transition: color .2s, transform .2s; }
+.open .mark, .button:hover .mark { color: var(--accent); }
 .panel { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows .3s var(--ease), visibility .3s; }
 .open .panel { grid-template-rows: 1fr; visibility: visible; }
-.answer { overflow: hidden; min-height: 0; color: var(--muted); font-size: .83rem; line-height: 1.9; padding-right: 35px; }
-.open .answer { padding-bottom: 24px; }
-@media (max-width: 800px) { .section { padding: 75px 0; } .layout { grid-template-columns: 1fr; gap: 32px; } .head { max-width: 35rem; } }
+.answer { overflow: hidden; min-height: 0; color: var(--muted); font: .97rem/1.75 var(--font-price); margin-right: 28px; transition: margin-bottom .3s var(--ease); }
+.open .answer { margin-bottom: 24px; }
+@media (max-width: 800px) { .layout { grid-template-columns: 1fr; gap: 32px; } .head { max-width: 35rem; } }

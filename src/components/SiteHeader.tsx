@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { BriefcaseBusiness, ChevronDown, Gamepad2, Handshake, LayoutGrid, Server, Network, Building2, ShieldCheck, BookOpen, Mail, CircleHelp, FileText, LockKeyhole, Cookie, ArrowUpRight } from "lucide-react";
+import { BriefcaseBusiness, ChevronDown, Globe, Gamepad2, Handshake, LayoutGrid, Server, Network, Building2, ShieldCheck, BookOpen, Mail, CircleHelp, FileText, LockKeyhole, Cookie, ArrowUpRight } from "lucide-react";
 import { localeHref, localePath, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { legalEntity } from "@/lib/legal";
@@ -46,17 +46,19 @@ export default function SiteHeader({ locale, t, path }: Props) {
 
   const page = (subpath: string) => localePath(locale, subpath);
   const groups = [
-    { id: "products", label: t.offer, sections: [
+    { id: "products", label: n.products, sections: [
       { title: n.products, links: [
         { label: n.games, description: n.gamesDesc, href: page("game-servers"), path: "game-servers", icon: Gamepad2 },
         { label: n.nat, description: n.natDesc, href: page("nat-vps"), path: "nat-vps", icon: Network },
-        { label: "VPS PL", description: "Polska · Intel Xeon · SSD", href: page("offer/vps-kvm-pl"), path: "offer/vps-kvm-pl", icon: Server },
+        { label: n.vps, description: n.vpsDesc, href: page("vps"), path: "vps", icon: Server },
+        { label: "VPS PL", description: "Intel Xeon · SSD", href: page("offer/vps-kvm-pl"), path: "offer/vps-kvm-pl", icon: Server },
         { label: "VPS DE", description: pick(locale, { pl: "Niemcy · AMD EPYC · SSD", en: "Germany · AMD EPYC · SSD", ru: "Германия · AMD EPYC · SSD", uk: "Німеччина · AMD EPYC · SSD", fr: "Allemagne · AMD EPYC · SSD" }), href: page("offer/vps-kvm-de"), path: "offer/vps-kvm-de", icon: Server },
         { label: "VPS NL", description: pick(locale, { pl: "Holandia · Intel i9 · SSD", en: "The Netherlands · Intel i9 · SSD", ru: "Нидерланды · Intel i9 · SSD", uk: "Нідерланди · Intel i9 · SSD", fr: "Pays-Bas · Intel i9 · SSD" }), href: page("offer/vps-kvm-nl"), path: "offer/vps-kvm-nl", icon: Server },
         { label: pick(locale, { pl: "Serwery dedykowane", en: "Dedicated servers", ru: "Выделенные серверы", uk: "Виділені сервери", fr: "Serveurs dédiés" }), description: "Ryzen / Xeon", href: page("offer/dedicated"), path: "offer/dedicated", icon: Server },
+        { label: pick(locale, { pl: "Webhosting", en: "Web hosting", ru: "Веб-хостинг", uk: "Вебхостинг", fr: "Hébergement web" }), description: pick(locale, { pl: "PHP, Node.js, Python · SSL", en: "PHP, Node.js, Python · SSL", ru: "PHP, Node.js, Python · SSL", uk: "PHP, Node.js, Python · SSL", fr: "PHP, Node.js, Python · SSL" }), href: page("offer/webhost"), path: "offer/webhost", icon: Globe },
         { label: pick(locale, { pl: "Aplikacje na VPS", en: "Apps on VPS", ru: "Приложения на VPS", uk: "Застосунки на VPS", fr: "Applications sur VPS" }), description: pick(locale, { pl: "Immich, OpenClaw, n8n i 17 innych", en: "Immich, OpenClaw, n8n and 17 more", ru: "Immich, OpenClaw, n8n и ещё 17", uk: "Immich, OpenClaw, n8n і ще 17", fr: "Immich, OpenClaw, n8n et 17 autres" }), href: page("self-hosted"), path: "self-hosted", icon: LayoutGrid },
       ] },
-    ], footer: { label: n.all, href: page("hosting"), path: "hosting" } },
+    ], footer: { label: n.allDesc, href: page("hosting"), path: "hosting" } },
     { id: "about", label: n.about, sections: [
       { title: n.infrastructure, links: [
         { label: n.infrastructure, description: n.infrastructureDesc, href: page("infrastructure"), path: "infrastructure", icon: Building2 },
@@ -88,17 +90,19 @@ export default function SiteHeader({ locale, t, path }: Props) {
     }}>
       <div className={`container ${styles.inner}`}>
         <Link href={localeHref(locale)} className={styles.brand} onClick={close}>
-          <WolfMark className={styles.mark} /><span className={styles.word}>AlfaHost<span>.eu</span></span>
+          <WolfMark className={styles.mark} /><span className={styles.word}>ALFA<span>HOST</span></span>
         </Link>
         <nav id="site-navigation" className={`${styles.navigation} ${open ? styles.navigationOpen : ""}`} aria-label={n.navigation}>
           <Link href={localeHref(locale)} className={styles.link} aria-current={!path ? "page" : undefined} onClick={close}>{t.home}</Link>
           {groups.map((group) => {
             const expanded = activeMenu === group.id;
+            const current = group.sections.some(section => section.links.some(item => item.path === path))
+              || (group.id === "products" && (path === "hosting" || path?.startsWith("offer/") || path?.startsWith("self-hosted/")));
             return (
-              <div key={group.id} className={styles.dropdown} onBlur={(event) => {
+              <div key={group.id} data-menu={group.id} className={styles.dropdown} onBlur={(event) => {
                 if (!event.currentTarget.contains(event.relatedTarget as Node) && activeMenu === group.id) setActiveMenu(null);
               }}>
-                <button type="button" className={`${styles.trigger} ${expanded ? styles.triggerOpen : ""}`} aria-expanded={expanded} aria-controls={`navigation-${group.id}`} onClick={(event) => {
+                <button type="button" className={`${styles.trigger} ${expanded ? styles.triggerOpen : ""}`} data-active={current} aria-expanded={expanded} aria-controls={`navigation-${group.id}`} onClick={(event) => {
                   trigger.current = event.currentTarget;
                   setActiveMenu(expanded ? null : group.id);
                 }} onKeyDown={(event) => {
@@ -137,13 +141,23 @@ export default function SiteHeader({ locale, t, path }: Props) {
               </div>
             );
           })}
-          <div className={styles.mobileMeta}><LocaleControls locale={locale} languageLabel={t.language} currencyLabel={t.currency} path={path} /><a href={legalEntity.panel} className={styles.panel}>{t.panel}</a></div>
+          <div className={styles.mobileMeta}>
+            <LocaleControls locale={locale} languageLabel={t.language} currencyLabel={t.currency} path={path} />
+            <ThemeToggle locale={locale} />
+            <a href={legalEntity.panel} className={styles.panel}>{t.panel}</a>
+          </div>
         </nav>
         <div className={styles.actions}>
           <div className={styles.desktopLocale}><LocaleControls locale={locale} languageLabel={t.language} currencyLabel={t.currency} path={path} /></div>
           <ThemeToggle locale={locale} />
           <a href={legalEntity.panel} className={styles.panel}>{t.panel}<ArrowUpRight size={14} aria-hidden="true" /></a>
-          <button ref={burger} type="button" className={styles.burger} aria-label={open ? t.closeMenu : t.openMenu} aria-expanded={open} aria-controls="site-navigation" onClick={() => { setOpen(!open); setActiveMenu(null); }}>{open ? Icons.close : Icons.menu}</button>
+          <button ref={burger} type="button" className={styles.burger} aria-label={open ? t.closeMenu : t.openMenu} aria-expanded={open} aria-controls="site-navigation" onClick={(event) => {
+            setOpen(!open);
+            setActiveMenu(null);
+            if (!open && event.detail === 0) {
+              requestAnimationFrame(() => header.current?.querySelector<HTMLElement>("nav a")?.focus());
+            }
+          }}>{open ? Icons.close : Icons.menu}</button>
         </div>
       </div>
     </header>

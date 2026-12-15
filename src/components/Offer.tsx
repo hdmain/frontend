@@ -1,7 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { Search } from "lucide-react";
+import Image from "next/image";
+import { HardDrive, MemoryStick, Search } from "lucide-react";
 import { localePath, type Locale } from "@/i18n/config";
 import { isGameServerPlan, type Dictionary } from "@/i18n/dictionaries";
 import { asset } from "@/lib/basePath";
@@ -19,6 +20,7 @@ import { Icons } from "./Icons";
 import styles from "./Offer.module.css";
 import LocationFlags from "./LocationFlags";
 import PromoAmount from "@/components/PromoAmount";
+import { CatalogueCurrency } from "./home/StartingPrice";
 
 type Props = {
   locale: Locale;
@@ -58,9 +60,9 @@ export default function Offer({ locale, t, headingLevel: Heading = "h2", fullCat
   return (
     <section className={styles.section} id="offer">
       <div className="container">
-        <header className={styles.head}>
+        <header className={fullCatalog ? "sr-only" : styles.head}>
           <Heading className="sectionTitle">{t.title}</Heading>
-          <p className="sectionLead">{t.lead}</p>
+          {t.lead && <p className="sectionLead">{t.lead}</p>}
         </header>
 
         {showCatalogTools && (
@@ -78,6 +80,7 @@ export default function Offer({ locale, t, headingLevel: Heading = "h2", fullCat
                   placeholder={fullCatalog ? t.catalog.productSearchPlaceholder : t.catalog.searchPlaceholder}
                 />
               </label>
+              <p className={styles.results} aria-live="polite">{resultText}</p>
               <div className={styles.filters} role="group" aria-label={t.catalog.filtersLabel}>
                 {filters.map((key) => (
                   <button
@@ -92,10 +95,10 @@ export default function Offer({ locale, t, headingLevel: Heading = "h2", fullCat
                 ))}
               </div>
             </div>
-            <p className={styles.results} aria-live="polite">{resultText}</p>
           </div>
         )}
 
+        <CatalogueCurrency locale={locale} />
         <ul className={styles.grid}>
           {plans.map(({ plan, available, amount }) => {
             const href = localePath(locale, offerPagePath(plan.slug));
@@ -105,27 +108,23 @@ export default function Offer({ locale, t, headingLevel: Heading = "h2", fullCat
                   href={href}
                   className={`${styles.card} ${!available ? styles.cardOff : ""}`}
                 >
-                  <span
-                    className={styles.media}
-                    style={{
-                      backgroundImage: `url(${asset(offerImage(plan.slug, plan.category))})`,
-                    }}
-                    aria-hidden
-                  />
+                  <span className={styles.media}>
+                    <Image src={asset(offerImage(plan.slug, plan.category))} alt="" fill sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 33vw" />
+                    <span className={available ? styles.on : styles.off}>
+                      {available ? t.available : t.unavailable}
+                    </span>
+                  </span>
                   <span className={styles.body}>
                     <span className={styles.top}>
                       <strong><LocationFlags location={plan.slug} locale={locale} /> {plan.name}</strong>
-                      <span className={available ? styles.on : styles.off}>
-                        {available ? t.available : t.unavailable}
-                      </span>
                     </span>
                     <span className={styles.summary}>{plan.summary}</span>
                     <span className={styles.meta}>
                       <span>
-                        {t.ram} · {plan.ram}
+                        <MemoryStick size={16} aria-hidden="true" />{t.ram} · {plan.ram}
                       </span>
                       <span>
-                        {t.disk} · {plan.disk}
+                        <HardDrive size={15} aria-hidden="true" />{t.disk} · {plan.disk}
                       </span>
                     </span>
                     <span className={styles.foot}>

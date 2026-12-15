@@ -38,7 +38,7 @@ export async function generateMetadata({
   const locale = raw as Locale;
   const subpath = `offer/${slug}`;
   const name = slug.startsWith("vps-kvm-") ? "VPS KVM" : plan.name;
-  const title = slug === "torrent-box" ? torrentCopy[locale].title : `${name} hosting - AlfaHost`;
+  const title = slug === "torrent-box" ? torrentCopy[locale].title : /hosting/i.test(name) ? `${name} - AlfaHost` : `${name} hosting - AlfaHost`;
   const description = slug === "torrent-box" ? torrentCopy[locale].description : plan.summary;
   return {
     title,

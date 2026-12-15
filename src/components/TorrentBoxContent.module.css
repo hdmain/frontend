@@ -1,12 +1,15 @@
-.section { padding-block: 56px 88px; }
+.section { padding-block: 56px var(--section); border-top: 1px solid var(--line); }
 .intro { max-width: 78ch; color: var(--muted); line-height: 1.85; }
 .grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 32px; padding-block: 40px; }
+.grid article { border-top: 1px solid var(--line); padding-top: 24px; }
 .grid h3 { font-size: 1.1rem; margin-bottom: 14px; }
-.grid p, .faq p { color: var(--muted); font-size: .9rem; line-height: 1.8; }
-.faq { max-width: 880px; }
+.grid p, .faq p { color: var(--muted); font: 1rem/1.7 var(--font-price); }
+.faq { max-width: 880px; padding-top: 30px; }
 .faq h2 { font-family: var(--font-display); font-size: 1.8rem; margin-bottom: 24px; }
 .faq details { border-top: 1px solid var(--line); padding-block: 20px; }
-.faq summary { cursor: pointer; font-weight: 600; }
+.faq summary { cursor: pointer; font-weight: 600; display: flex; justify-content: space-between; gap: 20px; }
+.faq summary::after { content: "+"; color: var(--dim); font-size: 20px; }
+.faq details[open] summary::after { content: "−"; color: var(--accent-hot); }
 .faq summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
 .faq p { margin-top: 16px; }
 .actions { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 32px; }

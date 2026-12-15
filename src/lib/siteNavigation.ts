@@ -18,13 +18,13 @@ export const serverLocationCopy: Record<Locale, string> = {
 };
 export function offerImage(slug: string, _category?: string) {
   if (slug === "vps-kvm-pl") return "/offers/vps.jpg";
-  if (slug === "torrent-box") return "/offers/torrent-box.webp";
+  if (slug === "torrent-box" || slug === "webhost") return `/offers/${slug}.webp`;
   if (slug === "vps-kvm-de" || slug === "vps-kvm-nl") return `/offers/${slug}.webp`;
   return `/offers/${slug}.jpg`;
 }
 export function offerLocation(locale: Locale, slug: string) {
   const poland: Record<Locale, string> = { pl: "Polska", en: "Poland", ru: "Польша", uk: "Польща", fr: "Pologne" };
-  if (slug === "torrent-box" || slug === "vps-kvm-pl") return poland[locale];
+  if (slug === "torrent-box" || slug === "webhost" || slug === "vps-kvm-pl") return poland[locale];
   const country: Record<Locale, string> = slug === "vps-kvm-de" ? { pl: "Frankfurt, Niemcy", en: "Frankfurt, Germany", ru: "Франкфурт, Германия", uk: "Франкфурт, Німеччина", fr: "Francfort, Allemagne" }
     : slug === "vps-kvm-nl" ? { pl: "Holandia", en: "The Netherlands", ru: "Нидерланды", uk: "Нідерланди", fr: "Pays-Bas" }
     : slug === "dedicated" ? { pl: "Unia Europejska", en: "European Union", ru: "Европейский союз", uk: "Європейський Союз", fr: "Union européenne" }

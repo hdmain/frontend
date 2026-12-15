@@ -1,16 +1,40 @@
-.hero { position: relative; isolation: isolate; overflow: hidden; padding: 90px 0 85px; background: var(--void); border-bottom: 1px solid var(--line); }
-.media { position: absolute; inset: 0; z-index: -1; }
-.media img { object-fit: cover; object-position: 65% 50%; filter: saturate(.5); }
-.media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--void) 10%, color-mix(in srgb, var(--void) 93%, transparent) 45%, color-mix(in srgb, var(--void) 45%, transparent)), linear-gradient(0deg, var(--void), transparent 65%); }
-.inner h1 { max-width: 17ch; font-family: var(--font-display); font-size: clamp(2.5rem, 6vw, 4.75rem); line-height: 1.08; letter-spacing: -.035em; text-wrap: balance; }
-.inner > p { max-width: 52ch; margin-top: 25px; color: var(--muted); font-size: 1rem; line-height: 1.85; }
-.inner ul { display: flex; flex-wrap: wrap; gap: 14px 24px; max-width: 650px; margin-top: 28px; }
-.inner li { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: .8rem; }
-.inner li svg { color: var(--accent); flex-shrink: 0; }
-.inner > a { margin-top: 32px; }
-.inner .back { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 25px; color: var(--muted); font-size: .8rem; transition: color .2s; }
-.back:hover { color: var(--accent); }
-.inner .status { display: inline-flex; padding: 8px 12px; border: 1px solid var(--line-strong); border-radius: 6px; color: var(--accent); font-size: .8rem; margin-top: 18px; }
-.inner .location { display: flex; align-items: flex-start; gap: 8px; font-size: .8rem; margin-top: 18px; color: var(--ink); }
-.location svg { margin-top: 4px; flex-shrink: 0; color: var(--accent); }
-@media (max-width: 600px) { .hero { padding: 60px 0; } .media::after { background: color-mix(in srgb, var(--void) 92%, transparent); } }
+.hero {
+  isolation: isolate;
+  position: relative;
+  overflow: hidden;
+  padding-block: clamp(52px,5vw,76px);
+  background: #080809;
+  color: #fafafa;
+  border-bottom: 1px solid var(--line);
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 80% 130%, #500f19,transparent 58%), radial-gradient(#ffffff25 1px, transparent 1px) center / 16px 16px;
+  mask-image: linear-gradient(90deg, transparent 28%, black 92%);
+  z-index: -2;
+}
+.brand { position: absolute; z-index: -1; width: clamp(280px,29vw,420px); right: max(8%,(100vw - 1060px) / 2); top: 50%; transform: translateY(-45%); color: #ff273b; opacity: .4; }
+.media { position: absolute; inset: 0 0 0 35%; z-index: -1; background: #080809; }
+.media img { object-fit: cover; object-position: center; }
+.media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #080809, #080809cf 25%, #08080912 75%), linear-gradient(0deg,#08080995,transparent 65%); }
+.inner h1 { max-width: 62%; font-size: clamp(2.4rem, 5vw, 4.25rem); font-weight: 600; line-height: 1.08; letter-spacing: -.05em; text-wrap: balance; }
+.inner > p { max-width: min(53%,55ch); margin-top: 18px; color: #c0c0c8; font: 1.1rem/1.6 var(--font-price); text-wrap: pretty; }
+.inner ul { display: flex; flex-wrap: wrap; gap: 12px 20px; max-width: min(59%, 650px); margin-top: 24px; }
+.inner li { display: flex; align-items: center; gap: 7px; color: #d3d3da; font-size: .82rem; }
+.inner li svg { color: #ff424e; flex-shrink: 0; }
+.inner > a { margin-top: 28px; }
+.inner .back { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 25px; color: #bbbbc3; font-size: .84rem; transition: color .2s; }
+.back:hover { color: white; }
+.inner .status { display: inline-flex; padding: 8px 12px; border: 1px solid #ffffff44; border-radius: 6px; color: #ff6268; font-size: .8rem; margin-top: 18px; }
+.inner .location { display: flex; align-items: flex-start; gap: 8px; font-size: .9rem; margin-top: 16px; color: #eee; }
+.location svg { margin-top: 3px; flex-shrink: 0; color: #ff424e; }
+@media (max-width: 760px) {
+  .hero { padding-block: 42px; }
+  .inner h1, .inner > p, .inner ul { max-width: 100%; }
+  .inner > p { font-size: 1rem; }
+  .media { inset: 0; opacity: .48; }
+  .media::after { background: linear-gradient(85deg, #080809eb, #08080955), linear-gradient(0deg,#080809,transparent); }
+  .brand { opacity: .16; right: -15%; }
+}

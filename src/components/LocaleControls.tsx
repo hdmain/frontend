@@ -1,6 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
+import { Globe2, ChevronDown } from "lucide-react";
 import {
   localeNames,
   localePath,
@@ -25,12 +26,12 @@ export default function LocaleControls({
   path,
 }: Props) {
   const router = useRouter();
-  const { currency, setCurrency } = useCurrency();
 
   return (
     <div className={styles.row}>
       <label className={styles.field}>
         <span className="sr-only">{languageLabel}</span>
+        <Globe2 size={16} aria-hidden="true" />
         <select
           className={styles.select}
           aria-label={languageLabel}
@@ -47,23 +48,32 @@ export default function LocaleControls({
             </option>
           ))}
         </select>
+        <ChevronDown size={12} aria-hidden="true" />
       </label>
 
-      <label className={styles.field}>
-        <span className="sr-only">{currencyLabel}</span>
-        <select
-          className={styles.select}
-          aria-label={currencyLabel}
-          value={currency}
-          onChange={(e) => setCurrency(e.target.value as Currency)}
-        >
-          {currencies.map((code) => (
-            <option key={code} value={code}>
-              {currencyLabels[code]}
-            </option>
-          ))}
-        </select>
-      </label>
+      <CurrencyField label={currencyLabel} />
     </div>
+  );
+}
+
+export function CurrencyField({ label }: { label: string }) {
+  const { currency, setCurrency } = useCurrency();
+  return (
+    <label className={styles.field}>
+      <span className="sr-only">{label}</span>
+      <select
+        className={styles.select}
+        aria-label={label}
+        value={currency}
+        onChange={(e) => setCurrency(e.target.value as Currency)}
+      >
+        {currencies.map((code) => (
+          <option key={code} value={code}>
+            {currencyLabels[code]}
+          </option>
+        ))}
+      </select>
+      <ChevronDown size={12} aria-hidden="true" />
+    </label>
   );
 }

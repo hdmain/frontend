@@ -15,12 +15,11 @@ export default function ComingSoonContent({ locale, t }: Props) {
         <header className={styles.head}>
           <span className="eyebrow">{t.eyebrow}</span>
           <h1 className={styles.title}>{t.title}</h1>
+          <div className={styles.intro}>
+            <p className={styles.lead}>{t.lead}</p>
+            <p className={styles.body}>{t.body}</p>
+          </div>
         </header>
-
-        <div className={styles.intro}>
-          <p className={styles.lead}>{t.lead}</p>
-          <p className={styles.body}>{t.body}</p>
-        </div>
 
         <WaitlistForm locale={locale} t={t.waitlist} />
       </div>

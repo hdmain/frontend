@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import type { Locale } from "@/i18n/config";
-import { localePath } from "@/i18n/config";
+import PrivacyConsentText from "./PrivacyConsentText";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { capEndpoint } from "@/lib/cap";
 import { isValidEmail } from "@/lib/email";
@@ -13,14 +13,6 @@ type Props = {
   locale: Locale;
   t: Dictionary["comingSoon"]["waitlist"];
 };
-
-function privacyLabel(locale: Locale): string {
-  if (locale === "pl") return "Polityka prywatności";
-  if (locale === "ru") return "Политика конфиденциальности";
-  if (locale === "uk") return "Політика конфіденційності";
-  if (locale === "fr") return "Politique de confidentialité";
-  return "Privacy Policy";
-}
 
 export default function WaitlistForm({ locale, t }: Props) {
   const [widgetKey, setWidgetKey] = useState(0);
@@ -158,10 +150,7 @@ export default function WaitlistForm({ locale, t }: Props) {
             disabled={status === "loading"}
             required
           />
-          <span>
-            {t.consentLabel}{" "}
-            <a href={localePath(locale, "privacy")}>{privacyLabel(locale)}</a>
-          </span>
+          <PrivacyConsentText locale={locale} text={t.consentLabel} />
         </label>
 
         <button

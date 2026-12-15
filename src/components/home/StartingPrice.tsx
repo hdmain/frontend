@@ -7,6 +7,25 @@ import { numericPrice } from "@/lib/prices";
 import PromoAmount from "@/components/PromoAmount";
 import { useOptionalCurrency } from "../CurrencyProvider";
 
+const switchLabel = {
+  en: "Show catalogue prices in PLN",
+  pl: "Pokaż ceny katalogowe w PLN",
+  fr: "Afficher les prix du catalogue en PLN",
+  ru: "Показать цены каталога в PLN",
+  uk: "Показати ціни каталогу в PLN",
+};
+
+/** Leave currency changes to the visitor if live conversions are unavailable. */
+export function CatalogueCurrency({ locale }: { locale: Locale }) {
+  const context = useOptionalCurrency();
+  if (!context?.ready || context.currency === "PLN" || Object.keys(context.prices).length) return null;
+  return (
+    <button type="button" className="btn btnGhost" onClick={() => context.setCurrency("PLN")}>
+      {switchLabel[locale]}
+    </button>
+  );
+}
+
 /** Lowest live price among slugs; PLN snapshot until live prices load. */
 export default function StartingPrice({ slugs, locale, from, period, className }: { slugs: string[]; locale: Locale; from: string; period: string; className?: string }) {
   const currency = useOptionalCurrency();

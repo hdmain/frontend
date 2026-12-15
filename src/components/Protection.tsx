@@ -11,7 +11,8 @@ export default function Protection({ t }: Props) {
       <div className={`container ${styles.wrap}`}>
         <header className={styles.head}>
           <div className={styles.shield}>
-            <Image src={asset("/media/pletx-icon.png")} alt="PletX" width={52} height={67} className={styles.logo} />
+            <Image src={asset("/media/pletx-icon.png")} alt="" width={52} height={67} className={styles.logo} />
+            <span>{t.eyebrow}</span>
           </div>
           <h2 className="sectionTitle">{t.title}</h2>
           <p className="sectionLead">{t.lead}</p>

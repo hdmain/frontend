@@ -50,6 +50,10 @@ VPS KVM Niemcy i Holandia mają wstrzymane zamówienia, więc ich przyciski są 
 | `torrent-box-plus` | https://cp.alfahost.eu/?torrent-box-plus | Torrent Box (`torrent-box`) | Plus (`plus`) | 17.99 zł |
 | `torrent-box-pro` | https://cp.alfahost.eu/?torrent-box-pro | Torrent Box (`torrent-box`) | Pro (`pro`) | 34.99 zł |
 | `torrent-box-ultra` | https://cp.alfahost.eu/?torrent-box-ultra | Torrent Box (`torrent-box`) | Ultra (`ultra`) | 59.99 zł |
+| `webhost-starter` | https://cp.alfahost.eu/?webhost-starter | Webhosting (`webhost`) | Starter (`starter`) | 4.99 zł |
+| `webhost-plus` | https://cp.alfahost.eu/?webhost-plus | Webhosting (`webhost`) | Plus (`plus`) | 11.99 zł |
+| `webhost-pro` | https://cp.alfahost.eu/?webhost-pro | Webhosting (`webhost`) | Pro (`pro`) | 24.99 zł |
+| `webhost-ultra` | https://cp.alfahost.eu/?webhost-ultra | Webhosting (`webhost`) | Ultra (`ultra`) | 46.99 zł |
 | `minecraft-iron` | https://cp.alfahost.eu/?minecraft-iron | Minecraft (`minecraft`) | Iron (`iron`) | 4 zł |
 | `minecraft-silver` | https://cp.alfahost.eu/?minecraft-silver | Minecraft (`minecraft`) | Silver (`silver`) | 15 zł |
 | `minecraft-gold` | https://cp.alfahost.eu/?minecraft-gold | Minecraft (`minecraft`) | Gold (`gold`) | 22 zł |

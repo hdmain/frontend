@@ -136,6 +136,7 @@ const catalogFilterBySlug: Record<string, Exclude<CatalogFilter, "all">> = {
   "vps-kvm-de": "vps",
   "vps-kvm-nl": "vps",
   "torrent-box": "apps",
+  webhost: "apps",
   dedicated: "dedicated",
 };
 
@@ -145,7 +146,7 @@ export function gameCatalogFilter(slug: string): Exclude<CatalogFilter, "all"> {
 
 export function matchesGameCatalogFilter(slug: string, filter: CatalogFilter): boolean {
   if (filter === "all") return true;
-  if (filter === "apps") return slug === "torrent-box" || slug === "discord";
+  if (filter === "apps") return slug === "torrent-box" || slug === "discord" || slug === "webhost";
   if (filter === "vps") return slug.startsWith("vps-");
   if (filter === "dedicated") return slug === "dedicated";
   return gameCatalogFilter(slug) === filter;
@@ -196,7 +197,8 @@ const popularityRank: Record<string, number> = {
   "vps-kvm-de": 101,
   "vps-kvm-nl": 102,
   "vps-nat": 103,
-  "torrent-box": 104,
+  webhost: 104,
+  "torrent-box": 104.5,
   dedicated: 105,
 };
 

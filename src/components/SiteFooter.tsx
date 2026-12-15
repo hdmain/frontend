@@ -23,6 +23,7 @@ const copy = {
     support: "Pomoc",
     status: "Status usług",
     dedicated: "Serwery dedykowane",
+    webhost: "Webhosting",
     apps: "Aplikacje na VPS",
     partner: "Program partnerski",
     careers: "Kariera",
@@ -31,8 +32,8 @@ const copy = {
     status2: "Status sieci",
   },
   en: {
-    helpTitle: "Got a question? We reply.",
-    helpText: "Write to support@alfahost.eu, on Discord or via Telegram. A person answers, not a script.",
+    helpTitle: "Need help choosing a plan?",
+    helpText: "Talk to our team at support@alfahost.eu, on Discord or via Telegram.",
     helpContact: "Contact",
     helpDiscord: "Message us on Discord",
     taglineA: "EU servers,",
@@ -40,6 +41,7 @@ const copy = {
     support: "Support",
     status: "Service status",
     dedicated: "Dedicated servers",
+    webhost: "Web hosting",
     apps: "Apps on VPS",
     partner: "Partner program",
     careers: "Careers",
@@ -57,6 +59,7 @@ const copy = {
     support: "Поддержка",
     status: "Статус сервисов",
     dedicated: "Выделенные серверы",
+    webhost: "Веб-хостинг",
     apps: "Приложения на VPS",
     partner: "Партнёрская программа",
     careers: "Карьера",
@@ -74,6 +77,7 @@ const copy = {
     support: "Підтримка",
     status: "Статус сервісів",
     dedicated: "Виділені сервери",
+    webhost: "Вебхостинг",
     apps: "Застосунки на VPS",
     partner: "Партнерська програма",
     careers: "Кар’єра",
@@ -91,6 +95,7 @@ const copy = {
     support: "Support",
     status: "État des services",
     dedicated: "Serveurs dédiés",
+    webhost: "Hébergement web",
     apps: "Applications sur VPS",
     partner: "Programme partenaire",
     careers: "Carrières",
@@ -103,9 +108,10 @@ const copy = {
 type Props = {
   locale: Locale;
   t: Dictionary["footer"];
+  hideHelp?: boolean;
 };
 
-export default function SiteFooter({ locale, t }: Props) {
+export default function SiteFooter({ locale, t, hideHelp }: Props) {
   const c = copy[locale];
   const groups = [
     {
@@ -115,6 +121,7 @@ export default function SiteFooter({ locale, t }: Props) {
         { label: t.vps, href: localePath(locale, "vps") },
         { label: "VPS NAT", href: localePath(locale, "nat-vps") },
         { label: c.dedicated, href: localePath(locale, "offer/dedicated") },
+        { label: c.webhost, href: localePath(locale, "offer/webhost") },
         { label: "Torrent Box", href: localePath(locale, "offer/torrent-box") },
         { label: t.antiddos, href: localePath(locale, "ddos-protection") },
         { label: c.apps, href: localePath(locale, "self-hosted") },
@@ -152,11 +159,9 @@ export default function SiteFooter({ locale, t }: Props) {
   return (
     <footer className={styles.footer} id="contact">
       <div className="container">
-        <div className={styles.help}>
+        {!hideHelp && <div className={styles.help}>
           <div className={styles.helpIcons} aria-hidden="true">
-            <span><Mail size={16} /></span>
-            <span>{Icons.discord}</span>
-            <span><Headset size={16} /></span>
+            <Headset />
           </div>
           <div className={styles.helpCopy}>
             <strong>{c.helpTitle}</strong>
@@ -166,13 +171,13 @@ export default function SiteFooter({ locale, t }: Props) {
             <a className="btn btnGhost" href={localePath(locale, "contact")}>{c.helpContact}</a>
             <a className="btn btnPrimary" href={DISCORD_URL} target="_blank" rel="noopener noreferrer">{c.helpDiscord}<ArrowRight size={16} aria-hidden="true" /></a>
           </div>
-        </div>
+        </div>}
 
         <div className={styles.inner}>
           <div className={styles.brandCol}>
             <a href={localeHref(locale)} className={styles.brand}>
               <WolfMark className={styles.mark} />
-              <span className={styles.word}>AlfaHost<span>.eu</span></span>
+              <span className={styles.word}>ALFA<span>HOST</span></span>
             </a>
             <p className={styles.tagline}>{c.taglineA}<br /><span>{c.taglineB}</span></p>
             <ul className={styles.social}>
