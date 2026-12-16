@@ -127,7 +127,7 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
     <section className={styles.section} id="offer">
       {showHero && <div className={styles.hero}>
         <div
-          className={styles.heroMedia}
+          className={`${styles.heroMedia} ${plan.slug === "discord" ? styles.discord : ""}`}
           style={{ backgroundImage: `url(${bg})` }}
           aria-hidden
         />

@@ -46,6 +46,14 @@
   filter: saturate(.78);
   transition: transform .75s var(--ease), filter .35s;
 }
+.discord .productImage {
+  max-height: min(60%, 175px);
+  object-position: 39% 47%;
+  mask-image: linear-gradient(black 68%, transparent);
+}
+@media (max-width: 360px) {
+  .discord .productImage { max-height: 47%; }
+}
 .product::before {
   content: "";
   position: absolute;

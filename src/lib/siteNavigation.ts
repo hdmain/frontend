@@ -18,7 +18,7 @@ export const serverLocationCopy: Record<Locale, string> = {
 };
 export function offerImage(slug: string, _category?: string) {
   if (slug === "vps-kvm-pl") return "/offers/vps.jpg";
-  if (slug === "torrent-box" || slug === "webhost") return `/offers/${slug}.webp`;
+  if (slug === "torrent-box" || slug === "webhost" || slug === "discord") return `/offers/${slug}.webp`;
   if (slug === "vps-kvm-de" || slug === "vps-kvm-nl") return `/offers/${slug}.webp`;
   return `/offers/${slug}.jpg`;
 }

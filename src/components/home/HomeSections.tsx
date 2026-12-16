@@ -23,7 +23,7 @@ export function HomeProducts({ locale }: { locale: Locale }) {
     { ...c.products.nat, image: "/offers/vps-nat.jpg", layout: styles.vps, href: "nat-vps", slugs: ["vps-nat"] },
     { ...c.products.dedicated, image: "/offers/dedicated.jpg", layout: styles.compact, href: "offer/dedicated", slugs: ["dedicated"] },
     { ...c.products.webhost, image: "/offers/webhost.webp", layout: styles.compact, href: "offer/webhost", slugs: ["webhost"] },
-    { ...c.products.discord, image: "/offers/discord.jpg", layout: styles.compact, href: "offer/discord", slugs: ["discord"] },
+    { ...c.products.discord, image: "/offers/discord.webp", layout: `${styles.compact} ${styles.discord}`, href: "offer/discord", slugs: ["discord"] },
     { ...c.products.torrent, image: "/offers/torrent-box.webp", layout: styles.compact, href: "offer/torrent-box", slugs: ["torrent-box"] },
   ];
 

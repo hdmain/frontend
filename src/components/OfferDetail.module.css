@@ -1,6 +1,7 @@
 .section { background: var(--void); padding-bottom: 3rem; }
 .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); padding-block: clamp(42px,4.4vw,70px); background: #080809; color: #fafafa; }
 .heroMedia { position: absolute; inset: 0 0 0 27%; background: center / cover no-repeat; pointer-events: none; }
+.heroMedia.discord { background-position: 50% 42%; }
 .heroMedia::after {
   content: "";
   position: absolute;
@@ -71,6 +72,7 @@
 }
 @media (max-width: 760px) {
   .heroMedia { inset: 0; opacity: .6; }
+  .heroMedia.discord { inset: 0 0 28% 27%; mask-image: linear-gradient(black 64%, transparent); }
   .heroInner { grid-template-columns: 1fr; }
   .otherGrid { grid-template-columns: 1fr; }
   .packageCard { padding: 23px; }
