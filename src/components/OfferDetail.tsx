@@ -102,7 +102,7 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
   const packages = [...(offer?.packages ?? [])].sort((a, b) => Number(isSoldOut(a)) - Number(isSoldOut(b)));
   const showBackups = packages.some(pkg => pkg.backups > 0);
   const showDatabases = packages.some(pkg => pkg.databases > 0);
-  const showPorts = plan.slug !== "webhost" && packages.some(pkg => pkg.ports > 0);
+  const showPorts = !["webhost", "discord"].includes(plan.slug) && packages.some(pkg => pkg.ports > 0);
   const showPlayers = packages.some(pkg => pkg.players && pkg.players !== "-");
   const formatRam = (ramGB: number) => {
     if (plan.slug === "vps-nat") {

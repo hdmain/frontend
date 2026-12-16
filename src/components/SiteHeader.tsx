@@ -50,7 +50,6 @@ export default function SiteHeader({ locale, t, path }: Props) {
       { title: n.products, links: [
         { label: n.games, description: n.gamesDesc, href: page("game-servers"), path: "game-servers", icon: Gamepad2 },
         { label: n.nat, description: n.natDesc, href: page("nat-vps"), path: "nat-vps", icon: Network },
-        { label: n.vps, description: n.vpsDesc, href: page("vps"), path: "vps", icon: Server },
         { label: "VPS PL", description: "Intel Xeon · SSD", href: page("offer/vps-kvm-pl"), path: "offer/vps-kvm-pl", icon: Server },
         { label: "VPS DE", description: pick(locale, { pl: "Niemcy · AMD EPYC · SSD", en: "Germany · AMD EPYC · SSD", ru: "Германия · AMD EPYC · SSD", uk: "Німеччина · AMD EPYC · SSD", fr: "Allemagne · AMD EPYC · SSD" }), href: page("offer/vps-kvm-de"), path: "offer/vps-kvm-de", icon: Server },
         { label: "VPS NL", description: pick(locale, { pl: "Holandia · Intel i9 · SSD", en: "The Netherlands · Intel i9 · SSD", ru: "Нидерланды · Intel i9 · SSD", uk: "Нідерланди · Intel i9 · SSD", fr: "Pays-Bas · Intel i9 · SSD" }), href: page("offer/vps-kvm-nl"), path: "offer/vps-kvm-nl", icon: Server },
@@ -97,7 +96,7 @@ export default function SiteHeader({ locale, t, path }: Props) {
           {groups.map((group) => {
             const expanded = activeMenu === group.id;
             const current = group.sections.some(section => section.links.some(item => item.path === path))
-              || (group.id === "products" && (path === "hosting" || path?.startsWith("offer/") || path?.startsWith("self-hosted/")));
+              || (group.id === "products" && (path === "hosting" || path === "vps" || path?.startsWith("offer/") || path?.startsWith("self-hosted/")));
             return (
               <div key={group.id} data-menu={group.id} className={styles.dropdown} onBlur={(event) => {
                 if (!event.currentTarget.contains(event.relatedTarget as Node) && activeMenu === group.id) setActiveMenu(null);

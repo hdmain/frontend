@@ -135,6 +135,7 @@ export default function SiteFooter({ locale, t, hideHelp }: Props) {
         { label: t.contact, href: localePath(locale, "contact") },
         { label: c.panel, href: legalEntity.panel },
         { label: c.status2, href: STATUS_URL, external: true },
+        { label: "Looking Glass", href: "https://lg.alfahost.eu/", external: true },
       ],
     },
     {

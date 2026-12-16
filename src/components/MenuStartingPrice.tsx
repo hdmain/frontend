@@ -11,7 +11,6 @@ import styles from "./SiteHeader.module.css";
 const slugsByPath: Record<string, string[]> = {
   hosting: [],
   "nat-vps": ["vps-nat"],
-  vps: ["vps-kvm-pl", "vps-kvm-de", "vps-kvm-nl"],
   "offer/vps-kvm-pl": ["vps-kvm-pl"],
   "offer/vps-kvm-de": ["vps-kvm-de"],
   "offer/vps-kvm-nl": ["vps-kvm-nl"],
