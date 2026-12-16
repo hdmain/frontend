@@ -249,13 +249,22 @@ for x in (194,215):
     for z in (-14,14):
         box(switch, "Optical port", (x,-389,z), (18,14,20), black, 2)
         box(switch, "Optical insert", (x,-399,z), (14,8,15), rubber)
-for k in (0,1,2,9,10,11):
-    side = -1 if k<5 else 1
-    x = -202+k*25
-    box(switch, "Cable boot", (x,-411,13), (15,33,12), rubber, 2)
-    loom(switch, "Patch lead", [(x,-423,13),(x+side*7,-450-k%3*8,-7),
-         (x+side*44,-454-k%3*7,-35-k%3*10),(side*216,-439,-48-k%3*12),
-         (side*252,-409,-39-k%3*11),(side*251,-325,-115)], 3.9, fiber if k%3!=1 else rubber)
+
+def patch_switch(name, ports):
+    assembly = bpy.data.collections.new(name)
+    instance(assembly, "Switch", switch, (0,0,0))
+    for k in ports:
+        side = -1 if k < 8 else 1
+        x = -202+k*25
+        box(assembly, "Cable boot", (x,-411,13), (15,33,12), rubber, 2)
+        loom(assembly, "Patch lead", [(x,-423,13),(x+side*7,-450-k%3*8,-7),
+             (x+side*44,-454-k%3*7,-35-k%3*10),(side*216,-439,-48-k%3*12),
+             (side*252,-409,-39-k%3*11),(side*251,-325,-115)], 3.9, fiber if k%3!=1 else rubber)
+    return assembly
+
+dual = patch_switch("Dual harness", (0,1,2,9,10,11))
+left_feed = patch_switch("Left harness", (3,4,5,6))
+right_feed = patch_switch("Right harness", (9,10,11,12))
 
 # Enclosure with a recessed door, separated uprights, feet and roof grilles.
 box(cabinet, "Backplate", (0,395,820), (570,12,1490), void, 3)
@@ -288,21 +297,25 @@ for x in (-282,282):
         for z in (184,1467):
             pin(cabinet, "Panel fastener", (s*312,y,z), 8, 6, gunmetal, (0,90,0), 1.5)
             pin(cabinet, "Hex", (s*316,y,z), 4, 2, void, (0,90,0), sides=6)
+fans = bpy.data.collections.new("Twin exhaust fans")
 for x in (-124,124):
-    for y in (-173,131):
-        pin(cabinet, "Fan well", (x,y,1620), 109, 6, void, (0,0,0), 1, 64)
-        pin(cabinet, "Rotor", (x,y,1625), 33, 6, black, (0,0,0), 2)
-        for k in range(6):
-            a = math.tau*k/6
-            box(cabinet, "Fan blade", (x+56*math.cos(a),y+56*math.sin(a),1625),
-                (73,37,5), gunmetal, 2, (0,0,k*60+32))
-        for r in range(26,110,12):
-            loom(cabinet, "Finger guard", [(x+r*math.cos(j*math.pi/6),y+r*math.sin(j*math.pi/6),1631)
-                 for j in range(12)], 2.4, black, True)
-        for a in (45,-45):
-            box(cabinet, "Guard anchor", (x,y,1634), (239,6,5), gunmetal, 2, (0,0,a))
-instance(cabinet, "ToR A", switch, (0,0,1397))
-instance(cabinet, "ToR B", switch, (0,0,1481))
+    pin(fans, "Fan well", (x,0,1620), 109, 6, void, (0,0,0), 1, 64)
+    pin(fans, "Rotor", (x,0,1625), 33, 6, black, (0,0,0), 2)
+    for k in range(6):
+        a = math.tau*k/6
+        box(fans, "Fan blade", (x+56*math.cos(a),56*math.sin(a),1625),
+            (73,37,5), gunmetal, 2, (0,0,k*60+32))
+    for r in range(26,110,12):
+        loom(fans, "Finger guard", [(x+r*math.cos(j*math.pi/6),r*math.sin(j*math.pi/6),1631)
+             for j in range(12)], 2.4, black, True)
+    for a in (45,-45):
+        box(fans, "Guard anchor", (x,0,1634), (239,6,5), gunmetal, 2, (0,0,a))
+instance(cabinet, "Rear exhaust", fans, (0,131,0))
+grille = bpy.data.collections.new("Slotted roof grille")
+box(grille, "Intake surround", (0,0,1621), (484,230,8), carbon, 3)
+box(grille, "Intake recess", (0,0,1626), (464,212,5), void, 2)
+for y in range(-90,91,30):
+    box(grille, "Louver", (0,y,1631), (460,8,7), carbon, 1)
 legend(cabinet, "ALFAHOST", (-230,-427,1566), 41, label)
 box(cabinet, "Control pane", (167,-426,1566), (145,8,42), black, 4)
 for k in range(5):
@@ -363,21 +376,51 @@ def make_tray(kind):
 standard = bpy.data.collections.new("Closed module")
 box(standard, "Chassis", (0,5,0), (490,755,100), gunmetal, 3)
 instance(standard, "Front", module, (0,0,0))
+
+# The rear nodes use the same rack rails but carry different equipment.
+storage = bpy.data.collections.new("Disk shelf")
+box(storage, "Disk enclosure", (0,-8,0), (486,786,99), gunmetal, 4)
+for i in range(10):
+    x = -189 + 42*i
+    box(storage, "Vertical caddy", (x,-405,0), (39,18,87), black, 3)
+    box(storage, "Drive latch", (x,-416,-12), (31,7,48), titanium, 2)
+    box(storage, "Recessed grip", (x,-420,-9), (19,3,33), rubber, 1)
+    box(storage, "Drive light", (x,-415,29), (8,4,4), led if i%4 else white, 1)
+for x in (-226,226):
+    box(storage, "Shelf handle", (x,-415,0), (15,32,78), gunmetal, 4)
+
+vent = bpy.data.collections.new("Vented blanking panel")
+box(vent, "Bezel", (0,-388,0), (484,31,96), gunmetal, 3)
+box(vent, "Opening", (0,-404,0), (425,6,78), void, 2)
+for z in range(-30,31,15):
+    box(vent, "Air guide", (0,-412,z), (423,14,6), gunmetal, 2, (24,0,0))
+for x in (-224,224):
+    pin(vent, "Captive screw", (x,-405,0), 5, 6, titanium, edge=1)
+
 levels = {9: "cpu", 5: "ram", 1: "nvme"}
 slides = {}
-main = bpy.data.collections.new("AlfaHost • primary")
-rear = bpy.data.collections.new("Secondary")
-for group in [main, rear]:
+
+def build_rack(title, roof, upper, lower, bays):
+    group = bpy.data.collections.new(title)
     instance(group, "Cabinet", cabinet, (0,0,0))
+    instance(group, "Front roof panel", roof, (0,-173,0))
+    instance(group, "ToR A", lower, (0,0,1397))
+    instance(group, "ToR B", upper, (0,0,1481))
     for k in range(11):
-        name = levels.get(k) if group == main else None
-        part = make_tray(name) if name else standard
-        obj = instance(group, "Compute %02d" % (k+1), part, (0,0,184+k*112))
-        if name:
-            slides[name] = obj
+        instance(group, "Bay %02d" % (k+1), bays.get(k, standard), (0,0,184+k*112))
+    return group
+
+main = build_rack("AlfaHost • primary", fans, dual, dual,
+                  {k: make_tray(name) for k, name in levels.items()})
+for k, name in levels.items():
+    slides[name] = main.objects["Bay %02d" % (k+1)]
+left = build_rack("AlfaHost • storage", grille, switch, right_feed,
+                  {8: storage, 5: storage, 1: storage})
+right = build_rack("AlfaHost • network", fans, left_feed, right_feed,
+                   {9: vent, 6: dual, 2: vent})
 wolf()
-instance(studio, "Left node", rear, (-1190, 160, 0))
-instance(studio, "Right node", rear, (373, 1320, 0))
+instance(studio, "Left node", left, (-1190, 160, 0))
+instance(studio, "Right node", right, (373, 1320, 0))
 instance(studio, "Main node", main, (355,-590,0))
 box(studio, "Stage", (0,0,-36), (160000,160000,72), floor)
 for i in range(3):
