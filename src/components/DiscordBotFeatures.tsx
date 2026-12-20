@@ -1,5 +1,6 @@
-import { Bot, CodeXml, ChevronDown, FileCode2, RotateCw, Terminal } from "lucide-react";
+import { Bot, ChevronDown, FileCode2, RotateCw, Terminal } from "lucide-react";
 import type { Locale } from "@/i18n/config";
+import { asset } from "@/lib/basePath";
 import styles from "./DiscordBotFeatures.module.css";
 
 const copy = {
@@ -62,30 +63,38 @@ const copy = {
 
 const examples = [["logs", Terminal], ["files", FileCode2], ["restart", RotateCw]] as const;
 
+const runtimes = [
+  ["nodejs", "Node.js"], ["python", "Python"], ["bun", "Bun"], ["denojs", "Deno"], ["nodemon", "Nodemon"],
+  ["rust", "Rust", true], ["go", "Go", true], ["java", "Java", true], ["lua", "Lua", true], ["csharp", "C#", true],
+] as const;
+
 export default function DiscordBotFeatures({ locale }: { locale: Locale }) {
   const t = copy[locale];
   return (
-    <>
-      <section className={styles.features}>
-        <div className={`container ${styles.environments}`}>
-          <CodeXml size={26} strokeWidth={1.6} aria-hidden="true" />
-          <div className={styles.intro}>
-            <h2>{t.environments}</h2>
-            <span>Node.js · Python · Bun · Deno · Nodemon ({t.nodemon})</span>
-            <span><b>{t.fresh}</b> Rust · Go · Java · Lua (Luvit) · C# (.NET)</span>
-          </div>
+    <div className={`container ${styles.features}`}>
+      <section>
+        <div className={styles.heading}>
+          <h2>{t.environments}</h2>
+          <span>{t.fresh}</span>
         </div>
+        <ul className={styles.languages}>
+          {runtimes.map(([icon, name, fresh]) => (
+            <li key={icon}>
+              <span className={styles.logo} data-icon={icon} aria-hidden="true"
+                style={{ backgroundImage: `url(${asset("/brands/devicon/" + icon + ".svg")})` }} />
+              <strong>{name}</strong>
+              {fresh && <span className={styles.dot}>{t.fresh}</span>}
+            </li>
+          ))}
+        </ul>
+        <p className={styles.notes}>Nodemon — {t.nodemon} · Lua (Luvit) · C# (.NET)</p>
       </section>
-      <details className={styles.features} id="discord-mcp">
-        <summary className={`container ${styles.summary}`}>
-          <Bot size={26} strokeWidth={1.6} aria-hidden="true" />
-          <span className={styles.intro}>
-            <strong>{t.title}</strong>
-            <span>{t.intro}</span>
-          </span>
-          <span className={styles.toggle}>{t.examples}<ChevronDown size={16} aria-hidden="true" /></span>
-        </summary>
-        <div className="container">
+      <section className={styles.ai} id="discord-mcp">
+        <div className={styles.label}><Bot size={23} aria-hidden="true" /> MCP</div>
+        <h2>{t.title}</h2>
+        <p>{t.intro}</p>
+        <details>
+          <summary>{t.examples}<ChevronDown size={16} aria-hidden="true" /></summary>
           <ul className={styles.examples}>
             {examples.map(([key, Icon]) => {
               const [label, prompt] = t[key];
@@ -97,8 +106,8 @@ export default function DiscordBotFeatures({ locale }: { locale: Locale }) {
               );
             })}
           </ul>
-        </div>
-      </details>
-    </>
+        </details>
+      </section>
+    </div>
   );
 }

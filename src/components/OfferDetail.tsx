@@ -140,13 +140,18 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true, 
             <h1>{title}</h1>
           </div>
           <p className={styles.summary}>{summary}</p>
+          {plan.slug === "discord" && (
+            <a className={`btn btnPrimary ${styles.jump}`} href="#discord-plans">
+              {navigationCopy[locale].configurations} <ArrowRight size={16} aria-hidden="true" />
+            </a>
+          )}
           {offerLocation(locale, plan.slug) && <p className={styles.location}><LocationFlags location={plan.slug} locale={locale} />{offerLocation(locale, plan.slug)}</p>}
         </div>
       </div>}
 
       {children}
 
-      <div className={`container ${styles.catalog}`}>
+      <div className={`container ${styles.catalog}`} id={plan.slug === "discord" ? "discord-plans" : undefined}>
         {(loading || packages.length > 0) && (
           <div className={styles.catalogHead}>
             <h2>{navigationCopy[locale].configurations}</h2>
@@ -210,7 +215,18 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true, 
                         <strong>{pkg.databases || "-"}</strong>
                       </li>
                     ) : null}
-                    {showPorts ? (
+                    {plan.slug === "vps-kvm-pl" ? (
+                      <>
+                        <li>
+                          <span><Network />{{ pl: "Dedykowany adres IPv4", en: "Dedicated IPv4 address", ru: "Выделенный IPv4-адрес", uk: "Виділена IPv4-адреса", fr: "Adresse IPv4 dédiée" }[locale]}</span>
+                          <strong>1</strong>
+                        </li>
+                        <li>
+                          <span><Network />{{ pl: "Wsparcie IPv6", en: "IPv6 support", ru: "Поддержка IPv6", uk: "Підтримка IPv6", fr: "Prise en charge IPv6" }[locale]}</span>
+                          <strong><Check size={17} aria-label="✓" /></strong>
+                        </li>
+                      </>
+                    ) : showPorts ? (
                       <li>
                         <span><Network />{plan.slug.startsWith("vps-kvm-") ? "IPv4" : plan.slug === "vps-nat" ? t.publicPorts : t.ports}</span>
                         <strong>{pkg.ports > 0 && plan.slug.startsWith("vps-kvm-") ? "✓" : pkg.ports || "-"}</strong>
