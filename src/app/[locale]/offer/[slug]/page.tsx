@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import OfferDetail from "@/components/OfferDetail";
+import DiscordBotFeatures from "@/components/DiscordBotFeatures";
 import VpsInformation from "@/components/VpsInformation";
 import TorrentBoxContent, { torrentCopy } from "@/components/TorrentBoxContent";
 import SiteFooter from "@/components/SiteFooter";
@@ -87,7 +88,9 @@ export default async function OfferPage({
           t={t.offer}
           plan={plan}
           others={others}
-        />
+        >
+          {slug === "discord" && <DiscordBotFeatures locale={locale} />}
+        </OfferDetail>
         {slug === "torrent-box" && <TorrentBoxContent locale={locale} />}
         {slug.startsWith("vps-kvm-") && <VpsInformation locale={locale} slug={slug} />}
       </main>

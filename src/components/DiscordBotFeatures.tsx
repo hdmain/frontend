@@ -1,0 +1,77 @@
+import { Bot, ChevronDown, FileCode2, RotateCw, Terminal } from "lucide-react";
+import type { Locale } from "@/i18n/config";
+import styles from "./DiscordBotFeatures.module.css";
+
+const copy = {
+  pl: {
+    title: "Zarządzaj serwerem bota z poziomu czatu",
+    intro: "Połącz swojego asystenta AI z AlfaHost przez MCP, żeby sprawdzać logi, edytować pliki i restartować serwer bota.",
+    examples: "Przykłady poleceń",
+    logs: ["Diagnostyka", "Sprawdź ostatnie 50 linii konsoli i wyjaśnij, dlaczego bot się wyłącza."],
+    files: ["Pliki bota", "Znajdź w kodzie komendę /help i zaproponuj krótszy opis."],
+    restart: ["Restart serwera", "Zrestartuj serwer bota i sprawdź w logach, czy bot połączył się z Discordem."],
+  },
+  en: {
+    title: "Manage your bot server from chat",
+    intro: "Connect your AI assistant to AlfaHost via MCP to check logs, edit files and restart your bot server.",
+    examples: "Example prompts",
+    logs: ["Diagnostics", "Check the last 50 console lines and explain why the bot keeps stopping."],
+    files: ["Bot files", "Find the /help command in the code and suggest a shorter description."],
+    restart: ["Server restart", "Restart the bot server and check the logs to see if the bot connected to Discord."],
+  },
+  fr: {
+    title: "Gérez le serveur de votre bot depuis le chat",
+    intro: "Connectez votre assistant IA à AlfaHost via MCP pour consulter les journaux, modifier les fichiers et redémarrer le serveur de votre bot.",
+    examples: "Exemples de requêtes",
+    logs: ["Diagnostic", "Lis les 50 dernières lignes de la console et explique pourquoi le bot s’arrête."],
+    files: ["Fichiers du bot", "Trouve la commande /help dans le code et propose une description plus courte."],
+    restart: ["Redémarrage", "Redémarre le serveur du bot et vérifie dans les journaux si le bot s’est connecté à Discord."],
+  },
+  ru: {
+    title: "Управляйте сервером бота прямо из чата",
+    intro: "Подключите ИИ-ассистента к AlfaHost через MCP, чтобы читать логи, редактировать файлы и перезапускать сервер бота.",
+    examples: "Примеры запросов",
+    logs: ["Диагностика", "Проверь последние 50 строк консоли и объясни, почему бот останавливается."],
+    files: ["Файлы бота", "Найди в коде команду /help и предложи более короткое описание."],
+    restart: ["Перезапуск сервера", "Перезапусти сервер бота и проверь по логам, подключился ли бот к Discord."],
+  },
+  uk: {
+    title: "Керуйте сервером бота прямо з чату",
+    intro: "Під’єднайте ШІ-асистента до AlfaHost через MCP, щоб переглядати журнали, редагувати файли й перезапускати сервер бота.",
+    examples: "Приклади запитів",
+    logs: ["Діагностика", "Перевір останні 50 рядків консолі й поясни, чому бот зупиняється."],
+    files: ["Файли бота", "Знайди в коді команду /help і запропонуй коротший опис."],
+    restart: ["Перезапуск сервера", "Перезапусти сервер бота й перевір у журналі, чи під’єднався бот до Discord."],
+  },
+} as const;
+
+const examples = [["logs", Terminal], ["files", FileCode2], ["restart", RotateCw]] as const;
+
+export default function DiscordBotFeatures({ locale }: { locale: Locale }) {
+  const t = copy[locale];
+  return (
+    <details className={styles.features} id="discord-mcp">
+      <summary className={`container ${styles.summary}`}>
+        <Bot size={26} strokeWidth={1.6} aria-hidden="true" />
+        <span className={styles.intro}>
+          <strong>{t.title}</strong>
+          <span>{t.intro}</span>
+        </span>
+        <span className={styles.toggle}>{t.examples}<ChevronDown size={16} aria-hidden="true" /></span>
+      </summary>
+      <div className="container">
+        <ul className={styles.examples}>
+          {examples.map(([key, Icon]) => {
+            const [label, prompt] = t[key];
+            return (
+              <li key={key}>
+                <strong><Icon size={17} aria-hidden="true" />{label}</strong>
+                <q lang={locale}>{prompt}</q>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    </details>
+  );
+}

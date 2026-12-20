@@ -1,7 +1,7 @@
 "use client";
 
 import { isOfferAvailable } from "@/lib/offerAvailability";
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { ArrowLeft, ArrowRight, Check, Cpu, Database, HardDrive, MemoryStick, Network, ShieldCheck, Users, Archive, Video } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import { localePath } from "@/i18n/config";
@@ -55,6 +55,7 @@ type Props = {
   t: Dictionary["offer"];
   plan: OfferPlan;
   others: OfferPlan[];
+  children?: ReactNode;
   showHero?: boolean;
 };
 
@@ -62,7 +63,7 @@ function isSoldOut(pkg: ApiPackage) {
   return pkg.sold_out === true || pkg.in_stock === false;
 }
 
-export default function OfferDetail({ locale, t, plan, others, showHero = true }: Props) {
+export default function OfferDetail({ locale, t, plan, others, showHero = true, children }: Props) {
   const bg = asset(offerImage(plan.slug, plan.category));
   const currencyCtx = useOptionalCurrency();
   const currency = currencyCtx?.currency ?? "PLN";
@@ -142,6 +143,8 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true }
           {offerLocation(locale, plan.slug) && <p className={styles.location}><LocationFlags location={plan.slug} locale={locale} />{offerLocation(locale, plan.slug)}</p>}
         </div>
       </div>}
+
+      {children}
 
       <div className={`container ${styles.catalog}`}>
         {(loading || packages.length > 0) && (
