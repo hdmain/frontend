@@ -3,6 +3,15 @@
   border-bottom: 1px solid var(--line);
 }
 
+.environments {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 18px;
+  padding-block: 22px;
+}
+.environments svg, .environments b { color: var(--accent-hot); }
+.environments b { margin-right: 6px; font-size: .82rem; }
+.environments h2 { margin: 0; font: inherit; }
 .summary {
   display: grid;
   grid-template-columns: auto 1fr auto;
@@ -16,7 +25,7 @@
 .summary:focus-visible { outline-offset: -3px; }
 .summary svg, .examples svg { color: var(--accent-hot); flex: none; }
 .intro { display: grid; gap: 4px; }
-.intro strong { font-size: 1.075rem; letter-spacing: -.025em; }
+.intro strong, .intro h2 { font-size: 1.075rem; font-weight: 700; letter-spacing: -.025em; }
 .intro > span, .examples q { color: var(--muted); font: .93rem/1.55 var(--font-price); text-wrap: pretty; }
 .toggle, .examples strong {
   display: inline-flex;
@@ -42,6 +51,7 @@
 .examples q { display: block; margin-top: 6px; }
 
 @media (max-width: 760px) {
+  .environments { gap: 12px; padding-block: 18px; }
   .summary { grid-template-columns: auto 1fr; gap: 10px 12px; align-items: start; padding-block: 18px; }
   .toggle { grid-column: 2; }
   .examples { grid-template-columns: 1fr; gap: 18px; padding-block: 18px; }

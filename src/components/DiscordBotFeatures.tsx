@@ -1,9 +1,12 @@
-import { Bot, ChevronDown, FileCode2, RotateCw, Terminal } from "lucide-react";
+import { Bot, CodeXml, ChevronDown, FileCode2, RotateCw, Terminal } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import styles from "./DiscordBotFeatures.module.css";
 
 const copy = {
   pl: {
+    environments: "10 środowisk dla Twojego bota",
+    fresh: "Nowe",
+    nodemon: "Node.js z automatycznym przeładowaniem",
     title: "Zarządzaj serwerem bota z poziomu czatu",
     intro: "Połącz swojego asystenta AI z AlfaHost przez MCP, żeby sprawdzać logi, edytować pliki i restartować serwer bota.",
     examples: "Przykłady poleceń",
@@ -12,6 +15,9 @@ const copy = {
     restart: ["Restart serwera", "Zrestartuj serwer bota i sprawdź w logach, czy bot połączył się z Discordem."],
   },
   en: {
+    environments: "10 environments for your bot",
+    fresh: "New",
+    nodemon: "Node.js with automatic reloads",
     title: "Manage your bot server from chat",
     intro: "Connect your AI assistant to AlfaHost via MCP to check logs, edit files and restart your bot server.",
     examples: "Example prompts",
@@ -20,6 +26,9 @@ const copy = {
     restart: ["Server restart", "Restart the bot server and check the logs to see if the bot connected to Discord."],
   },
   fr: {
+    environments: "10 environnements pour votre bot",
+    fresh: "Nouveautés",
+    nodemon: "Node.js avec rechargement automatique",
     title: "Gérez le serveur de votre bot depuis le chat",
     intro: "Connectez votre assistant IA à AlfaHost via MCP pour consulter les journaux, modifier les fichiers et redémarrer le serveur de votre bot.",
     examples: "Exemples de requêtes",
@@ -28,6 +37,9 @@ const copy = {
     restart: ["Redémarrage", "Redémarre le serveur du bot et vérifie dans les journaux si le bot s’est connecté à Discord."],
   },
   ru: {
+    environments: "10 сред для запуска бота",
+    fresh: "Новинки",
+    nodemon: "Node.js с автоматической перезагрузкой",
     title: "Управляйте сервером бота прямо из чата",
     intro: "Подключите ИИ-ассистента к AlfaHost через MCP, чтобы читать логи, редактировать файлы и перезапускать сервер бота.",
     examples: "Примеры запросов",
@@ -36,6 +48,9 @@ const copy = {
     restart: ["Перезапуск сервера", "Перезапусти сервер бота и проверь по логам, подключился ли бот к Discord."],
   },
   uk: {
+    environments: "10 середовищ для запуску бота",
+    fresh: "Новинки",
+    nodemon: "Node.js з автоматичним перезавантаженням",
     title: "Керуйте сервером бота прямо з чату",
     intro: "Під’єднайте ШІ-асистента до AlfaHost через MCP, щоб переглядати журнали, редагувати файли й перезапускати сервер бота.",
     examples: "Приклади запитів",
@@ -50,28 +65,40 @@ const examples = [["logs", Terminal], ["files", FileCode2], ["restart", RotateCw
 export default function DiscordBotFeatures({ locale }: { locale: Locale }) {
   const t = copy[locale];
   return (
-    <details className={styles.features} id="discord-mcp">
-      <summary className={`container ${styles.summary}`}>
-        <Bot size={26} strokeWidth={1.6} aria-hidden="true" />
-        <span className={styles.intro}>
-          <strong>{t.title}</strong>
-          <span>{t.intro}</span>
-        </span>
-        <span className={styles.toggle}>{t.examples}<ChevronDown size={16} aria-hidden="true" /></span>
-      </summary>
-      <div className="container">
-        <ul className={styles.examples}>
-          {examples.map(([key, Icon]) => {
-            const [label, prompt] = t[key];
-            return (
-              <li key={key}>
-                <strong><Icon size={17} aria-hidden="true" />{label}</strong>
-                <q lang={locale}>{prompt}</q>
-              </li>
-            );
-          })}
-        </ul>
-      </div>
-    </details>
+    <>
+      <section className={styles.features}>
+        <div className={`container ${styles.environments}`}>
+          <CodeXml size={26} strokeWidth={1.6} aria-hidden="true" />
+          <div className={styles.intro}>
+            <h2>{t.environments}</h2>
+            <span>Node.js · Python · Bun · Deno · Nodemon ({t.nodemon})</span>
+            <span><b>{t.fresh}</b> Rust · Go · Java · Lua (Luvit) · C# (.NET)</span>
+          </div>
+        </div>
+      </section>
+      <details className={styles.features} id="discord-mcp">
+        <summary className={`container ${styles.summary}`}>
+          <Bot size={26} strokeWidth={1.6} aria-hidden="true" />
+          <span className={styles.intro}>
+            <strong>{t.title}</strong>
+            <span>{t.intro}</span>
+          </span>
+          <span className={styles.toggle}>{t.examples}<ChevronDown size={16} aria-hidden="true" /></span>
+        </summary>
+        <div className="container">
+          <ul className={styles.examples}>
+            {examples.map(([key, Icon]) => {
+              const [label, prompt] = t[key];
+              return (
+                <li key={key}>
+                  <strong><Icon size={17} aria-hidden="true" />{label}</strong>
+                  <q lang={locale}>{prompt}</q>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      </details>
+    </>
   );
 }

@@ -496,9 +496,8 @@ const en: Dictionary = {
         ram: "DDR4",
         disk: "NVMe SSD",
         price: "9 zł",
-        summary: "Always-on VPS slices for Discord bots and small Node/Python apps.",
-        description:
-          "Keep bots online without babysitting a home PC. Deploy Node.js, Python or Docker workloads with root access, predictable RAM and enough CPU headroom for music, moderation and ticket bots.",
+        summary: "Run your Discord bot in one of 10 environments and manage it through chat with your AI assistant.",
+        description: "Node.js, Python, Bun, Deno, Nodemon, Rust, Go, Java, Lua (Luvit), C# (.NET).",
         idealFor: "Discord bots, webhooks, small APIs and background workers.",
         highlights: [
           "Low monthly entry price",
@@ -992,9 +991,8 @@ const pl: Dictionary = {
         ram: "DDR4",
         disk: "NVMe SSD",
         price: "9 zł",
-        summary: "Zawsze włączone slice'y pod boty Discord i małe aplikacje Node/Python.",
-        description:
-          "Trzymaj boty online bez domowego PC. Wdrażaj Node.js, Python albo Dockera z rootem, przewidywalnym RAM-em i zapasem CPU na boty muzyczne, moderacyjne i ticketowe.",
+        summary: "Uruchom bota Discord w jednym z 10 środowisk i zarządzaj nim przez czat z asystentem AI.",
+        description: "Node.js, Python, Bun, Deno, Nodemon, Rust, Go, Java, Lua (Luvit), C# (.NET).",
         idealFor: "Boty Discord, webhooki, małe API i workery w tle.",
         highlights: [
           "Niska cena wejścia",
@@ -1488,9 +1486,8 @@ const ru: Dictionary = {
         ram: "DDR4",
         disk: "NVMe SSD",
         price: "9 zł",
-        summary: "Постоянно онлайн срезы под Discord-ботов и небольшие Node/Python-приложения.",
-        description:
-          "Держите ботов онлайн без домашнего ПК. Деплойте Node.js, Python или Docker с root, предсказуемой RAM и запасом CPU для music-, mod- и ticket-ботов.",
+        summary: "Запустите бота Discord в одной из 10 сред и управляйте им в чате с ИИ-ассистентом.",
+        description: "Node.js, Python, Bun, Deno, Nodemon, Rust, Go, Java, Lua (Luvit), C# (.NET).",
         idealFor: "Discord-боты, вебхуки, небольшие API и фоновые воркеры.",
         highlights: [
           "Низкая цена входа",
@@ -1983,9 +1980,8 @@ const uk: Dictionary = {
         ram: "DDR4",
         disk: "NVMe SSD",
         price: "9 zł",
-        summary: "Завжди увімкнені ресурси для Discord-ботів і невеликих застосунків Node/Python.",
-        description:
-          "Тримайте ботів онлайн без домашнього ПК. Запускайте Node.js, Python або Docker з root-доступом, передбачуваною RAM і запасом CPU для музичних, модераційних і тикет-ботів.",
+        summary: "Запустіть бота Discord в одному з 10 середовищ і керуйте ним у чаті зі ШІ-асистентом.",
+        description: "Node.js, Python, Bun, Deno, Nodemon, Rust, Go, Java, Lua (Luvit), C# (.NET).",
         idealFor: "Discord-боти, вебхуки, невеликі API та фонові задачі.",
         highlights: [
           "Низька щомісячна ціна",
@@ -2479,9 +2475,8 @@ const fr: Dictionary = {
         ram: "DDR4",
         disk: "NVMe SSD",
         price: "9 zł",
-        summary: "Ressources toujours actives pour bots Discord et petites applications Node/Python.",
-        description:
-          "Gardez vos bots en ligne sans laisser tourner un PC à la maison. Déployez Node.js, Python ou Docker avec accès root, une RAM prévisible et assez de CPU pour les bots de musique, de modération et de tickets.",
+        summary: "Lancez votre bot Discord dans l’un des 10 environnements et gérez-le par chat avec votre assistant IA.",
+        description: "Node.js, Python, Bun, Deno, Nodemon, Rust, Go, Java, Lua (Luvit), C# (.NET).",
         idealFor: "Bots Discord, webhooks, petites API et tâches de fond.",
         highlights: [
           "Petit prix mensuel",
@@ -2734,6 +2729,7 @@ export function getDictionary(locale: Locale): Dictionary {
       category: offer.category,
       cpu: offer.cpu, ram, disk, price: offer.from.standard_formatted,
       summary: offer.summary, description,
+      ...(offer.slug === "discord" && editorial ? { summary: editorial.summary, description: editorial.description } : {}),
       ...(offer.slug === "vps-nat" ? {
         highlights: ({
           pl: ["Dostęp do sieci przez NAT", "20 portów publicznych", `Do ${offer.ram[1]} GB RAM`, `Do ${offer.maxVcpu} vCPU`, `Dysk do ${offer.disk[1]} GB`],

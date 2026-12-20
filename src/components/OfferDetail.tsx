@@ -97,8 +97,8 @@ export default function OfferDetail({ locale, t, plan, others, showHero = true, 
   }, [plan.slug, locale, currency]);
 
   const title = plan.slug.startsWith("vps-kvm-") ? "VPS KVM" : offer?.name || plan.name;
-  const summary = offer?.summary || plan.summary;
-  const description = plan.slug.startsWith("vps-kvm-") ? plan.description : offer?.description || plan.description;
+  const summary = plan.slug === "discord" ? plan.summary : offer?.summary || plan.summary;
+  const description = plan.slug === "discord" || plan.slug.startsWith("vps-kvm-") ? plan.description : offer?.description || plan.description;
   const available = isOfferAvailable(plan.slug, offer?.available ?? currencyCtx?.prices[plan.slug]?.available ?? plan.available ?? true);
   const packages = [...(offer?.packages ?? [])].sort((a, b) => Number(isSoldOut(a)) - Number(isSoldOut(b)));
   const showBackups = packages.some(pkg => pkg.backups > 0);
