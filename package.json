@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build --webpack",
+    "build": "next build --webpack && node scripts/discord-previews.mjs",
     "start": "next start",
     "lint": "eslint",
     "sync:offers": "node scripts/sync-offers.mjs",
