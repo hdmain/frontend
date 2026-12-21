@@ -59,7 +59,7 @@ for (const file of readdirSync("out", { recursive: true })) {
       { type: 12, items: [{ media: { url: site + image } }] },
       { type: 1, components: [
         { type: 2, style: 5, label: plans, url: target },
-        { type: 2, style: 5, label: community, url: "https://dc.alfahost.eu" },
+        { type: 2, style: 5, label: community, url: "https://discord.gg/VtNffkE9Vw" },
       ] },
     ],
   };
