@@ -80,12 +80,30 @@ const copy = {
   },
 };
 
+const mailFeature = {
+  pl: { title: "Poczta i rDNS", text: "Port pocztowy jest domyślnie odblokowany. Rekord rDNS dla adresu IP serwera zmienisz bezpośrednio w panelu." },
+  en: { title: "Email and rDNS", text: "The mail port is open by default. You can change the rDNS record for your server’s IP address directly in the control panel." },
+  ru: { title: "Почта и rDNS", text: "Почтовый порт открыт по умолчанию. Запись rDNS для IP-адреса сервера можно изменить прямо в панели управления." },
+  uk: { title: "Пошта та rDNS", text: "Поштовий порт відкритий за замовчуванням. Запис rDNS для IP-адреси сервера можна змінити безпосередньо в панелі керування." },
+  fr: { title: "Messagerie et rDNS", text: "Le port de messagerie est ouvert par défaut. Vous pouvez modifier l’enregistrement rDNS de l’adresse IP du serveur directement dans le panneau de contrôle." },
+};
+
 export default function VpsInformation({ locale, slug }: { locale: Locale; slug?: string }) {
   const polish = slug === "vps-kvm-pl";
   const plan = getPlan(locale, "vps-kvm-pl");
   const localSystems = ["os-13", "os-12", "os-14", "os-7", "os-8", "os-9"].map((id) => systems.find((system) => system.id === id)!);
   const plNote = { pl: "VPS PL: Debian 13, Debian 12, Ubuntu 24.04 LTS, Ubuntu 22.04 LTS, AlmaLinux 9 i Rocky Linux 9.", en: "VPS PL: Debian 13, Debian 12, Ubuntu 24.04 LTS, Ubuntu 22.04 LTS, AlmaLinux 9 and Rocky Linux 9.", ru: "VPS PL: Debian 13, Debian 12, Ubuntu 24.04 LTS, Ubuntu 22.04 LTS, AlmaLinux 9 и Rocky Linux 9.", uk: "VPS PL: Debian 13, Debian 12, Ubuntu 24.04 LTS, Ubuntu 22.04 LTS, AlmaLinux 9 і Rocky Linux 9.", fr: "VPS PL : Debian 13, Debian 12, Ubuntu 24.04 LTS, Ubuntu 22.04 LTS, AlmaLinux 9 et Rocky Linux 9." }[locale];
-  const t = polish && plan ? { ...copy[locale], lead: plan.description, osLead: plNote, features: [copy[locale].features[0], { title: "Intel Xeon E3-1225 v6", text: `${plan.cpu} · ${plan.ram} RAM · ${plan.disk} SSD` }, { title: "IPv4 · Anti-DDoS", text: plan.summary }] } : copy[locale];
+  const t = polish && plan ? {
+    ...copy[locale],
+    lead: plan.description,
+    osLead: plNote,
+    features: [
+      copy[locale].features[0],
+      { title: "Intel Xeon E3-1225 v6", text: `${plan.cpu} · ${plan.ram} RAM · ${plan.disk} SSD` },
+      { title: "IPv4 · Anti-DDoS", text: plan.summary },
+      mailFeature[locale],
+    ],
+  } : copy[locale];
   return <section className={`container ${styles.section}`}>
     <h2 className="sectionTitle">{t.title}</h2><p className={styles.lead}>{t.lead}</p>
     <div className={styles.features}>{t.features.map((item) => <article key={item.title}><h3><Check size={18} aria-hidden="true" />{item.title}</h3><p>{item.text}</p></article>)}</div>
